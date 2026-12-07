@@ -2,7 +2,7 @@
   "schema": "nestlancer-production-readonly-summary",
   "reviewed_at": "2026-10-28T18:03:06Z",
   "url": "https://app.nestlancer.com/",
-  "mode": "Read-only reference. No production screenshots stored. Lab scores were not changed.",
+  "mode": "Read-only reference. No production screenshots stored.",
   "accounts": "Three authorized client accounts signed in through the normal sign-in form, one attempt after the form was ready. Remember-me was left off. A visible Log out or Sign out control was not confirmed; each session was ended with the app logout endpoint, which returned HTTP 200.",
   "shell": [
     "Client navigation included Dashboard, Requests, Projects, Quotes, Messages, Billing (/payments), Invoices, Notifications, Blog, Portfolio, Profile, and Settings.",

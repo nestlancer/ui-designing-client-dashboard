@@ -17,7 +17,7 @@
 
 F01’s first run passed lab gates but missed Nestlancer brand craft (generic SaaS auth). Auth prompts now require studying sibling craft parents before concepts:
 
-- `ui-designing-homepage/homepage-compositor/review/` — Top-5 under `top50/` (via `rank-list.html`)
+- `ui-designing-homepage/homepage-compositor/review/top50/` — hand-off homepages (P01 + H07 / H01)
 - `ui-designing-homepage/portfolio-listing-lab/` — `design-01/03/04/10.html`
 
 | Prompt | When to use |
