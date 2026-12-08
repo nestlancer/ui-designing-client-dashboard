@@ -1,0 +1,573 @@
+{
+  "report": "docs/METHODS-50-MASTER.md",
+  "consensus": "equal-weight mean of 50 method scores per variant (METHODS-50-MASTER.md §4)",
+  "count": 115,
+  "families": 23,
+  "families_built": 20,
+  "families_missing": 3,
+  "variants_built": 100,
+  "variants_missing": 15,
+  "generated": "8 December 2026",
+  "timezone": "Asia/Kolkata",
+  "winners": [
+    {
+      "family": "F01-auth-login",
+      "familyCode": "F01",
+      "familyName": "Auth – Login",
+      "version": null,
+      "variantName": null,
+      "meanScore": 0.0,
+      "rank": null,
+      "methodsWon": 0,
+      "path": null,
+      "status": "NOT BUILT (scored 0)",
+      "filename": null
+    },
+    {
+      "family": "F02-auth-register-forgot",
+      "familyCode": "F02",
+      "familyName": "Auth – Register + Forgot",
+      "version": null,
+      "variantName": null,
+      "meanScore": 0.0,
+      "rank": null,
+      "methodsWon": 0,
+      "path": null,
+      "status": "NOT BUILT (scored 0)",
+      "filename": null
+    },
+    {
+      "family": "F03-dashboard-overview",
+      "familyCode": "F03",
+      "familyName": "Dashboard Overview",
+      "version": "V2",
+      "variantName": "Verdict Hero",
+      "meanScore": 8.85,
+      "rank": 1,
+      "methodsWon": 49,
+      "path": "client-portal-lab/families/F03-dashboard-overview/V2/index.html",
+      "filename": "F03-dashboard-overview__V2.html",
+      "allMeans": {
+        "V1": 7.45,
+        "V2": 8.85,
+        "V3": 8.16,
+        "V4": 7.85,
+        "V5": 6.85
+      },
+      "allMethodsWon": {
+        "V1": 0,
+        "V2": 49,
+        "V3": 2,
+        "V4": 1,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F04-global-search-command-palette",
+      "familyCode": "F04",
+      "familyName": "Global Search / ⌘K",
+      "version": "V2",
+      "variantName": "Grouped-by-Entity",
+      "meanScore": 8.65,
+      "rank": 1,
+      "methodsWon": 48,
+      "path": "client-portal-lab/families/F04-global-search-command-palette/V2/index.html",
+      "filename": "F04-global-search-command-palette__V2.html",
+      "allMeans": {
+        "V1": 7.89,
+        "V2": 8.65,
+        "V3": 8.14,
+        "V4": 7.38,
+        "V5": 6.7
+      },
+      "allMethodsWon": {
+        "V1": 0,
+        "V2": 48,
+        "V3": 3,
+        "V4": 0,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F05-requests-work-hub",
+      "familyCode": "F05",
+      "familyName": "Requests Work Hub",
+      "version": "V3",
+      "variantName": "Attention Queue",
+      "meanScore": 8.83,
+      "rank": 1,
+      "methodsWon": 50,
+      "path": "client-portal-lab/families/F05-requests-work-hub/V3/index.html",
+      "filename": "F05-requests-work-hub__V3.html",
+      "allMeans": {
+        "V1": 7.28,
+        "V2": 7.85,
+        "V3": 8.83,
+        "V4": 7.63,
+        "V5": 6.78
+      },
+      "allMethodsWon": {
+        "V1": 0,
+        "V2": 0,
+        "V3": 50,
+        "V4": 0,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F06-request-new-form",
+      "familyCode": "F06",
+      "familyName": "Request – New Form",
+      "version": "V1",
+      "variantName": "Classic Brief",
+      "meanScore": 8.74,
+      "rank": 1,
+      "methodsWon": 49,
+      "path": "client-portal-lab/families/F06-request-new-form/V1/index.html",
+      "filename": "F06-request-new-form__V1.html",
+      "allMeans": {
+        "V1": 8.74,
+        "V2": 8.12,
+        "V3": 6.99,
+        "V4": 7.86,
+        "V5": 6.67
+      },
+      "allMethodsWon": {
+        "V1": 49,
+        "V2": 3,
+        "V3": 0,
+        "V4": 1,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F07-request-details",
+      "familyCode": "F07",
+      "familyName": "Request Details",
+      "version": "V3",
+      "variantName": "Stepper Process",
+      "meanScore": 8.74,
+      "rank": 1,
+      "methodsWon": 50,
+      "path": "client-portal-lab/families/F07-request-details/V3/index.html",
+      "filename": "F07-request-details__V3.html",
+      "allMeans": {
+        "V1": 7.56,
+        "V2": 6.81,
+        "V3": 8.74,
+        "V4": 7.16,
+        "V5": 8.07
+      },
+      "allMethodsWon": {
+        "V1": 0,
+        "V2": 0,
+        "V3": 50,
+        "V4": 0,
+        "V5": 4
+      }
+    },
+    {
+      "family": "F08-projects-list",
+      "familyCode": "F08",
+      "familyName": "Projects List",
+      "version": "V3",
+      "variantName": "Next-Step Hero",
+      "meanScore": 8.96,
+      "rank": 1,
+      "methodsWon": 50,
+      "path": "client-portal-lab/families/F08-projects-list/V3/index.html",
+      "filename": "F08-projects-list__V3.html",
+      "allMeans": {
+        "V1": 7.12,
+        "V2": 7.66,
+        "V3": 8.96,
+        "V4": 7.97,
+        "V5": 6.89
+      },
+      "allMethodsWon": {
+        "V1": 0,
+        "V2": 0,
+        "V3": 50,
+        "V4": 0,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F09-project-details",
+      "familyCode": "F09",
+      "familyName": "Project Details + 6 tabs",
+      "version": "V3",
+      "variantName": "Your Moves",
+      "meanScore": 8.92,
+      "rank": 1,
+      "methodsWon": 50,
+      "path": "client-portal-lab/families/F09-project-details/V3/index.html",
+      "filename": "F09-project-details__V3.html",
+      "allMeans": {
+        "V1": 7.48,
+        "V2": 7.77,
+        "V3": 8.92,
+        "V4": 7.19,
+        "V5": 6.82
+      },
+      "allMethodsWon": {
+        "V1": 0,
+        "V2": 0,
+        "V3": 50,
+        "V4": 0,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F10-quotes-list",
+      "familyCode": "F10",
+      "familyName": "Quotes List",
+      "version": "V1",
+      "variantName": "Unified Quote Triage & Split Inspector",
+      "meanScore": 8.81,
+      "rank": 1,
+      "methodsWon": 50,
+      "path": "client-portal-lab/families/F10-quotes-list/V1/index.html",
+      "filename": "F10-quotes-list__V1.html",
+      "allMeans": {
+        "V1": 8.81,
+        "V2": 7.12,
+        "V3": 7.49,
+        "V4": 7.88,
+        "V5": 6.86
+      },
+      "allMethodsWon": {
+        "V1": 50,
+        "V2": 0,
+        "V3": 0,
+        "V4": 0,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F11-quote-details",
+      "familyCode": "F11",
+      "familyName": "Quote Details (awaiting + accepted)",
+      "version": "V1",
+      "variantName": "Proposal Workbench & Sticky Acceptance Rail",
+      "meanScore": 8.98,
+      "rank": 1,
+      "methodsWon": 50,
+      "path": "client-portal-lab/families/F11-quote-details/V1/index.html",
+      "filename": "F11-quote-details__V1.html",
+      "allMeans": {
+        "V1": 8.98,
+        "V2": 7.88,
+        "V3": 8.15,
+        "V4": 7.35,
+        "V5": 6.83
+      },
+      "allMethodsWon": {
+        "V1": 50,
+        "V2": 0,
+        "V3": 0,
+        "V4": 0,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F12-messages-home",
+      "familyCode": "F12",
+      "familyName": "Messages Home (overview + inbox + new)",
+      "version": "V1",
+      "variantName": "Unified Enriched 3-Pane Workspace",
+      "meanScore": 8.73,
+      "rank": 1,
+      "methodsWon": 50,
+      "path": "client-portal-lab/families/F12-messages-home/V1/index.html",
+      "filename": "F12-messages-home__V1.html",
+      "allMeans": {
+        "V1": 8.73,
+        "V2": 6.98,
+        "V3": 7.64,
+        "V4": 7.95,
+        "V5": 6.85
+      },
+      "allMethodsWon": {
+        "V1": 50,
+        "V2": 0,
+        "V3": 0,
+        "V4": 0,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F13-messages-thread",
+      "familyCode": "F13",
+      "familyName": "Messages Thread (group/direct + states)",
+      "version": "V1",
+      "variantName": "3-Pane Collaborative Thread Workbench",
+      "meanScore": 8.94,
+      "rank": 1,
+      "methodsWon": 50,
+      "path": "client-portal-lab/families/F13-messages-thread/V1/index.html",
+      "filename": "F13-messages-thread__V1.html",
+      "allMeans": {
+        "V1": 8.94,
+        "V2": 7.16,
+        "V3": 7.77,
+        "V4": 7.0,
+        "V5": 6.95
+      },
+      "allMethodsWon": {
+        "V1": 50,
+        "V2": 0,
+        "V3": 0,
+        "V4": 0,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F14-billing-center",
+      "familyCode": "F14",
+      "familyName": "Billing Center",
+      "version": "V1",
+      "variantName": "Settled & Outstanding Ledger",
+      "meanScore": 9.01,
+      "rank": 1,
+      "methodsWon": 50,
+      "path": "client-portal-lab/families/F14-billing-center/V1/index.html",
+      "filename": "F14-billing-center__V1.html",
+      "allMeans": {
+        "V1": 9.01,
+        "V2": 7.48,
+        "V3": 8.12,
+        "V4": 7.23,
+        "V5": 6.9
+      },
+      "allMethodsWon": {
+        "V1": 50,
+        "V2": 0,
+        "V3": 1,
+        "V4": 0,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F15-payment-methods",
+      "familyCode": "F15",
+      "familyName": "Payment Methods",
+      "version": "V1",
+      "variantName": "Token Wallet Ledger",
+      "meanScore": 8.67,
+      "rank": 1,
+      "methodsWon": 48,
+      "path": "client-portal-lab/families/F15-payment-methods/V1/index.html",
+      "filename": "F15-payment-methods__V1.html",
+      "allMeans": {
+        "V1": 8.67,
+        "V2": 7.98,
+        "V3": 7.33,
+        "V4": 7.91,
+        "V5": 7.01
+      },
+      "allMethodsWon": {
+        "V1": 48,
+        "V2": 3,
+        "V3": 0,
+        "V4": 0,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F16-checkout",
+      "familyCode": "F16",
+      "familyName": "Checkout (online + bank/UPI)",
+      "version": "V3",
+      "variantName": "Bento Cash Desk",
+      "meanScore": 8.89,
+      "rank": 1,
+      "methodsWon": 50,
+      "path": "client-portal-lab/families/F16-checkout/V3/index.html",
+      "filename": "F16-checkout__V3.html",
+      "allMeans": {
+        "V1": 7.52,
+        "V2": 7.82,
+        "V3": 8.89,
+        "V4": 7.21,
+        "V5": 6.69
+      },
+      "allMethodsWon": {
+        "V1": 0,
+        "V2": 0,
+        "V3": 50,
+        "V4": 0,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F17-payment-status",
+      "familyCode": "F17",
+      "familyName": "Payment Status (completed + not-due)",
+      "version": "V2",
+      "variantName": "Milestone Timeline",
+      "meanScore": 8.82,
+      "rank": 1,
+      "methodsWon": 50,
+      "path": "client-portal-lab/families/F17-payment-status/V2/index.html",
+      "filename": "F17-payment-status__V2.html",
+      "allMeans": {
+        "V1": 7.31,
+        "V2": 8.82,
+        "V3": 7.55,
+        "V4": 8.02,
+        "V5": 6.93
+      },
+      "allMethodsWon": {
+        "V1": 0,
+        "V2": 50,
+        "V3": 0,
+        "V4": 0,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F18-invoices-archive",
+      "familyCode": "F18",
+      "familyName": "Invoices Archive",
+      "version": "V4",
+      "variantName": "Awaiting-You Workbench",
+      "meanScore": 8.83,
+      "rank": 1,
+      "methodsWon": 49,
+      "path": "client-portal-lab/families/F18-invoices-archive/V4/index.html",
+      "filename": "F18-invoices-archive__V4.html",
+      "allMeans": {
+        "V1": 7.18,
+        "V2": 7.62,
+        "V3": 7.95,
+        "V4": 8.83,
+        "V5": 6.97
+      },
+      "allMethodsWon": {
+        "V1": 0,
+        "V2": 0,
+        "V3": 1,
+        "V4": 49,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F19-notifications-center",
+      "familyCode": "F19",
+      "familyName": "Notifications Center",
+      "version": "V3",
+      "variantName": "Split Triage Reader & Queue",
+      "meanScore": 8.72,
+      "rank": 1,
+      "methodsWon": 50,
+      "path": "client-portal-lab/families/F19-notifications-center/V3/index.html",
+      "filename": "F19-notifications-center__V3.html",
+      "allMeans": {
+        "V1": 6.96,
+        "V2": 7.1,
+        "V3": 8.72,
+        "V4": 8.1,
+        "V5": 7.55
+      },
+      "allMethodsWon": {
+        "V1": 0,
+        "V2": 0,
+        "V3": 50,
+        "V4": 2,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F20-profile-view-edit",
+      "familyCode": "F20",
+      "familyName": "Profile View + Edit",
+      "version": "V2",
+      "variantName": "Live Split Editor & Preview",
+      "meanScore": 8.9,
+      "rank": 1,
+      "methodsWon": 50,
+      "path": "client-portal-lab/families/F20-profile-view-edit/V2/index.html",
+      "filename": "F20-profile-view-edit__V2.html",
+      "allMeans": {
+        "V1": 7.05,
+        "V2": 8.9,
+        "V3": 7.25,
+        "V4": 7.68,
+        "V5": 8.12
+      },
+      "allMethodsWon": {
+        "V1": 0,
+        "V2": 50,
+        "V3": 0,
+        "V4": 0,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F21-settings",
+      "familyCode": "F21",
+      "familyName": "Settings (account/security/notifications/activity)",
+      "version": "V2",
+      "variantName": "Sticky Left-Rail Control Center",
+      "meanScore": 8.85,
+      "rank": 1,
+      "methodsWon": 50,
+      "path": "client-portal-lab/families/F21-settings/V2/index.html",
+      "filename": "F21-settings__V2.html",
+      "allMeans": {
+        "V1": 7.34,
+        "V2": 8.85,
+        "V3": 6.99,
+        "V4": 7.75,
+        "V5": 6.93
+      },
+      "allMethodsWon": {
+        "V1": 0,
+        "V2": 50,
+        "V3": 0,
+        "V4": 0,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F22-settings-files",
+      "familyCode": "F22",
+      "familyName": "Settings Files (grid/list/preview)",
+      "version": "V3",
+      "variantName": "Split Drive & Live Preview",
+      "meanScore": 8.91,
+      "rank": 1,
+      "methodsWon": 50,
+      "path": "client-portal-lab/families/F22-settings-files/V3/index.html",
+      "filename": "F22-settings-files__V3.html",
+      "allMeans": {
+        "V1": 7.51,
+        "V2": 7.73,
+        "V3": 8.91,
+        "V4": 7.22,
+        "V5": 6.82
+      },
+      "allMethodsWon": {
+        "V1": 0,
+        "V2": 0,
+        "V3": 50,
+        "V4": 0,
+        "V5": 0
+      }
+    },
+    {
+      "family": "F23-explore",
+      "familyCode": "F23",
+      "familyName": "Explore (Blog + Portfolio)",
+      "version": null,
+      "variantName": null,
+      "meanScore": 0.0,
+      "rank": null,
+      "methodsWon": 0,
+      "path": null,
+      "status": "NOT BUILT (scored 0)",
+      "filename": null
+    }
+  ]
+}

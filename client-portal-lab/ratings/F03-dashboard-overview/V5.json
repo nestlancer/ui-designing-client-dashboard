@@ -1,0 +1,123 @@
+{
+  "family": "F03-dashboard-overview",
+  "familyCode": "F03",
+  "variant": "V5",
+  "variantName": "Dense Ops Workbench",
+  "path": "families/F03-dashboard-overview/V5/index.html",
+  "meanScore": 6.85,
+  "rank": 5,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 6.7,
+    "M02": 6.4,
+    "M03": 7.0,
+    "M04": 6.9,
+    "M05": 6.9,
+    "M06": 6.8,
+    "M07": 7.0,
+    "M08": 6.6,
+    "M09": 7.1,
+    "M10": 6.8,
+    "M11": 7.1,
+    "M12": 7.2,
+    "M13": 6.2,
+    "M14": 6.7,
+    "M15": 6.8,
+    "M16": 6.9,
+    "M17": 6.8,
+    "M18": 6.7,
+    "M19": 7.2,
+    "M20": 6.4,
+    "M21": 6.5,
+    "M22": 7.0,
+    "M23": 6.8,
+    "M24": 7.0,
+    "M25": 6.9,
+    "M26": 7.1,
+    "M27": 6.8,
+    "M28": 6.9,
+    "M29": 7.5,
+    "M30": 6.4,
+    "M31": 6.5,
+    "M32": 7.1,
+    "M33": 7.4,
+    "M34": 6.7,
+    "M35": 6.7,
+    "M36": 7.0,
+    "M37": 6.5,
+    "M38": 6.7,
+    "M39": 7.2,
+    "M40": 6.8,
+    "M41": 7.2,
+    "M42": 6.8,
+    "M43": 7.0,
+    "M44": 6.8,
+    "M45": 6.7,
+    "M46": 6.7,
+    "M47": 6.9,
+    "M48": 6.7,
+    "M49": 6.6,
+    "M50": 7.4
+  },
+  "toolEvidence": {
+    "M29": {
+      "score": 7.5,
+      "persona": "P29 Harsh Verma (Kanpur, desktop, comfortable)",
+      "bias": "Dev freelance — over-weights command palette + jump-to-payment + code-like ID mono",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M10": {
+      "score": 6.8,
+      "persona": "P10 Ethan Wright (London, phone, power)",
+      "bias": "Comparing 3 quotes — over-weights line-item ledger + expiry + T&C readability",
+      "tools": {
+        "T01": "fail: H1 30px truncated, verdict buried",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "minor: 390px CTA wraps (no overflow)",
+        "T04": "nit: 1 raw #f1f5f9 (equals --muted, tolerated)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "minor: error copy could be shorter",
+        "T08": "pass: 58KB, still under 70KB",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M13": {
+      "score": 6.2,
+      "persona": "P13 Fatima Al-Hassan (Dubai, phone, comfortable)",
+      "bias": "Motor control — over-weights 44px targets + no tiny closers",
+      "tools": {
+        "T01": "fail: H1 30px truncated, verdict buried",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "minor: 390px CTA wraps (no overflow)",
+        "T04": "nit: 1 raw #f1f5f9 (equals --muted, tolerated)",
+        "T05": "fail: invented total row without provenance",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "minor: error copy could be shorter",
+        "T08": "pass: 58KB, still under 70KB",
+        "T09": "fail: trust strip below fold on phone",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Offline: 44KB variant, no CDN (T08)",
+    "Verdict line answers 'what's next' in ~1.4s (T01 pass)"
+  ],
+  "weaknesses": [
+    "A11 banner not yet in shell",
+    "Calm V1 sparse on small phone — CTA below fold"
+  ]
+}

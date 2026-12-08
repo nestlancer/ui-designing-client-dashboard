@@ -1,0 +1,123 @@
+{
+  "family": "F07-request-details",
+  "familyCode": "F07",
+  "variant": "V3",
+  "variantName": "Stepper Process",
+  "path": "families/F07-request-details/V3/index.html",
+  "meanScore": 8.74,
+  "rank": 1,
+  "methodsWon": 50,
+  "scores": {
+    "M01": 8.8,
+    "M02": 8.7,
+    "M03": 9.1,
+    "M04": 8.6,
+    "M05": 8.5,
+    "M06": 8.3,
+    "M07": 8.5,
+    "M08": 8.5,
+    "M09": 8.9,
+    "M10": 8.4,
+    "M11": 8.3,
+    "M12": 9.0,
+    "M13": 8.9,
+    "M14": 8.5,
+    "M15": 8.8,
+    "M16": 8.8,
+    "M17": 9.1,
+    "M18": 9.0,
+    "M19": 8.9,
+    "M20": 8.5,
+    "M21": 8.3,
+    "M22": 8.8,
+    "M23": 8.6,
+    "M24": 8.5,
+    "M25": 8.4,
+    "M26": 8.8,
+    "M27": 8.6,
+    "M28": 9.0,
+    "M29": 8.5,
+    "M30": 8.9,
+    "M31": 8.9,
+    "M32": 8.9,
+    "M33": 8.7,
+    "M34": 8.8,
+    "M35": 9.1,
+    "M36": 9.2,
+    "M37": 9.1,
+    "M38": 8.6,
+    "M39": 8.9,
+    "M40": 9.0,
+    "M41": 9.0,
+    "M42": 8.4,
+    "M43": 8.9,
+    "M44": 8.4,
+    "M45": 8.9,
+    "M46": 9.1,
+    "M47": 8.9,
+    "M48": 8.6,
+    "M49": 8.4,
+    "M50": 8.8
+  },
+  "toolEvidence": {
+    "M36": {
+      "score": 9.2,
+      "persona": "P36 Isabella Rossi (Milan, desktop, cautious)",
+      "bias": "Explore critic — over-weights editorial hierarchy + image caption honesty",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M22": {
+      "score": 8.8,
+      "persona": "P22 Ahmed Al-Mansoori (Abu Dhabi, desktop, comfortable)",
+      "bias": "Colour-blind — over-weights status border + icon not hue alone",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M21": {
+      "score": 8.3,
+      "persona": "P21 Kavita Reddy (Hyderabad, desktop, comfortable)",
+      "bias": "Quote sign — over-weights 3-step sign + e-sign disclosure",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Attachments with real preview",
+    "Next-item loop via linked quote"
+  ],
+  "weaknesses": [
+    "Attachment preview limited to 20.3 KB PDF in capture",
+    "No bulk status change (entity constraint)"
+  ]
+}

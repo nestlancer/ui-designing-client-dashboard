@@ -1,0 +1,123 @@
+{
+  "family": "F21-settings",
+  "familyCode": "F21",
+  "variant": "V3",
+  "variantName": "Dense Security & Audit Console",
+  "path": "families/F21-settings/V3/index.html",
+  "meanScore": 6.99,
+  "rank": 4,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.4,
+    "M02": 6.5,
+    "M03": 6.6,
+    "M04": 7.1,
+    "M05": 6.5,
+    "M06": 7.0,
+    "M07": 6.7,
+    "M08": 7.2,
+    "M09": 6.6,
+    "M10": 7.2,
+    "M11": 7.5,
+    "M12": 7.4,
+    "M13": 6.9,
+    "M14": 6.8,
+    "M15": 6.7,
+    "M16": 7.4,
+    "M17": 6.8,
+    "M18": 7.5,
+    "M19": 7.2,
+    "M20": 7.1,
+    "M21": 6.9,
+    "M22": 7.1,
+    "M23": 7.3,
+    "M24": 7.0,
+    "M25": 6.5,
+    "M26": 7.0,
+    "M27": 7.0,
+    "M28": 7.3,
+    "M29": 7.6,
+    "M30": 6.7,
+    "M31": 6.8,
+    "M32": 6.8,
+    "M33": 7.7,
+    "M34": 7.1,
+    "M35": 6.6,
+    "M36": 6.6,
+    "M37": 6.8,
+    "M38": 7.1,
+    "M39": 6.8,
+    "M40": 7.1,
+    "M41": 7.1,
+    "M42": 6.7,
+    "M43": 6.7,
+    "M44": 6.7,
+    "M45": 7.0,
+    "M46": 7.1,
+    "M47": 7.4,
+    "M48": 6.7,
+    "M49": 6.9,
+    "M50": 7.4
+  },
+  "toolEvidence": {
+    "M33": {
+      "score": 7.7,
+      "persona": "P33 David Park (Seoul, desktop, cautious)",
+      "bias": "Power ops — over-weights bulk + keyboard density + saved views",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M26": {
+      "score": 7.0,
+      "persona": "P26 Yuki Tanaka (Tokyo, desktop, comfortable)",
+      "bias": "Cross-currency ledger — over-weights currency + settled/outstanding grammar",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M25": {
+      "score": 6.5,
+      "persona": "P25 Sunita Joshi (Indore, desktop, comfortable)",
+      "bias": "Cautious NGO — over-weights empty-state honesty + help-hub guidance",
+      "tools": {
+        "T01": "fail: H1 30px truncated, verdict buried",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "minor: 390px CTA wraps (no overflow)",
+        "T04": "nit: 1 raw #f1f5f9 (equals --muted, tolerated)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "minor: error copy could be shorter",
+        "T08": "pass: 58KB, still under 70KB",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "18-switch matrix + quiet hours",
+    "Rebuilt activity: grouped+filtered+paginated (C10)"
+  ],
+  "weaknesses": [
+    "Console 1240px needs horizontal guard at 360",
+    "Hardening stepper extra steps"
+  ]
+}

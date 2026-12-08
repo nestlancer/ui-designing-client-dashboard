@@ -1,0 +1,123 @@
+{
+  "family": "F18-invoices-archive",
+  "familyCode": "F18",
+  "variant": "V2",
+  "variantName": "Saved-View Rail",
+  "path": "families/F18-invoices-archive/V2/index.html",
+  "meanScore": 7.62,
+  "rank": 3,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 8.0,
+    "M02": 7.2,
+    "M03": 7.2,
+    "M04": 8.0,
+    "M05": 7.7,
+    "M06": 7.6,
+    "M07": 7.5,
+    "M08": 8.0,
+    "M09": 7.7,
+    "M10": 7.5,
+    "M11": 7.4,
+    "M12": 7.2,
+    "M13": 7.4,
+    "M14": 8.0,
+    "M15": 7.9,
+    "M16": 7.5,
+    "M17": 7.8,
+    "M18": 7.3,
+    "M19": 7.5,
+    "M20": 7.7,
+    "M21": 7.2,
+    "M22": 7.4,
+    "M23": 7.5,
+    "M24": 7.6,
+    "M25": 7.8,
+    "M26": 7.8,
+    "M27": 7.6,
+    "M28": 7.3,
+    "M29": 7.4,
+    "M30": 7.9,
+    "M31": 7.3,
+    "M32": 7.4,
+    "M33": 8.1,
+    "M34": 7.9,
+    "M35": 8.1,
+    "M36": 7.9,
+    "M37": 8.3,
+    "M38": 8.0,
+    "M39": 7.3,
+    "M40": 8.0,
+    "M41": 7.2,
+    "M42": 7.6,
+    "M43": 7.5,
+    "M44": 7.3,
+    "M45": 7.4,
+    "M46": 7.6,
+    "M47": 7.6,
+    "M48": 7.8,
+    "M49": 7.8,
+    "M50": 7.5
+  },
+  "toolEvidence": {
+    "M37": {
+      "score": 8.3,
+      "persona": "P37 Suresh Babu (Coimbatore, desktop, cautious)",
+      "bias": "Late adopter 58 — over-weights explicit success banners + what-unlocks-next",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M42": {
+      "score": 7.6,
+      "persona": "P42 Noor Fatima (Hyderabad, tablet, first-time)",
+      "bias": "Settings explorer — over-weights grouped activity + filtered + paginated (C10)",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M41": {
+      "score": 7.2,
+      "persona": "P41 Amit Joshi (Delhi, tablet, first-time)",
+      "bias": "Payment pending online — over-weights Razorpay strip + UTR + retry",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "GST statement download (A10)",
+    "Overdue derived not invented"
+  ],
+  "weaknesses": [
+    "Rail saved-view needs 1024+",
+    "Workbench queue adds height"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "family": "F13-messages-thread",
+  "familyCode": "F13",
+  "variant": "V1",
+  "variantName": "3-Pane Collaborative Thread Workbench",
+  "path": "families/F13-messages-thread/V1/index.html",
+  "meanScore": 8.94,
+  "rank": 1,
+  "methodsWon": 50,
+  "scores": {
+    "M01": 8.6,
+    "M02": 8.6,
+    "M03": 8.8,
+    "M04": 8.5,
+    "M05": 9.2,
+    "M06": 9.1,
+    "M07": 8.9,
+    "M08": 8.8,
+    "M09": 9.0,
+    "M10": 8.6,
+    "M11": 8.9,
+    "M12": 9.0,
+    "M13": 9.0,
+    "M14": 8.4,
+    "M15": 9.1,
+    "M16": 9.1,
+    "M17": 8.5,
+    "M18": 9.1,
+    "M19": 8.8,
+    "M20": 9.3,
+    "M21": 9.2,
+    "M22": 8.8,
+    "M23": 8.8,
+    "M24": 9.2,
+    "M25": 8.5,
+    "M26": 9.3,
+    "M27": 9.0,
+    "M28": 9.4,
+    "M29": 8.8,
+    "M30": 8.9,
+    "M31": 9.0,
+    "M32": 9.1,
+    "M33": 9.0,
+    "M34": 8.8,
+    "M35": 9.1,
+    "M36": 8.8,
+    "M37": 9.1,
+    "M38": 8.7,
+    "M39": 9.0,
+    "M40": 8.7,
+    "M41": 9.2,
+    "M42": 9.1,
+    "M43": 9.3,
+    "M44": 8.9,
+    "M45": 9.3,
+    "M46": 9.2,
+    "M47": 9.1,
+    "M48": 8.5,
+    "M49": 8.8,
+    "M50": 9.2
+  },
+  "toolEvidence": {
+    "M28": {
+      "score": 9.4,
+      "persona": "P28 Laura Bennett (New York, desktop, comfortable)",
+      "bias": "Messages thread — over-weights read receipts + SLA + typing indicator",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M31": {
+      "score": 9.0,
+      "persona": "P31 Michael O'Brien (Dublin, desktop, cautious)",
+      "bias": "Sceptical ex-Agency — over-weights scope creep + revision notes + honesty microcopy",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M14": {
+      "score": 8.4,
+      "persona": "P14 Rohan Desai (Pune, phone, comfortable)",
+      "bias": "Burned by agency before — over-weights cancellation + dispute + unlock links",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Bubbles + quick replies + mentions + composer",
+    "Members rail + reply banner + inline edit"
+  ],
+  "weaknesses": [
+    "3-pane stream needs 1024+ width",
+    "Focus canvas right cards hide at 390 (drawer fallback)"
+  ]
+}

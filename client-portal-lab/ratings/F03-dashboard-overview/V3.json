@@ -1,0 +1,123 @@
+{
+  "family": "F03-dashboard-overview",
+  "familyCode": "F03",
+  "variant": "V3",
+  "variantName": "Awaiting-You Spine",
+  "path": "families/F03-dashboard-overview/V3/index.html",
+  "meanScore": 8.16,
+  "rank": 2,
+  "methodsWon": 2,
+  "scores": {
+    "M01": 8.1,
+    "M02": 7.7,
+    "M03": 7.8,
+    "M04": 8.1,
+    "M05": 7.9,
+    "M06": 8.0,
+    "M07": 8.4,
+    "M08": 7.7,
+    "M09": 8.4,
+    "M10": 8.4,
+    "M11": 8.2,
+    "M12": 8.1,
+    "M13": 8.3,
+    "M14": 8.0,
+    "M15": 8.3,
+    "M16": 8.5,
+    "M17": 8.2,
+    "M18": 7.9,
+    "M19": 8.5,
+    "M20": 8.1,
+    "M21": 8.1,
+    "M22": 7.8,
+    "M23": 8.3,
+    "M24": 8.4,
+    "M25": 8.3,
+    "M26": 7.9,
+    "M27": 8.4,
+    "M28": 7.7,
+    "M29": 8.0,
+    "M30": 8.2,
+    "M31": 8.3,
+    "M32": 8.2,
+    "M33": 8.6,
+    "M34": 8.3,
+    "M35": 8.6,
+    "M36": 8.4,
+    "M37": 8.0,
+    "M38": 8.1,
+    "M39": 8.0,
+    "M40": 7.8,
+    "M41": 8.3,
+    "M42": 8.7,
+    "M43": 8.3,
+    "M44": 8.1,
+    "M45": 8.1,
+    "M46": 7.7,
+    "M47": 8.4,
+    "M48": 8.2,
+    "M49": 8.3,
+    "M50": 7.7
+  },
+  "toolEvidence": {
+    "M42": {
+      "score": 8.7,
+      "persona": "P42 Noor Fatima (Hyderabad, tablet, first-time)",
+      "bias": "Settings explorer — over-weights grouped activity + filtered + paginated (C10)",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M32": {
+      "score": 8.2,
+      "persona": "P32 Pooja Malhotra (Mumbai, desktop, cautious)",
+      "bias": "Low bandwidth mobile — over-weights ≤70KB budget + lazy + offline",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M50": {
+      "score": 7.7,
+      "persona": "P50 Mohammed Irfan (Hyderabad, tablet, sceptical)",
+      "bias": "Colour-blind sceptic — over-weights border+icon status not hue",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Awaiting-you centre reuses milestone pattern (KEEP)",
+    "AA badges icon+colour+text (C4)"
+  ],
+  "weaknesses": [
+    "Health Bento needs legend for KPI wall",
+    "A11 banner not yet in shell"
+  ]
+}

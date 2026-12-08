@@ -1,0 +1,123 @@
+{
+  "family": "F13-messages-thread",
+  "familyCode": "F13",
+  "variant": "V3",
+  "variantName": "Focus Canvas & Context Cards",
+  "path": "families/F13-messages-thread/V3/index.html",
+  "meanScore": 7.77,
+  "rank": 2,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.4,
+    "M02": 7.7,
+    "M03": 7.9,
+    "M04": 7.9,
+    "M05": 8.0,
+    "M06": 7.3,
+    "M07": 8.0,
+    "M08": 7.6,
+    "M09": 7.6,
+    "M10": 7.3,
+    "M11": 8.2,
+    "M12": 7.7,
+    "M13": 7.9,
+    "M14": 8.1,
+    "M15": 7.5,
+    "M16": 7.7,
+    "M17": 8.1,
+    "M18": 7.5,
+    "M19": 8.0,
+    "M20": 8.0,
+    "M21": 8.0,
+    "M22": 8.0,
+    "M23": 7.6,
+    "M24": 7.4,
+    "M25": 7.5,
+    "M26": 7.3,
+    "M27": 7.3,
+    "M28": 8.3,
+    "M29": 7.5,
+    "M30": 7.3,
+    "M31": 7.9,
+    "M32": 7.9,
+    "M33": 8.0,
+    "M34": 7.7,
+    "M35": 7.3,
+    "M36": 7.6,
+    "M37": 8.0,
+    "M38": 7.9,
+    "M39": 7.7,
+    "M40": 8.0,
+    "M41": 8.0,
+    "M42": 8.1,
+    "M43": 7.9,
+    "M44": 7.7,
+    "M45": 8.0,
+    "M46": 7.9,
+    "M47": 7.4,
+    "M48": 8.2,
+    "M49": 8.0,
+    "M50": 7.6
+  },
+  "toolEvidence": {
+    "M28": {
+      "score": 8.3,
+      "persona": "P28 Laura Bennett (New York, desktop, comfortable)",
+      "bias": "Messages thread — over-weights read receipts + SLA + typing indicator",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M43": {
+      "score": 7.9,
+      "persona": "P43 Carlos Mendez (Mexico City, tablet, first-time)",
+      "bias": "LATAM other geo — over-weights settled vs outstanding + receipt clarity",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M35": {
+      "score": 7.3,
+      "persona": "P35 Hassan Ali (Cairo, desktop, cautious)",
+      "bias": "Keyboard-only reviewer — over-weights tab focus order + skip link",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Read receipts + typing + SLA (ADD)",
+    "Attachment handling honest"
+  ],
+  "weaknesses": [
+    "Focus canvas right cards hide at 390 (drawer fallback)",
+    "Typing indicator demo-only (no live socket, labelled)"
+  ]
+}

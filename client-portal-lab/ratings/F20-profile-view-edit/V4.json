@@ -1,0 +1,123 @@
+{
+  "family": "F20-profile-view-edit",
+  "familyCode": "F20",
+  "variant": "V4",
+  "variantName": "Modular Bento Inline Workbench",
+  "path": "families/F20-profile-view-edit/V4/index.html",
+  "meanScore": 7.68,
+  "rank": 3,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.8,
+    "M02": 8.1,
+    "M03": 7.3,
+    "M04": 7.8,
+    "M05": 7.3,
+    "M06": 7.6,
+    "M07": 7.6,
+    "M08": 7.1,
+    "M09": 8.0,
+    "M10": 7.8,
+    "M11": 7.1,
+    "M12": 7.6,
+    "M13": 7.8,
+    "M14": 7.7,
+    "M15": 7.9,
+    "M16": 7.4,
+    "M17": 8.1,
+    "M18": 7.3,
+    "M19": 8.0,
+    "M20": 8.1,
+    "M21": 8.1,
+    "M22": 7.6,
+    "M23": 8.2,
+    "M24": 7.5,
+    "M25": 7.3,
+    "M26": 8.1,
+    "M27": 7.8,
+    "M28": 7.9,
+    "M29": 7.4,
+    "M30": 7.5,
+    "M31": 7.3,
+    "M32": 7.4,
+    "M33": 7.6,
+    "M34": 7.7,
+    "M35": 7.6,
+    "M36": 8.3,
+    "M37": 7.4,
+    "M38": 7.6,
+    "M39": 7.5,
+    "M40": 7.8,
+    "M41": 7.4,
+    "M42": 8.3,
+    "M43": 8.0,
+    "M44": 7.5,
+    "M45": 7.8,
+    "M46": 7.7,
+    "M47": 7.3,
+    "M48": 7.9,
+    "M49": 7.4,
+    "M50": 7.6
+  },
+  "toolEvidence": {
+    "M36": {
+      "score": 8.3,
+      "persona": "P36 Isabella Rossi (Milan, desktop, cautious)",
+      "bias": "Explore critic — over-weights editorial hierarchy + image caption honesty",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M06": {
+      "score": 7.6,
+      "persona": "P06 Sarah Chen (Austin, phone, power)",
+      "bias": "Hierarchy in <2s — over-weights H1 verdict + CTA position",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M11": {
+      "score": 7.1,
+      "persona": "P11 Neha Gupta (Hyderabad, phone, comfortable)",
+      "bias": "Needs invoice date + total row → over-weights F18 ledger completeness",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Empty teaches next step",
+    "Dropzone styled"
+  ],
+  "weaknesses": [
+    "Bento grid gaps at 768",
+    "Editorial card 800px centred — phone full width"
+  ]
+}

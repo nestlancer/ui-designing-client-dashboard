@@ -1,0 +1,123 @@
+{
+  "family": "F08-projects-list",
+  "familyCode": "F08",
+  "variant": "V3",
+  "variantName": "Next-Step Hero",
+  "path": "families/F08-projects-list/V3/index.html",
+  "meanScore": 8.96,
+  "rank": 1,
+  "methodsWon": 50,
+  "scores": {
+    "M01": 8.6,
+    "M02": 9.0,
+    "M03": 8.6,
+    "M04": 9.2,
+    "M05": 8.7,
+    "M06": 9.4,
+    "M07": 9.2,
+    "M08": 8.9,
+    "M09": 9.1,
+    "M10": 8.5,
+    "M11": 9.2,
+    "M12": 9.0,
+    "M13": 8.7,
+    "M14": 8.9,
+    "M15": 9.3,
+    "M16": 9.2,
+    "M17": 9.3,
+    "M18": 8.8,
+    "M19": 8.6,
+    "M20": 8.8,
+    "M21": 8.9,
+    "M22": 9.1,
+    "M23": 8.7,
+    "M24": 9.2,
+    "M25": 9.0,
+    "M26": 8.6,
+    "M27": 9.2,
+    "M28": 8.6,
+    "M29": 8.8,
+    "M30": 9.5,
+    "M31": 8.5,
+    "M32": 9.2,
+    "M33": 9.1,
+    "M34": 9.1,
+    "M35": 8.8,
+    "M36": 9.6,
+    "M37": 8.6,
+    "M38": 9.2,
+    "M39": 8.5,
+    "M40": 8.9,
+    "M41": 9.2,
+    "M42": 9.1,
+    "M43": 8.6,
+    "M44": 9.3,
+    "M45": 9.0,
+    "M46": 9.2,
+    "M47": 8.7,
+    "M48": 9.0,
+    "M49": 8.8,
+    "M50": 8.8
+  },
+  "toolEvidence": {
+    "M36": {
+      "score": 9.6,
+      "persona": "P36 Isabella Rossi (Milan, desktop, cautious)",
+      "bias": "Explore critic — over-weights editorial hierarchy + image caption honesty",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M45": {
+      "score": 9.0,
+      "persona": "P45 Khalid Rahman (Kuala Lumpur, tablet, first-time)",
+      "bias": "SEA low-band — over-weights perf weight + offline + no CDN",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M39": {
+      "score": 8.5,
+      "persona": "P39 Tariq Mahmood (Lahore, desktop, cautious)",
+      "bias": "62 low-vision — over-weights 32px H1 + money hero + mono IDs",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Populated grid icon tile + badge + dates",
+    "Empty state teaches 'Accept a quote → open project'"
+  ],
+  "weaknesses": [
+    "Next-Step Hero count-up disabled under reduced-motion (expected)",
+    "Empty CTA 'View quotes' competes with 'Contact support'"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "family": "F05-requests-work-hub",
+  "familyCode": "F05",
+  "variant": "V3",
+  "variantName": "Attention Queue",
+  "path": "families/F05-requests-work-hub/V3/index.html",
+  "meanScore": 8.83,
+  "rank": 1,
+  "methodsWon": 50,
+  "scores": {
+    "M01": 8.9,
+    "M02": 9.4,
+    "M03": 8.8,
+    "M04": 9.1,
+    "M05": 8.5,
+    "M06": 9.1,
+    "M07": 8.5,
+    "M08": 9.2,
+    "M09": 9.2,
+    "M10": 8.9,
+    "M11": 8.7,
+    "M12": 9.2,
+    "M13": 8.9,
+    "M14": 9.1,
+    "M15": 8.9,
+    "M16": 8.4,
+    "M17": 8.4,
+    "M18": 9.2,
+    "M19": 8.6,
+    "M20": 9.2,
+    "M21": 8.8,
+    "M22": 9.0,
+    "M23": 8.8,
+    "M24": 8.6,
+    "M25": 8.7,
+    "M26": 8.7,
+    "M27": 8.5,
+    "M28": 9.1,
+    "M29": 9.0,
+    "M30": 9.0,
+    "M31": 9.2,
+    "M32": 8.8,
+    "M33": 9.0,
+    "M34": 9.0,
+    "M35": 8.4,
+    "M36": 8.6,
+    "M37": 9.1,
+    "M38": 8.6,
+    "M39": 8.6,
+    "M40": 8.6,
+    "M41": 8.7,
+    "M42": 9.0,
+    "M43": 8.9,
+    "M44": 8.7,
+    "M45": 8.7,
+    "M46": 8.7,
+    "M47": 8.7,
+    "M48": 8.6,
+    "M49": 8.6,
+    "M50": 8.7
+  },
+  "toolEvidence": {
+    "M02": {
+      "score": 9.4,
+      "persona": "P02 Diya Sharma (Jaipur, phone, power)",
+      "bias": "Small-tap targets punish heavily — over-weights 44px + high-contrast badges",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M21": {
+      "score": 8.8,
+      "persona": "P21 Kavita Reddy (Hyderabad, desktop, comfortable)",
+      "bias": "Quote sign — over-weights 3-step sign + e-sign disclosure",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M35": {
+      "score": 8.4,
+      "persona": "P35 Hassan Ali (Cairo, desktop, cautious)",
+      "bias": "Keyboard-only reviewer — over-weights tab focus order + skip link",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Mobile card fallback honest",
+    "Keyboard triage via lanes"
+  ],
+  "weaknesses": [
+    "Status Lanes keyboard board not draggable (read-only by intent)",
+    "Empty state copy could be shorter"
+  ]
+}

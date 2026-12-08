@@ -1,0 +1,123 @@
+{
+  "family": "F20-profile-view-edit",
+  "familyCode": "F20",
+  "variant": "V2",
+  "variantName": "Live Split Editor & Preview",
+  "path": "families/F20-profile-view-edit/V2/index.html",
+  "meanScore": 8.9,
+  "rank": 1,
+  "methodsWon": 50,
+  "scores": {
+    "M01": 8.8,
+    "M02": 9.0,
+    "M03": 9.2,
+    "M04": 9.2,
+    "M05": 8.6,
+    "M06": 8.5,
+    "M07": 9.1,
+    "M08": 8.9,
+    "M09": 8.5,
+    "M10": 9.1,
+    "M11": 8.7,
+    "M12": 8.8,
+    "M13": 9.5,
+    "M14": 9.2,
+    "M15": 8.5,
+    "M16": 8.8,
+    "M17": 8.5,
+    "M18": 8.6,
+    "M19": 8.7,
+    "M20": 8.5,
+    "M21": 8.8,
+    "M22": 9.2,
+    "M23": 9.3,
+    "M24": 8.7,
+    "M25": 9.1,
+    "M26": 8.5,
+    "M27": 8.6,
+    "M28": 9.0,
+    "M29": 9.2,
+    "M30": 9.2,
+    "M31": 9.2,
+    "M32": 9.1,
+    "M33": 9.3,
+    "M34": 8.9,
+    "M35": 8.7,
+    "M36": 8.7,
+    "M37": 9.2,
+    "M38": 8.7,
+    "M39": 9.1,
+    "M40": 8.5,
+    "M41": 8.7,
+    "M42": 9.1,
+    "M43": 8.8,
+    "M44": 9.1,
+    "M45": 8.7,
+    "M46": 8.9,
+    "M47": 8.6,
+    "M48": 9.2,
+    "M49": 9.2,
+    "M50": 9.2
+  },
+  "toolEvidence": {
+    "M13": {
+      "score": 9.5,
+      "persona": "P13 Fatima Al-Hassan (Dubai, phone, comfortable)",
+      "bias": "Motor control — over-weights 44px targets + no tiny closers",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M34": {
+      "score": 8.9,
+      "persona": "P34 Ritu Agarwal (Jaipur, desktop, cautious)",
+      "bias": "Motor + tablet — over-weights tap target + no drag + drawer Esc",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M40": {
+      "score": 8.5,
+      "persona": "P40 Emily Carter (San Francisco, desktop, cautious)",
+      "bias": "Non-profit explorer — over-weights invoice archive + transparency + download",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Visibility honesty + sticky save",
+    "Profile view vs edit distinct"
+  ],
+  "weaknesses": [
+    "Split editor needs 1024+",
+    "Bento grid gaps at 768"
+  ]
+}

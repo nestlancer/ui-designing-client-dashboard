@@ -1,0 +1,123 @@
+{
+  "family": "F22-settings-files",
+  "familyCode": "F22",
+  "variant": "V3",
+  "variantName": "Split Drive & Live Preview",
+  "path": "families/F22-settings-files/V3/index.html",
+  "meanScore": 8.91,
+  "rank": 1,
+  "methodsWon": 50,
+  "scores": {
+    "M01": 8.4,
+    "M02": 9.1,
+    "M03": 8.4,
+    "M04": 9.1,
+    "M05": 9.2,
+    "M06": 8.9,
+    "M07": 9.1,
+    "M08": 8.9,
+    "M09": 9.1,
+    "M10": 9.1,
+    "M11": 9.1,
+    "M12": 8.5,
+    "M13": 8.7,
+    "M14": 8.8,
+    "M15": 8.9,
+    "M16": 8.4,
+    "M17": 8.8,
+    "M18": 8.8,
+    "M19": 9.0,
+    "M20": 9.1,
+    "M21": 8.6,
+    "M22": 8.5,
+    "M23": 8.5,
+    "M24": 8.8,
+    "M25": 9.0,
+    "M26": 9.2,
+    "M27": 9.1,
+    "M28": 8.6,
+    "M29": 9.3,
+    "M30": 9.1,
+    "M31": 8.9,
+    "M32": 9.2,
+    "M33": 8.8,
+    "M34": 8.9,
+    "M35": 8.6,
+    "M36": 9.3,
+    "M37": 9.1,
+    "M38": 9.2,
+    "M39": 9.1,
+    "M40": 9.3,
+    "M41": 8.9,
+    "M42": 8.9,
+    "M43": 8.6,
+    "M44": 9.1,
+    "M45": 8.8,
+    "M46": 9.2,
+    "M47": 8.7,
+    "M48": 9.0,
+    "M49": 8.5,
+    "M50": 9.2
+  },
+  "toolEvidence": {
+    "M29": {
+      "score": 9.3,
+      "persona": "P29 Harsh Verma (Kanpur, desktop, comfortable)",
+      "bias": "Dev freelance — over-weights command palette + jump-to-payment + code-like ID mono",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M06": {
+      "score": 8.9,
+      "persona": "P06 Sarah Chen (Austin, phone, power)",
+      "bias": "Hierarchy in <2s — over-weights H1 verdict + CTA position",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M16": {
+      "score": 8.4,
+      "persona": "P16 Rajesh Kumar (Lucknow, desktop, comfortable)",
+      "bias": "Return to pay ₹1.5L — over-weights ONE primary checkout CTA + trust chip",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Real preview content (no blank modal)",
+    "No invented column-settings persistence"
+  ],
+  "weaknesses": [
+    "Drive 3-pane needs 1024+",
+    "Vault stepper extra navigation"
+  ]
+}

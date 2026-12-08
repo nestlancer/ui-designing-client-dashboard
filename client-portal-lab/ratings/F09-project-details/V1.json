@@ -1,0 +1,123 @@
+{
+  "family": "F09-project-details",
+  "familyCode": "F09",
+  "variant": "V1",
+  "variantName": "Classic Cockpit",
+  "path": "families/F09-project-details/V1/index.html",
+  "meanScore": 7.48,
+  "rank": 3,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.7,
+    "M02": 7.3,
+    "M03": 7.8,
+    "M04": 7.1,
+    "M05": 7.2,
+    "M06": 7.8,
+    "M07": 7.7,
+    "M08": 7.5,
+    "M09": 7.4,
+    "M10": 7.5,
+    "M11": 7.3,
+    "M12": 7.9,
+    "M13": 7.6,
+    "M14": 7.2,
+    "M15": 7.6,
+    "M16": 7.4,
+    "M17": 7.5,
+    "M18": 8.0,
+    "M19": 7.4,
+    "M20": 7.8,
+    "M21": 7.2,
+    "M22": 7.1,
+    "M23": 7.4,
+    "M24": 8.0,
+    "M25": 7.8,
+    "M26": 7.1,
+    "M27": 7.1,
+    "M28": 7.8,
+    "M29": 7.8,
+    "M30": 7.3,
+    "M31": 8.0,
+    "M32": 7.3,
+    "M33": 7.1,
+    "M34": 7.8,
+    "M35": 7.5,
+    "M36": 7.2,
+    "M37": 7.9,
+    "M38": 7.9,
+    "M39": 7.4,
+    "M40": 7.1,
+    "M41": 7.1,
+    "M42": 7.5,
+    "M43": 7.2,
+    "M44": 7.3,
+    "M45": 7.2,
+    "M46": 7.2,
+    "M47": 7.8,
+    "M48": 7.2,
+    "M49": 7.9,
+    "M50": 7.3
+  },
+  "toolEvidence": {
+    "M18": {
+      "score": 8.0,
+      "persona": "P18 Omar Farouk (Riyadh, desktop, comfortable)",
+      "bias": "Heavy user of invoices — over-weights GST statement + date + status wall",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M09": {
+      "score": 7.4,
+      "persona": "P09 Aisha Khan (Mumbai, phone, power)",
+      "bias": "Screen reader + phone — over-weights landmarks + heading order + live regions",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M41": {
+      "score": 7.1,
+      "persona": "P41 Amit Joshi (Delhi, tablet, first-time)",
+      "bias": "Payment pending online — over-weights Razorpay strip + UTR + retry",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "6 tabs switch in-page with arrow-key nav",
+    "Milestone locks + deliverable approve/reject-revision (ADD)"
+  ],
+  "weaknesses": [
+    "Classic Cockpit scroll depth highest (all 6 tabs in one scroll)",
+    "One Story chapter tabs become 390px stacked pills"
+  ]
+}

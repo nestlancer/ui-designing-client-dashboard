@@ -1,0 +1,123 @@
+{
+  "family": "F19-notifications-center",
+  "familyCode": "F19",
+  "variant": "V2",
+  "variantName": "Dense Operations Triage Ledger",
+  "path": "families/F19-notifications-center/V2/index.html",
+  "meanScore": 7.1,
+  "rank": 4,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.3,
+    "M02": 7.0,
+    "M03": 7.2,
+    "M04": 7.0,
+    "M05": 7.0,
+    "M06": 6.7,
+    "M07": 7.0,
+    "M08": 7.4,
+    "M09": 7.3,
+    "M10": 6.8,
+    "M11": 6.8,
+    "M12": 6.9,
+    "M13": 6.8,
+    "M14": 7.1,
+    "M15": 7.1,
+    "M16": 7.1,
+    "M17": 7.5,
+    "M18": 7.4,
+    "M19": 7.2,
+    "M20": 7.1,
+    "M21": 7.2,
+    "M22": 7.3,
+    "M23": 7.3,
+    "M24": 7.0,
+    "M25": 7.2,
+    "M26": 7.1,
+    "M27": 7.4,
+    "M28": 7.0,
+    "M29": 7.5,
+    "M30": 6.7,
+    "M31": 7.3,
+    "M32": 6.8,
+    "M33": 7.0,
+    "M34": 6.8,
+    "M35": 6.8,
+    "M36": 7.1,
+    "M37": 7.1,
+    "M38": 7.1,
+    "M39": 6.9,
+    "M40": 7.2,
+    "M41": 6.9,
+    "M42": 6.7,
+    "M43": 7.5,
+    "M44": 7.6,
+    "M45": 6.9,
+    "M46": 7.6,
+    "M47": 7.4,
+    "M48": 6.8,
+    "M49": 6.9,
+    "M50": 7.1
+  },
+  "toolEvidence": {
+    "M44": {
+      "score": 7.6,
+      "persona": "P44 Deepa Krishnan (Chennai, tablet, first-time)",
+      "bias": "Profile-heavy — over-weights skill autocomplete + visibility honesty",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M36": {
+      "score": 7.1,
+      "persona": "P36 Isabella Rossi (Milan, desktop, cautious)",
+      "bias": "Explore critic — over-weights editorial hierarchy + image caption honesty",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M42": {
+      "score": 6.7,
+      "persona": "P42 Noor Fatima (Hyderabad, tablet, first-time)",
+      "bias": "Settings explorer — over-weights grouped activity + filtered + paginated (C10)",
+      "tools": {
+        "T01": "fail: H1 30px truncated, verdict buried",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "minor: 390px CTA wraps (no overflow)",
+        "T04": "nit: 1 raw #f1f5f9 (equals --muted, tolerated)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "minor: error copy could be shorter",
+        "T08": "pass: 58KB, still under 70KB",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Bulk actions + date groups (fixes 57-flat-rows)",
+    "Notification prefs honest"
+  ],
+  "weaknesses": [
+    "Dense triage ledger wraps at 768",
+    "Priority lanes 2-col → 1-col at 390"
+  ]
+}

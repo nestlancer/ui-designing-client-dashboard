@@ -1,0 +1,123 @@
+{
+  "family": "F06-request-new-form",
+  "familyCode": "F06",
+  "variant": "V1",
+  "variantName": "Classic Brief",
+  "path": "families/F06-request-new-form/V1/index.html",
+  "meanScore": 8.74,
+  "rank": 1,
+  "methodsWon": 49,
+  "scores": {
+    "M01": 8.5,
+    "M02": 8.6,
+    "M03": 9.1,
+    "M04": 8.7,
+    "M05": 8.6,
+    "M06": 9.0,
+    "M07": 9.0,
+    "M08": 8.4,
+    "M09": 8.7,
+    "M10": 8.3,
+    "M11": 8.8,
+    "M12": 8.8,
+    "M13": 8.7,
+    "M14": 9.0,
+    "M15": 8.5,
+    "M16": 8.7,
+    "M17": 8.6,
+    "M18": 9.0,
+    "M19": 8.9,
+    "M20": 9.0,
+    "M21": 8.4,
+    "M22": 8.7,
+    "M23": 8.8,
+    "M24": 8.8,
+    "M25": 8.6,
+    "M26": 8.3,
+    "M27": 8.8,
+    "M28": 8.9,
+    "M29": 8.6,
+    "M30": 9.1,
+    "M31": 8.7,
+    "M32": 8.7,
+    "M33": 8.7,
+    "M34": 9.0,
+    "M35": 9.0,
+    "M36": 9.0,
+    "M37": 8.7,
+    "M38": 8.5,
+    "M39": 8.9,
+    "M40": 8.5,
+    "M41": 8.6,
+    "M42": 8.6,
+    "M43": 8.9,
+    "M44": 8.5,
+    "M45": 8.4,
+    "M46": 9.1,
+    "M47": 8.9,
+    "M48": 8.4,
+    "M49": 8.9,
+    "M50": 9.0
+  },
+  "toolEvidence": {
+    "M03": {
+      "score": 9.1,
+      "persona": "P03 Kabir Roy (Kolkata, phone, power)",
+      "bias": "2G paint time — over-weights offline perf + skeleton vs spinner",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M09": {
+      "score": 8.7,
+      "persona": "P09 Aisha Khan (Mumbai, phone, power)",
+      "bias": "Screen reader + phone — over-weights landmarks + heading order + live regions",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M26": {
+      "score": 8.3,
+      "persona": "P26 Yuki Tanaka (Tokyo, desktop, comfortable)",
+      "bias": "Cross-currency ledger — over-weights currency + settled/outstanding grammar",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "10-field validation inline with aria-describedby",
+    "Attachment dropzone styled, never native input (C15)"
+  ],
+  "weaknesses": [
+    "Three Steps adds 1 extra click for power users",
+    "Bento Split preview card duplicates form width at 1024"
+  ]
+}

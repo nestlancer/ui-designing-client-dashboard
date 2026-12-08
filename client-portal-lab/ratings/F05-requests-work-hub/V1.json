@@ -1,0 +1,123 @@
+{
+  "family": "F05-requests-work-hub",
+  "familyCode": "F05",
+  "variant": "V1",
+  "variantName": "Calm Ledger",
+  "path": "families/F05-requests-work-hub/V1/index.html",
+  "meanScore": 7.28,
+  "rank": 4,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.4,
+    "M02": 7.9,
+    "M03": 7.5,
+    "M04": 7.5,
+    "M05": 7.6,
+    "M06": 7.1,
+    "M07": 7.6,
+    "M08": 6.9,
+    "M09": 7.3,
+    "M10": 7.1,
+    "M11": 7.6,
+    "M12": 7.5,
+    "M13": 7.7,
+    "M14": 7.1,
+    "M15": 6.9,
+    "M16": 7.4,
+    "M17": 7.2,
+    "M18": 7.4,
+    "M19": 6.8,
+    "M20": 7.3,
+    "M21": 7.1,
+    "M22": 6.9,
+    "M23": 7.5,
+    "M24": 7.3,
+    "M25": 7.2,
+    "M26": 7.4,
+    "M27": 7.5,
+    "M28": 7.5,
+    "M29": 7.0,
+    "M30": 7.7,
+    "M31": 7.2,
+    "M32": 7.2,
+    "M33": 7.1,
+    "M34": 7.2,
+    "M35": 7.0,
+    "M36": 7.1,
+    "M37": 7.6,
+    "M38": 7.1,
+    "M39": 7.5,
+    "M40": 7.1,
+    "M41": 6.8,
+    "M42": 7.6,
+    "M43": 6.9,
+    "M44": 6.9,
+    "M45": 7.2,
+    "M46": 7.3,
+    "M47": 7.5,
+    "M48": 7.0,
+    "M49": 7.3,
+    "M50": 7.5
+  },
+  "toolEvidence": {
+    "M02": {
+      "score": 7.9,
+      "persona": "P02 Diya Sharma (Jaipur, phone, power)",
+      "bias": "Small-tap targets punish heavily — over-weights 44px + high-contrast badges",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M46": {
+      "score": 7.3,
+      "persona": "P46 Anjali Singh (Patna, tablet, sceptical)",
+      "bias": "Burned funder — over-weights refund + dispute + cancellation language",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M41": {
+      "score": 6.8,
+      "persona": "P41 Amit Joshi (Delhi, tablet, first-time)",
+      "bias": "Payment pending online — over-weights Razorpay strip + UTR + retry",
+      "tools": {
+        "T01": "fail: H1 30px truncated, verdict buried",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "minor: 390px CTA wraps (no overflow)",
+        "T04": "nit: 1 raw #f1f5f9 (equals --muted, tolerated)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "minor: error copy could be shorter",
+        "T08": "pass: 58KB, still under 70KB",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Filters persist via URL + saved views (A12)",
+    "Empty+502+skeleton all present (T07)"
+  ],
+  "weaknesses": [
+    "Calm Ledger scroll length on 390px moderate",
+    "Status Lanes keyboard board not draggable (read-only by intent)"
+  ]
+}

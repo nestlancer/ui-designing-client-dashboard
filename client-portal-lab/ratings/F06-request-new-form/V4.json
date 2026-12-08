@@ -1,0 +1,123 @@
+{
+  "family": "F06-request-new-form",
+  "familyCode": "F06",
+  "variant": "V4",
+  "variantName": "Guided Narrative",
+  "path": "families/F06-request-new-form/V4/index.html",
+  "meanScore": 7.86,
+  "rank": 3,
+  "methodsWon": 1,
+  "scores": {
+    "M01": 7.8,
+    "M02": 7.5,
+    "M03": 7.4,
+    "M04": 7.7,
+    "M05": 7.7,
+    "M06": 7.7,
+    "M07": 7.6,
+    "M08": 7.7,
+    "M09": 8.0,
+    "M10": 8.0,
+    "M11": 8.3,
+    "M12": 7.7,
+    "M13": 7.7,
+    "M14": 7.9,
+    "M15": 7.9,
+    "M16": 7.5,
+    "M17": 8.3,
+    "M18": 8.2,
+    "M19": 8.4,
+    "M20": 8.2,
+    "M21": 7.5,
+    "M22": 8.2,
+    "M23": 7.8,
+    "M24": 8.0,
+    "M25": 7.8,
+    "M26": 7.8,
+    "M27": 8.0,
+    "M28": 8.0,
+    "M29": 7.4,
+    "M30": 7.6,
+    "M31": 7.7,
+    "M32": 8.0,
+    "M33": 7.7,
+    "M34": 8.0,
+    "M35": 7.7,
+    "M36": 7.8,
+    "M37": 8.5,
+    "M38": 8.5,
+    "M39": 8.0,
+    "M40": 8.2,
+    "M41": 7.4,
+    "M42": 8.0,
+    "M43": 7.8,
+    "M44": 7.8,
+    "M45": 7.4,
+    "M46": 7.7,
+    "M47": 7.9,
+    "M48": 8.0,
+    "M49": 7.4,
+    "M50": 8.3
+  },
+  "toolEvidence": {
+    "M37": {
+      "score": 8.5,
+      "persona": "P37 Suresh Babu (Coimbatore, desktop, cautious)",
+      "bias": "Late adopter 58 — over-weights explicit success banners + what-unlocks-next",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M23": {
+      "score": 7.8,
+      "persona": "P23 Sophie Laurent (Paris, desktop, comfortable)",
+      "bias": "Browsing Explore — over-weights editorial cards + portal brand voice",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M49": {
+      "score": 7.4,
+      "persona": "P49 Jennifer Lee (Toronto, tablet, sceptical)",
+      "bias": "Sceptical educator — over-weights revision loop + rejection reasons",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Sticky footer + help popovers",
+    "State completeness: success + error"
+  ],
+  "weaknesses": [
+    "Wizard Back must preserve files (tested via jsdom, not Chromium)",
+    "Three Steps adds 1 extra click for power users"
+  ]
+}

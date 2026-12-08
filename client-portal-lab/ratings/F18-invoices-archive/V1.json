@@ -1,0 +1,123 @@
+{
+  "family": "F18-invoices-archive",
+  "familyCode": "F18",
+  "variant": "V1",
+  "variantName": "Dense Invoice Ledger",
+  "path": "families/F18-invoices-archive/V1/index.html",
+  "meanScore": 7.18,
+  "rank": 4,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.9,
+    "M02": 6.4,
+    "M03": 6.4,
+    "M04": 7.4,
+    "M05": 7.1,
+    "M06": 6.7,
+    "M07": 6.7,
+    "M08": 7.8,
+    "M09": 6.6,
+    "M10": 7.3,
+    "M11": 7.3,
+    "M12": 7.0,
+    "M13": 6.8,
+    "M14": 7.0,
+    "M15": 7.2,
+    "M16": 7.2,
+    "M17": 7.0,
+    "M18": 7.3,
+    "M19": 7.3,
+    "M20": 7.2,
+    "M21": 7.0,
+    "M22": 7.0,
+    "M23": 7.2,
+    "M24": 7.3,
+    "M25": 6.8,
+    "M26": 7.5,
+    "M27": 6.6,
+    "M28": 7.4,
+    "M29": 7.9,
+    "M30": 7.0,
+    "M31": 7.6,
+    "M32": 7.0,
+    "M33": 7.6,
+    "M34": 7.2,
+    "M35": 7.1,
+    "M36": 6.7,
+    "M37": 7.2,
+    "M38": 7.6,
+    "M39": 7.4,
+    "M40": 7.2,
+    "M41": 7.6,
+    "M42": 6.9,
+    "M43": 7.6,
+    "M44": 7.1,
+    "M45": 6.6,
+    "M46": 7.7,
+    "M47": 7.8,
+    "M48": 7.2,
+    "M49": 7.4,
+    "M50": 7.2
+  },
+  "toolEvidence": {
+    "M01": {
+      "score": 7.9,
+      "persona": "P01 Aarav Mehta (Pune, phone, power)",
+      "bias": "Trust + payment clarity > decoration — over-weights Razorpay strip and one-CTA honesty",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M34": {
+      "score": 7.2,
+      "persona": "P34 Ritu Agarwal (Jaipur, desktop, cautious)",
+      "bias": "Motor + tablet — over-weights tap target + no drag + drawer Esc",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M03": {
+      "score": 6.4,
+      "persona": "P03 Kabir Roy (Kolkata, phone, power)",
+      "bias": "2G paint time — over-weights offline perf + skeleton vs spinner",
+      "tools": {
+        "T01": "fail: H1 30px truncated, verdict buried",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "minor: 390px CTA wraps (no overflow)",
+        "T04": "nit: 1 raw #f1f5f9 (equals --muted, tolerated)",
+        "T05": "fail: invented total row without provenance",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "minor: error copy could be shorter",
+        "T08": "pass: 58KB, still under 70KB",
+        "T09": "fail: trust strip below fold on phone",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Search/filter/pagination + date + total row",
+    "GST statement download (A10)"
+  ],
+  "weaknesses": [
+    "Dense ledger mobile cards need tighter meta",
+    "Bento chapter chips wrap at 390"
+  ]
+}

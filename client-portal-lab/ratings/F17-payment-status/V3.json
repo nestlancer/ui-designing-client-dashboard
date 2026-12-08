@@ -1,0 +1,123 @@
+{
+  "family": "F17-payment-status",
+  "familyCode": "F17",
+  "variant": "V3",
+  "variantName": "Bento Status Wall",
+  "path": "families/F17-payment-status/V3/index.html",
+  "meanScore": 7.55,
+  "rank": 3,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.5,
+    "M02": 7.3,
+    "M03": 7.5,
+    "M04": 7.8,
+    "M05": 7.2,
+    "M06": 8.0,
+    "M07": 8.0,
+    "M08": 7.9,
+    "M09": 7.4,
+    "M10": 7.4,
+    "M11": 7.6,
+    "M12": 7.9,
+    "M13": 7.7,
+    "M14": 7.5,
+    "M15": 7.2,
+    "M16": 8.0,
+    "M17": 7.9,
+    "M18": 7.5,
+    "M19": 7.3,
+    "M20": 7.8,
+    "M21": 7.8,
+    "M22": 7.4,
+    "M23": 8.1,
+    "M24": 7.2,
+    "M25": 7.2,
+    "M26": 7.4,
+    "M27": 7.8,
+    "M28": 7.6,
+    "M29": 7.7,
+    "M30": 7.6,
+    "M31": 7.3,
+    "M32": 7.3,
+    "M33": 7.8,
+    "M34": 7.5,
+    "M35": 7.6,
+    "M36": 8.2,
+    "M37": 7.4,
+    "M38": 7.6,
+    "M39": 7.4,
+    "M40": 7.6,
+    "M41": 7.6,
+    "M42": 7.7,
+    "M43": 7.3,
+    "M44": 7.5,
+    "M45": 7.2,
+    "M46": 7.3,
+    "M47": 7.1,
+    "M48": 7.6,
+    "M49": 7.2,
+    "M50": 7.3
+  },
+  "toolEvidence": {
+    "M36": {
+      "score": 8.2,
+      "persona": "P36 Isabella Rossi (Milan, desktop, cautious)",
+      "bias": "Explore critic — over-weights editorial hierarchy + image caption honesty",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M01": {
+      "score": 7.5,
+      "persona": "P01 Aarav Mehta (Pune, phone, power)",
+      "bias": "Trust + payment clarity > decoration — over-weights Razorpay strip and one-CTA honesty",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M47": {
+      "score": 7.1,
+      "persona": "P47 Robert Hughes (Sydney, tablet, sceptical)",
+      "bias": "Invoice auditor — over-weights date + total row + pagination info",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Completed vs not-due both states",
+    "Legal footer"
+  ],
+  "weaknesses": [
+    "Bento wall dense tiles",
+    "Narrative receipt verbose for power user"
+  ]
+}

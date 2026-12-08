@@ -1,0 +1,123 @@
+{
+  "family": "F04-global-search-command-palette",
+  "familyCode": "F04",
+  "variant": "V2",
+  "variantName": "Grouped-by-Entity",
+  "path": "families/F04-global-search-command-palette/V2/index.html",
+  "meanScore": 8.65,
+  "rank": 1,
+  "methodsWon": 48,
+  "scores": {
+    "M01": 8.5,
+    "M02": 8.3,
+    "M03": 9.0,
+    "M04": 8.8,
+    "M05": 8.8,
+    "M06": 9.0,
+    "M07": 8.3,
+    "M08": 8.9,
+    "M09": 8.5,
+    "M10": 8.4,
+    "M11": 8.5,
+    "M12": 8.5,
+    "M13": 8.6,
+    "M14": 8.9,
+    "M15": 9.0,
+    "M16": 9.0,
+    "M17": 8.7,
+    "M18": 8.4,
+    "M19": 8.9,
+    "M20": 8.3,
+    "M21": 8.9,
+    "M22": 8.8,
+    "M23": 8.9,
+    "M24": 8.7,
+    "M25": 9.0,
+    "M26": 8.5,
+    "M27": 9.1,
+    "M28": 8.4,
+    "M29": 8.7,
+    "M30": 9.1,
+    "M31": 8.7,
+    "M32": 8.2,
+    "M33": 8.3,
+    "M34": 8.4,
+    "M35": 8.6,
+    "M36": 8.8,
+    "M37": 8.9,
+    "M38": 8.3,
+    "M39": 8.4,
+    "M40": 8.8,
+    "M41": 8.4,
+    "M42": 8.6,
+    "M43": 8.5,
+    "M44": 8.5,
+    "M45": 8.7,
+    "M46": 8.7,
+    "M47": 8.3,
+    "M48": 9.1,
+    "M49": 8.5,
+    "M50": 8.4
+  },
+  "toolEvidence": {
+    "M27": {
+      "score": 9.1,
+      "persona": "P27 Imran Siddiqui (Hyderabad, desktop, comfortable)",
+      "bias": "Screen reader compliance — over-weights form labels + error summaries",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M46": {
+      "score": 8.7,
+      "persona": "P46 Anjali Singh (Patna, tablet, sceptical)",
+      "bias": "Burned funder — over-weights refund + dispute + cancellation language",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M32": {
+      "score": 8.2,
+      "persona": "P32 Pooja Malhotra (Mumbai, desktop, cautious)",
+      "bias": "Low bandwidth mobile — over-weights ≤70KB budget + lazy + offline",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Arrow-key + Esc keyboard model (T06)",
+    "No invented features — Gate-A traceable"
+  ],
+  "weaknesses": [
+    "Minimal V4 hides recent actions 1 click deeper",
+    "Group titles could use stronger icon differentiation"
+  ]
+}

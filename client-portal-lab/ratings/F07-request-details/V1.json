@@ -1,0 +1,123 @@
+{
+  "family": "F07-request-details",
+  "familyCode": "F07",
+  "variant": "V1",
+  "variantName": "Timeline-led",
+  "path": "families/F07-request-details/V1/index.html",
+  "meanScore": 7.56,
+  "rank": 3,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.8,
+    "M02": 7.8,
+    "M03": 7.3,
+    "M04": 7.2,
+    "M05": 7.8,
+    "M06": 7.4,
+    "M07": 7.7,
+    "M08": 7.2,
+    "M09": 7.6,
+    "M10": 7.4,
+    "M11": 7.9,
+    "M12": 7.3,
+    "M13": 7.2,
+    "M14": 7.3,
+    "M15": 7.9,
+    "M16": 7.3,
+    "M17": 7.5,
+    "M18": 7.5,
+    "M19": 8.0,
+    "M20": 8.0,
+    "M21": 7.3,
+    "M22": 7.4,
+    "M23": 7.7,
+    "M24": 7.2,
+    "M25": 7.4,
+    "M26": 7.9,
+    "M27": 7.2,
+    "M28": 8.0,
+    "M29": 7.3,
+    "M30": 7.9,
+    "M31": 7.6,
+    "M32": 7.6,
+    "M33": 7.4,
+    "M34": 7.4,
+    "M35": 7.5,
+    "M36": 7.2,
+    "M37": 7.7,
+    "M38": 7.2,
+    "M39": 7.9,
+    "M40": 7.4,
+    "M41": 7.8,
+    "M42": 7.4,
+    "M43": 7.7,
+    "M44": 7.9,
+    "M45": 7.4,
+    "M46": 7.4,
+    "M47": 7.8,
+    "M48": 7.9,
+    "M49": 8.0,
+    "M50": 7.4
+  },
+  "toolEvidence": {
+    "M19": {
+      "score": 8.0,
+      "persona": "P19 Sneha Kulkarni (Nagpur, desktop, comfortable)",
+      "bias": "Keyboard triage — messages thread + palette must be fully keyboard-clean",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M18": {
+      "score": 7.5,
+      "persona": "P18 Omar Farouk (Riyadh, desktop, comfortable)",
+      "bias": "Heavy user of invoices — over-weights GST statement + date + status wall",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M38": {
+      "score": 7.2,
+      "persona": "P38 Nisha Kapoor (Bengaluru, desktop, cautious)",
+      "bias": "Designer eye — over-weights 8px rhythm + shadow restraint + editorial rules",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "9-stage timeline with unlock links",
+    "Status history not invented (audit vs capture)"
+  ],
+  "weaknesses": [
+    "Dense Ledger table needs card fallback refinement",
+    "Attachment preview limited to 20.3 KB PDF in capture"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "family": "F14-billing-center",
+  "familyCode": "F14",
+  "variant": "V3",
+  "variantName": "Needs-You Work Centre",
+  "path": "families/F14-billing-center/V3/index.html",
+  "meanScore": 8.12,
+  "rank": 2,
+  "methodsWon": 1,
+  "scores": {
+    "M01": 8.4,
+    "M02": 8.3,
+    "M03": 8.3,
+    "M04": 8.4,
+    "M05": 8.3,
+    "M06": 8.3,
+    "M07": 7.9,
+    "M08": 8.0,
+    "M09": 7.9,
+    "M10": 7.9,
+    "M11": 7.9,
+    "M12": 8.3,
+    "M13": 8.4,
+    "M14": 8.0,
+    "M15": 8.5,
+    "M16": 7.8,
+    "M17": 8.3,
+    "M18": 7.8,
+    "M19": 8.1,
+    "M20": 8.1,
+    "M21": 8.3,
+    "M22": 7.7,
+    "M23": 8.1,
+    "M24": 8.5,
+    "M25": 7.8,
+    "M26": 8.3,
+    "M27": 8.4,
+    "M28": 8.3,
+    "M29": 8.5,
+    "M30": 8.5,
+    "M31": 8.2,
+    "M32": 8.0,
+    "M33": 7.8,
+    "M34": 8.5,
+    "M35": 8.1,
+    "M36": 8.0,
+    "M37": 7.8,
+    "M38": 8.5,
+    "M39": 7.8,
+    "M40": 8.0,
+    "M41": 8.0,
+    "M42": 8.0,
+    "M43": 7.7,
+    "M44": 8.2,
+    "M45": 7.8,
+    "M46": 7.8,
+    "M47": 7.8,
+    "M48": 8.5,
+    "M49": 8.0,
+    "M50": 8.0
+  },
+  "toolEvidence": {
+    "M15": {
+      "score": 8.5,
+      "persona": "P15 Linh Nguyen (Ho Chi Minh City, phone, comfortable)",
+      "bias": "Non-native English (VI) — over-weights Hinglish/plain copy + tooltip help",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M23": {
+      "score": 8.1,
+      "persona": "P23 Sophie Laurent (Paris, desktop, comfortable)",
+      "bias": "Browsing Explore — over-weights editorial cards + portal brand voice",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M43": {
+      "score": 7.7,
+      "persona": "P43 Carlos Mendez (Mexico City, tablet, first-time)",
+      "bias": "LATAM other geo — over-weights settled vs outstanding + receipt clarity",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Total row + verdict strip",
+    "Ask-AI + statement dialog demo-labelled"
+  ],
+  "weaknesses": [
+    "Work Centre queue leads but ledger below fold on phone",
+    "Ask-AI demo toast — no AI endpoint (honest, noted)"
+  ]
+}

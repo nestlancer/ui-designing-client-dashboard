@@ -1,0 +1,123 @@
+{
+  "family": "F15-payment-methods",
+  "familyCode": "F15",
+  "variant": "V2",
+  "variantName": "Method Rail & Settings",
+  "path": "families/F15-payment-methods/V2/index.html",
+  "meanScore": 7.98,
+  "rank": 2,
+  "methodsWon": 3,
+  "scores": {
+    "M01": 7.9,
+    "M02": 8.1,
+    "M03": 7.6,
+    "M04": 8.4,
+    "M05": 7.9,
+    "M06": 7.6,
+    "M07": 8.2,
+    "M08": 8.0,
+    "M09": 8.4,
+    "M10": 7.6,
+    "M11": 7.8,
+    "M12": 8.0,
+    "M13": 8.2,
+    "M14": 8.2,
+    "M15": 8.2,
+    "M16": 8.3,
+    "M17": 8.0,
+    "M18": 7.7,
+    "M19": 8.6,
+    "M20": 8.4,
+    "M21": 7.9,
+    "M22": 7.8,
+    "M23": 7.9,
+    "M24": 7.8,
+    "M25": 7.8,
+    "M26": 7.6,
+    "M27": 7.7,
+    "M28": 7.6,
+    "M29": 7.8,
+    "M30": 7.6,
+    "M31": 8.1,
+    "M32": 7.7,
+    "M33": 8.2,
+    "M34": 7.7,
+    "M35": 7.8,
+    "M36": 8.4,
+    "M37": 8.2,
+    "M38": 7.9,
+    "M39": 7.6,
+    "M40": 8.0,
+    "M41": 8.1,
+    "M42": 7.9,
+    "M43": 7.9,
+    "M44": 8.1,
+    "M45": 7.8,
+    "M46": 8.2,
+    "M47": 8.3,
+    "M48": 8.3,
+    "M49": 7.7,
+    "M50": 8.4
+  },
+  "toolEvidence": {
+    "M19": {
+      "score": 8.6,
+      "persona": "P19 Sneha Kulkarni (Nagpur, desktop, comfortable)",
+      "bias": "Keyboard triage — messages thread + palette must be fully keyboard-clean",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M01": {
+      "score": 7.9,
+      "persona": "P01 Aarav Mehta (Pune, phone, power)",
+      "bias": "Trust + payment clarity > decoration — over-weights Razorpay strip and one-CTA honesty",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M39": {
+      "score": 7.6,
+      "persona": "P39 Tariq Mahmood (Lahore, desktop, cautious)",
+      "bias": "62 low-vision — over-weights 32px H1 + money hero + mono IDs",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Token-only wallet copy",
+    "Nicknames + default-first ordering"
+  ],
+  "weaknesses": [
+    "Rail settings tabs need 768+",
+    "Security split explainer adds scroll"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "family": "F08-projects-list",
+  "familyCode": "F08",
+  "variant": "V2",
+  "variantName": "Ops Ledger",
+  "path": "families/F08-projects-list/V2/index.html",
+  "meanScore": 7.66,
+  "rank": 3,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.3,
+    "M02": 7.7,
+    "M03": 8.0,
+    "M04": 7.9,
+    "M05": 7.8,
+    "M06": 7.9,
+    "M07": 7.4,
+    "M08": 7.8,
+    "M09": 8.0,
+    "M10": 8.0,
+    "M11": 8.1,
+    "M12": 7.7,
+    "M13": 8.0,
+    "M14": 7.5,
+    "M15": 7.3,
+    "M16": 7.4,
+    "M17": 7.5,
+    "M18": 7.3,
+    "M19": 7.3,
+    "M20": 7.8,
+    "M21": 8.0,
+    "M22": 7.2,
+    "M23": 7.5,
+    "M24": 7.6,
+    "M25": 7.9,
+    "M26": 7.4,
+    "M27": 7.8,
+    "M28": 8.0,
+    "M29": 7.3,
+    "M30": 7.7,
+    "M31": 7.5,
+    "M32": 7.9,
+    "M33": 7.5,
+    "M34": 7.5,
+    "M35": 7.5,
+    "M36": 7.8,
+    "M37": 7.4,
+    "M38": 7.8,
+    "M39": 7.4,
+    "M40": 7.8,
+    "M41": 7.4,
+    "M42": 7.9,
+    "M43": 7.2,
+    "M44": 7.3,
+    "M45": 8.1,
+    "M46": 7.5,
+    "M47": 8.0,
+    "M48": 8.0,
+    "M49": 7.9,
+    "M50": 7.6
+  },
+  "toolEvidence": {
+    "M11": {
+      "score": 8.1,
+      "persona": "P11 Neha Gupta (Hyderabad, phone, comfortable)",
+      "bias": "Needs invoice date + total row → over-weights F18 ledger completeness",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M12": {
+      "score": 7.7,
+      "persona": "P12 Daniel Kim (Singapore, phone, comfortable)",
+      "bias": "Speculative IA — over-weights API endpoint→CTA traceability",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M43": {
+      "score": 7.2,
+      "persona": "P43 Carlos Mendez (Mexico City, tablet, first-time)",
+      "bias": "LATAM other geo — over-weights settled vs outstanding + receipt clarity",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Error card with retry+support (A13)",
+    "Populated grid icon tile + badge + dates"
+  ],
+  "weaknesses": [
+    "Ops Ledger table header truncated Hindi-first (T05)",
+    "Bento Board tiles need tighter gap at 360"
+  ]
+}

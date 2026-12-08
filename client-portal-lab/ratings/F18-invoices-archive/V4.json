@@ -1,0 +1,123 @@
+{
+  "family": "F18-invoices-archive",
+  "familyCode": "F18",
+  "variant": "V4",
+  "variantName": "Awaiting-You Workbench",
+  "path": "families/F18-invoices-archive/V4/index.html",
+  "meanScore": 8.83,
+  "rank": 1,
+  "methodsWon": 49,
+  "scores": {
+    "M01": 9.0,
+    "M02": 9.2,
+    "M03": 8.6,
+    "M04": 9.1,
+    "M05": 8.6,
+    "M06": 8.8,
+    "M07": 9.2,
+    "M08": 8.7,
+    "M09": 8.8,
+    "M10": 8.7,
+    "M11": 9.0,
+    "M12": 9.1,
+    "M13": 8.9,
+    "M14": 8.6,
+    "M15": 8.5,
+    "M16": 9.6,
+    "M17": 8.4,
+    "M18": 8.8,
+    "M19": 8.6,
+    "M20": 8.9,
+    "M21": 9.3,
+    "M22": 8.6,
+    "M23": 8.7,
+    "M24": 8.8,
+    "M25": 8.4,
+    "M26": 8.4,
+    "M27": 8.6,
+    "M28": 9.0,
+    "M29": 9.1,
+    "M30": 8.8,
+    "M31": 8.6,
+    "M32": 9.0,
+    "M33": 8.9,
+    "M34": 8.5,
+    "M35": 8.4,
+    "M36": 8.8,
+    "M37": 8.7,
+    "M38": 8.4,
+    "M39": 9.1,
+    "M40": 8.9,
+    "M41": 9.4,
+    "M42": 8.5,
+    "M43": 9.2,
+    "M44": 9.0,
+    "M45": 8.9,
+    "M46": 8.6,
+    "M47": 8.9,
+    "M48": 9.0,
+    "M49": 9.2,
+    "M50": 8.8
+  },
+  "toolEvidence": {
+    "M16": {
+      "score": 9.6,
+      "persona": "P16 Rajesh Kumar (Lucknow, desktop, comfortable)",
+      "bias": "Return to pay ₹1.5L — over-weights ONE primary checkout CTA + trust chip",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M09": {
+      "score": 8.8,
+      "persona": "P09 Aisha Khan (Mumbai, phone, power)",
+      "bias": "Screen reader + phone — over-weights landmarks + heading order + live regions",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M38": {
+      "score": 8.4,
+      "persona": "P38 Nisha Kapoor (Bengaluru, desktop, cautious)",
+      "bias": "Designer eye — over-weights 8px rhythm + shadow restraint + editorial rules",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Grouped activity honest",
+    "Table mobile card fallback"
+  ],
+  "weaknesses": [
+    "Workbench queue adds height",
+    "Dense ledger mobile cards need tighter meta"
+  ]
+}

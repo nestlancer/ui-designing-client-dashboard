@@ -1,0 +1,123 @@
+{
+  "family": "F11-quote-details",
+  "familyCode": "F11",
+  "variant": "V1",
+  "variantName": "Proposal Workbench & Sticky Acceptance Rail",
+  "path": "families/F11-quote-details/V1/index.html",
+  "meanScore": 8.98,
+  "rank": 1,
+  "methodsWon": 50,
+  "scores": {
+    "M01": 9.2,
+    "M02": 9.1,
+    "M03": 9.1,
+    "M04": 9.3,
+    "M05": 8.7,
+    "M06": 8.9,
+    "M07": 9.3,
+    "M08": 8.7,
+    "M09": 9.2,
+    "M10": 8.7,
+    "M11": 8.8,
+    "M12": 8.9,
+    "M13": 9.2,
+    "M14": 9.2,
+    "M15": 9.2,
+    "M16": 9.4,
+    "M17": 8.6,
+    "M18": 9.3,
+    "M19": 9.1,
+    "M20": 9.0,
+    "M21": 9.3,
+    "M22": 9.3,
+    "M23": 9.2,
+    "M24": 9.0,
+    "M25": 9.1,
+    "M26": 8.8,
+    "M27": 9.3,
+    "M28": 8.9,
+    "M29": 9.4,
+    "M30": 8.9,
+    "M31": 8.8,
+    "M32": 8.7,
+    "M33": 9.2,
+    "M34": 8.5,
+    "M35": 9.1,
+    "M36": 9.0,
+    "M37": 8.6,
+    "M38": 8.8,
+    "M39": 8.5,
+    "M40": 8.6,
+    "M41": 9.4,
+    "M42": 8.5,
+    "M43": 9.3,
+    "M44": 8.7,
+    "M45": 9.1,
+    "M46": 8.7,
+    "M47": 8.6,
+    "M48": 8.8,
+    "M49": 9.2,
+    "M50": 8.9
+  },
+  "toolEvidence": {
+    "M16": {
+      "score": 9.4,
+      "persona": "P16 Rajesh Kumar (Lucknow, desktop, comfortable)",
+      "bias": "Return to pay ₹1.5L — over-weights ONE primary checkout CTA + trust chip",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M20": {
+      "score": 9.0,
+      "persona": "P20 James Morrison (Manchester, desktop, comfortable)",
+      "bias": "Low vision 200% zoom — over-weights reflow + token-pure contrast at 200%",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M42": {
+      "score": 8.5,
+      "persona": "P42 Noor Fatima (Hyderabad, tablet, first-time)",
+      "bias": "Settings explorer — over-weights grouped activity + filtered + paginated (C10)",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "3-step accept & sign orchestrates accept→intent→verify (A5/A6)",
+    "Line items + GST + schedule frozen (C7)"
+  ],
+  "weaknesses": [
+    "Proposal Workbench right rail sticks only at 1024+",
+    "Wizard V3 step 2→3 needs explicit 'back saves' hint"
+  ]
+}

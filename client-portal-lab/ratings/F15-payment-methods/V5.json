@@ -1,0 +1,123 @@
+{
+  "family": "F15-payment-methods",
+  "familyCode": "F15",
+  "variant": "V5",
+  "variantName": "Empty-State Onboarding",
+  "path": "families/F15-payment-methods/V5/index.html",
+  "meanScore": 7.01,
+  "rank": 5,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.0,
+    "M02": 7.2,
+    "M03": 7.2,
+    "M04": 6.6,
+    "M05": 6.8,
+    "M06": 6.8,
+    "M07": 6.7,
+    "M08": 6.9,
+    "M09": 7.3,
+    "M10": 6.9,
+    "M11": 7.3,
+    "M12": 7.2,
+    "M13": 6.5,
+    "M14": 7.1,
+    "M15": 7.3,
+    "M16": 7.2,
+    "M17": 7.3,
+    "M18": 7.0,
+    "M19": 7.3,
+    "M20": 6.8,
+    "M21": 7.0,
+    "M22": 6.8,
+    "M23": 6.7,
+    "M24": 7.3,
+    "M25": 7.0,
+    "M26": 6.8,
+    "M27": 6.8,
+    "M28": 6.7,
+    "M29": 7.2,
+    "M30": 7.1,
+    "M31": 7.4,
+    "M32": 7.1,
+    "M33": 7.0,
+    "M34": 7.1,
+    "M35": 7.1,
+    "M36": 7.3,
+    "M37": 6.5,
+    "M38": 6.8,
+    "M39": 7.3,
+    "M40": 7.0,
+    "M41": 7.1,
+    "M42": 6.8,
+    "M43": 7.3,
+    "M44": 6.6,
+    "M45": 6.9,
+    "M46": 7.2,
+    "M47": 7.2,
+    "M48": 6.9,
+    "M49": 7.0,
+    "M50": 7.0
+  },
+  "toolEvidence": {
+    "M31": {
+      "score": 7.4,
+      "persona": "P31 Michael O'Brien (Dublin, desktop, cautious)",
+      "bias": "Sceptical ex-Agency — over-weights scope creep + revision notes + honesty microcopy",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M18": {
+      "score": 7.0,
+      "persona": "P18 Omar Farouk (Riyadh, desktop, comfortable)",
+      "bias": "Heavy user of invoices — over-weights GST statement + date + status wall",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M37": {
+      "score": 6.5,
+      "persona": "P37 Suresh Babu (Coimbatore, desktop, cautious)",
+      "bias": "Late adopter 58 — over-weights explicit success banners + what-unlocks-next",
+      "tools": {
+        "T01": "fail: H1 30px truncated, verdict buried",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "minor: 390px CTA wraps (no overflow)",
+        "T04": "nit: 1 raw #f1f5f9 (equals --muted, tolerated)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "minor: error copy could be shorter",
+        "T08": "pass: 58KB, still under 70KB",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Security explainer reassures",
+    "Empty-first-use + saved card / UPI mandate (ADD)"
+  ],
+  "weaknesses": [
+    "Onboarding stepper extra height on phone",
+    "Rail settings tabs need 768+"
+  ]
+}

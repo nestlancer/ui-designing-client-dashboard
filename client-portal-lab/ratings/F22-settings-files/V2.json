@@ -1,0 +1,123 @@
+{
+  "family": "F22-settings-files",
+  "familyCode": "F22",
+  "variant": "V2",
+  "variantName": "Dense Asset & Contract Ledger",
+  "path": "families/F22-settings-files/V2/index.html",
+  "meanScore": 7.73,
+  "rank": 2,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.8,
+    "M02": 7.3,
+    "M03": 7.2,
+    "M04": 8.3,
+    "M05": 7.5,
+    "M06": 7.5,
+    "M07": 7.8,
+    "M08": 7.8,
+    "M09": 7.7,
+    "M10": 7.6,
+    "M11": 8.2,
+    "M12": 7.7,
+    "M13": 7.4,
+    "M14": 7.9,
+    "M15": 7.5,
+    "M16": 7.7,
+    "M17": 7.3,
+    "M18": 8.1,
+    "M19": 7.7,
+    "M20": 7.8,
+    "M21": 8.1,
+    "M22": 7.8,
+    "M23": 7.7,
+    "M24": 7.7,
+    "M25": 7.4,
+    "M26": 8.1,
+    "M27": 7.5,
+    "M28": 7.5,
+    "M29": 8.0,
+    "M30": 7.3,
+    "M31": 8.1,
+    "M32": 7.7,
+    "M33": 8.4,
+    "M34": 7.8,
+    "M35": 7.7,
+    "M36": 8.0,
+    "M37": 7.9,
+    "M38": 7.5,
+    "M39": 7.8,
+    "M40": 8.2,
+    "M41": 7.6,
+    "M42": 7.9,
+    "M43": 7.8,
+    "M44": 7.4,
+    "M45": 7.4,
+    "M46": 8.0,
+    "M47": 7.5,
+    "M48": 7.0,
+    "M49": 7.9,
+    "M50": 7.9
+  },
+  "toolEvidence": {
+    "M33": {
+      "score": 8.4,
+      "persona": "P33 David Park (Seoul, desktop, cautious)",
+      "bias": "Power ops — over-weights bulk + keyboard density + saved views",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M09": {
+      "score": 7.7,
+      "persona": "P09 Aisha Khan (Mumbai, phone, power)",
+      "bias": "Screen reader + phone — over-weights landmarks + heading order + live regions",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M48": {
+      "score": 7.0,
+      "persona": "P48 Sameer Qureshi (Mumbai, tablet, sceptical)",
+      "bias": "First-time outsourcer — over-weights ask-AI + help hub + milestone explainer",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Grid/list toggle + grouped docs",
+    "Real preview content (no blank modal)"
+  ],
+  "weaknesses": [
+    "Dual ledger 1240px dense wrap",
+    "Dossier hero adds height"
+  ]
+}

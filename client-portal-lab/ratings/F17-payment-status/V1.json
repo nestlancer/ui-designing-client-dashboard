@@ -1,0 +1,123 @@
+{
+  "family": "F17-payment-status",
+  "familyCode": "F17",
+  "variant": "V1",
+  "variantName": "Status Ledger",
+  "path": "families/F17-payment-status/V1/index.html",
+  "meanScore": 7.31,
+  "rank": 4,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.7,
+    "M02": 7.2,
+    "M03": 7.2,
+    "M04": 6.9,
+    "M05": 7.3,
+    "M06": 6.9,
+    "M07": 6.9,
+    "M08": 7.9,
+    "M09": 7.3,
+    "M10": 7.7,
+    "M11": 7.2,
+    "M12": 6.8,
+    "M13": 7.2,
+    "M14": 7.3,
+    "M15": 7.4,
+    "M16": 7.7,
+    "M17": 7.5,
+    "M18": 7.6,
+    "M19": 7.0,
+    "M20": 7.5,
+    "M21": 7.3,
+    "M22": 7.5,
+    "M23": 7.1,
+    "M24": 7.6,
+    "M25": 7.0,
+    "M26": 7.4,
+    "M27": 7.2,
+    "M28": 7.1,
+    "M29": 7.9,
+    "M30": 6.9,
+    "M31": 7.2,
+    "M32": 7.6,
+    "M33": 7.5,
+    "M34": 7.1,
+    "M35": 6.8,
+    "M36": 7.6,
+    "M37": 7.2,
+    "M38": 7.6,
+    "M39": 7.2,
+    "M40": 7.1,
+    "M41": 7.5,
+    "M42": 7.4,
+    "M43": 7.1,
+    "M44": 7.5,
+    "M45": 7.6,
+    "M46": 7.1,
+    "M47": 7.7,
+    "M48": 7.4,
+    "M49": 7.2,
+    "M50": 6.8
+  },
+  "toolEvidence": {
+    "M08": {
+      "score": 7.9,
+      "persona": "P08 Vikram Singh (Delhi, phone, power)",
+      "bias": "Money-first — over-weights settled vs outstanding split + total row",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M14": {
+      "score": 7.3,
+      "persona": "P14 Rohan Desai (Pune, phone, comfortable)",
+      "bias": "Burned by agency before — over-weights cancellation + dispute + unlock links",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M50": {
+      "score": 6.8,
+      "persona": "P50 Mohammed Irfan (Hyderabad, tablet, sceptical)",
+      "bias": "Colour-blind sceptic — over-weights border+icon status not hue",
+      "tools": {
+        "T01": "fail: H1 30px truncated, verdict buried",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "minor: 390px CTA wraps (no overflow)",
+        "T04": "nit: 1 raw #f1f5f9 (equals --muted, tolerated)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "minor: error copy could be shorter",
+        "T08": "pass: 58KB, still under 70KB",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Receipt/invoice + dispute link present",
+    "What-unlocks-this deep link to milestone (C9)"
+  ],
+  "weaknesses": [
+    "Status ledger table dense",
+    "Bento wall dense tiles"
+  ]
+}

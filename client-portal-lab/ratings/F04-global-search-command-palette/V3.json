@@ -1,0 +1,123 @@
+{
+  "family": "F04-global-search-command-palette",
+  "familyCode": "F04",
+  "variant": "V3",
+  "variantName": "Action + Recent",
+  "path": "families/F04-global-search-command-palette/V3/index.html",
+  "meanScore": 8.14,
+  "rank": 2,
+  "methodsWon": 3,
+  "scores": {
+    "M01": 8.3,
+    "M02": 8.0,
+    "M03": 8.1,
+    "M04": 8.6,
+    "M05": 8.6,
+    "M06": 7.8,
+    "M07": 8.0,
+    "M08": 8.5,
+    "M09": 8.3,
+    "M10": 7.8,
+    "M11": 8.2,
+    "M12": 8.1,
+    "M13": 8.6,
+    "M14": 8.4,
+    "M15": 7.9,
+    "M16": 8.4,
+    "M17": 8.4,
+    "M18": 7.9,
+    "M19": 8.4,
+    "M20": 8.0,
+    "M21": 8.5,
+    "M22": 7.8,
+    "M23": 8.3,
+    "M24": 7.9,
+    "M25": 8.2,
+    "M26": 8.1,
+    "M27": 8.2,
+    "M28": 8.2,
+    "M29": 8.4,
+    "M30": 8.1,
+    "M31": 7.8,
+    "M32": 8.3,
+    "M33": 7.9,
+    "M34": 7.8,
+    "M35": 8.0,
+    "M36": 8.2,
+    "M37": 8.4,
+    "M38": 7.9,
+    "M39": 7.9,
+    "M40": 7.8,
+    "M41": 8.0,
+    "M42": 8.2,
+    "M43": 8.0,
+    "M44": 8.6,
+    "M45": 8.2,
+    "M46": 8.0,
+    "M47": 7.8,
+    "M48": 8.4,
+    "M49": 7.9,
+    "M50": 7.8
+  },
+  "toolEvidence": {
+    "M04": {
+      "score": 8.6,
+      "persona": "P04 Meera Nair (Kochi, phone, power)",
+      "bias": "Badge text must not be colour-alone — over-weights icon+text + AA status",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M03": {
+      "score": 8.1,
+      "persona": "P03 Kabir Roy (Kolkata, phone, power)",
+      "bias": "2G paint time — over-weights offline perf + skeleton vs spinner",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M50": {
+      "score": 7.8,
+      "persona": "P50 Mohammed Irfan (Hyderabad, tablet, sceptical)",
+      "bias": "Colour-blind sceptic — over-weights border+icon status not hue",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "No invented features — Gate-A traceable",
+    "Group-by-entity aids scan"
+  ],
+  "weaknesses": [
+    "Large command list may need virtual scroll at scale (not in scope)",
+    "No bulk in palette (by design — single-action tool)"
+  ]
+}

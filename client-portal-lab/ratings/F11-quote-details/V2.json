@@ -1,0 +1,123 @@
+{
+  "family": "F11-quote-details",
+  "familyCode": "F11",
+  "variant": "V2",
+  "variantName": "Executive Contract Sheet & Sticky Bottom Bar",
+  "path": "families/F11-quote-details/V2/index.html",
+  "meanScore": 7.88,
+  "rank": 3,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.9,
+    "M02": 7.8,
+    "M03": 8.4,
+    "M04": 7.7,
+    "M05": 7.9,
+    "M06": 7.5,
+    "M07": 7.7,
+    "M08": 7.9,
+    "M09": 8.4,
+    "M10": 8.3,
+    "M11": 8.0,
+    "M12": 7.6,
+    "M13": 7.9,
+    "M14": 7.9,
+    "M15": 8.0,
+    "M16": 8.1,
+    "M17": 7.8,
+    "M18": 7.5,
+    "M19": 8.2,
+    "M20": 8.3,
+    "M21": 7.8,
+    "M22": 7.6,
+    "M23": 7.9,
+    "M24": 8.2,
+    "M25": 7.9,
+    "M26": 7.8,
+    "M27": 7.7,
+    "M28": 7.6,
+    "M29": 7.8,
+    "M30": 7.8,
+    "M31": 7.7,
+    "M32": 7.7,
+    "M33": 7.6,
+    "M34": 8.0,
+    "M35": 8.1,
+    "M36": 8.3,
+    "M37": 8.0,
+    "M38": 8.4,
+    "M39": 7.6,
+    "M40": 8.2,
+    "M41": 7.6,
+    "M42": 7.9,
+    "M43": 7.9,
+    "M44": 7.9,
+    "M45": 7.8,
+    "M46": 7.7,
+    "M47": 8.0,
+    "M48": 7.6,
+    "M49": 7.6,
+    "M50": 7.6
+  },
+  "toolEvidence": {
+    "M03": {
+      "score": 8.4,
+      "persona": "P03 Kabir Roy (Kolkata, phone, power)",
+      "bias": "2G paint time — over-weights offline perf + skeleton vs spinner",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M43": {
+      "score": 7.9,
+      "persona": "P43 Carlos Mendez (Mexico City, tablet, first-time)",
+      "bias": "LATAM other geo — over-weights settled vs outstanding + receipt clarity",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M18": {
+      "score": 7.5,
+      "persona": "P18 Omar Farouk (Riyadh, desktop, comfortable)",
+      "bias": "Heavy user of invoices — over-weights GST statement + date + status wall",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Line items + GST + schedule frozen (C7)",
+    "T&C readable, e-sign disclosure honest"
+  ],
+  "weaknesses": [
+    "Contract sheet dense at 390px — T&C collapsible needed",
+    "Audit console dense header contrast borderline (AA pass but tight)"
+  ]
+}

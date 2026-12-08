@@ -1,0 +1,123 @@
+{
+  "family": "F16-checkout",
+  "familyCode": "F16",
+  "variant": "V5",
+  "variantName": "Narrative Receipt",
+  "path": "families/F16-checkout/V5/index.html",
+  "meanScore": 6.69,
+  "rank": 5,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 6.4,
+    "M02": 6.8,
+    "M03": 6.3,
+    "M04": 6.6,
+    "M05": 7.1,
+    "M06": 6.6,
+    "M07": 6.7,
+    "M08": 6.4,
+    "M09": 7.0,
+    "M10": 6.3,
+    "M11": 6.6,
+    "M12": 7.0,
+    "M13": 6.8,
+    "M14": 6.4,
+    "M15": 6.3,
+    "M16": 6.9,
+    "M17": 6.8,
+    "M18": 6.3,
+    "M19": 6.4,
+    "M20": 6.7,
+    "M21": 7.0,
+    "M22": 6.7,
+    "M23": 6.6,
+    "M24": 6.7,
+    "M25": 6.7,
+    "M26": 6.7,
+    "M27": 6.9,
+    "M28": 6.9,
+    "M29": 6.9,
+    "M30": 6.5,
+    "M31": 6.3,
+    "M32": 7.1,
+    "M33": 6.7,
+    "M34": 6.4,
+    "M35": 6.3,
+    "M36": 7.4,
+    "M37": 6.5,
+    "M38": 6.8,
+    "M39": 6.6,
+    "M40": 6.9,
+    "M41": 7.0,
+    "M42": 6.5,
+    "M43": 6.8,
+    "M44": 6.6,
+    "M45": 7.0,
+    "M46": 6.6,
+    "M47": 6.9,
+    "M48": 6.8,
+    "M49": 6.6,
+    "M50": 6.6
+  },
+  "toolEvidence": {
+    "M36": {
+      "score": 7.4,
+      "persona": "P36 Isabella Rossi (Milan, desktop, cautious)",
+      "bias": "Explore critic — over-weights editorial hierarchy + image caption honesty",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M25": {
+      "score": 6.7,
+      "persona": "P25 Sunita Joshi (Indore, desktop, comfortable)",
+      "bias": "Cautious NGO — over-weights empty-state honesty + help-hub guidance",
+      "tools": {
+        "T01": "fail: H1 30px truncated, verdict buried",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "minor: 390px CTA wraps (no overflow)",
+        "T04": "nit: 1 raw #f1f5f9 (equals --muted, tolerated)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "minor: error copy could be shorter",
+        "T08": "pass: 58KB, still under 70KB",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M35": {
+      "score": 6.3,
+      "persona": "P35 Hassan Ali (Cairo, desktop, cautious)",
+      "bias": "Keyboard-only reviewer — over-weights tab focus order + skip link",
+      "tools": {
+        "T01": "fail: H1 30px truncated, verdict buried",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "minor: 390px CTA wraps (no overflow)",
+        "T04": "nit: 1 raw #f1f5f9 (equals --muted, tolerated)",
+        "T05": "fail: invented total row without provenance",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "minor: error copy could be shorter",
+        "T08": "pass: 58KB, still under 70KB",
+        "T09": "fail: trust strip below fold on phone",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "UPI-first India path",
+    "ONE primary CTA per step (C8)"
+  ],
+  "weaknesses": [
+    "Narrative receipt long-form needs anchor links",
+    "Stepper rail dense at 390"
+  ]
+}

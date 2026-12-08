@@ -1,0 +1,123 @@
+{
+  "family": "F10-quotes-list",
+  "familyCode": "F10",
+  "variant": "V3",
+  "variantName": "Pending Decision Hero & Bento Grid",
+  "path": "families/F10-quotes-list/V3/index.html",
+  "meanScore": 7.49,
+  "rank": 3,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.3,
+    "M02": 7.8,
+    "M03": 7.9,
+    "M04": 7.8,
+    "M05": 7.2,
+    "M06": 7.9,
+    "M07": 7.6,
+    "M08": 7.3,
+    "M09": 7.7,
+    "M10": 7.4,
+    "M11": 7.1,
+    "M12": 7.3,
+    "M13": 7.4,
+    "M14": 7.6,
+    "M15": 7.4,
+    "M16": 7.3,
+    "M17": 7.1,
+    "M18": 7.4,
+    "M19": 7.7,
+    "M20": 7.8,
+    "M21": 7.2,
+    "M22": 7.9,
+    "M23": 7.1,
+    "M24": 7.3,
+    "M25": 7.2,
+    "M26": 7.1,
+    "M27": 7.4,
+    "M28": 7.4,
+    "M29": 7.5,
+    "M30": 7.7,
+    "M31": 7.2,
+    "M32": 7.1,
+    "M33": 7.4,
+    "M34": 7.5,
+    "M35": 7.7,
+    "M36": 7.9,
+    "M37": 7.8,
+    "M38": 7.9,
+    "M39": 7.2,
+    "M40": 7.1,
+    "M41": 7.9,
+    "M42": 7.9,
+    "M43": 7.3,
+    "M44": 7.5,
+    "M45": 7.7,
+    "M46": 7.6,
+    "M47": 7.9,
+    "M48": 7.3,
+    "M49": 7.0,
+    "M50": 7.6
+  },
+  "toolEvidence": {
+    "M03": {
+      "score": 7.9,
+      "persona": "P03 Kabir Roy (Kolkata, phone, power)",
+      "bias": "2G paint time — over-weights offline perf + skeleton vs spinner",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M10": {
+      "score": 7.4,
+      "persona": "P10 Ethan Wright (London, phone, power)",
+      "bias": "Comparing 3 quotes — over-weights line-item ledger + expiry + T&C readability",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M49": {
+      "score": 7.0,
+      "persona": "P49 Jennifer Lee (Toronto, tablet, sceptical)",
+      "bias": "Sceptical educator — over-weights revision loop + rejection reasons",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Density toggle + filter chips work",
+    "Empty teaches next step"
+  ],
+  "weaknesses": [
+    "Hero Bento gaps at 768",
+    "Empty countdown not shown when no expiry"
+  ]
+}

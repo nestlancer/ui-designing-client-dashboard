@@ -1,0 +1,123 @@
+{
+  "family": "F17-payment-status",
+  "familyCode": "F17",
+  "variant": "V4",
+  "variantName": "Unlock Workbench",
+  "path": "families/F17-payment-status/V4/index.html",
+  "meanScore": 8.02,
+  "rank": 2,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 8.4,
+    "M02": 8.0,
+    "M03": 8.1,
+    "M04": 7.7,
+    "M05": 7.5,
+    "M06": 8.2,
+    "M07": 7.6,
+    "M08": 8.0,
+    "M09": 7.7,
+    "M10": 8.3,
+    "M11": 8.2,
+    "M12": 7.6,
+    "M13": 7.9,
+    "M14": 8.1,
+    "M15": 8.2,
+    "M16": 8.3,
+    "M17": 8.3,
+    "M18": 7.7,
+    "M19": 8.4,
+    "M20": 7.8,
+    "M21": 8.3,
+    "M22": 7.8,
+    "M23": 7.9,
+    "M24": 7.7,
+    "M25": 8.3,
+    "M26": 7.7,
+    "M27": 7.6,
+    "M28": 8.2,
+    "M29": 8.0,
+    "M30": 8.3,
+    "M31": 8.1,
+    "M32": 8.1,
+    "M33": 8.1,
+    "M34": 8.3,
+    "M35": 7.9,
+    "M36": 7.8,
+    "M37": 8.2,
+    "M38": 8.0,
+    "M39": 8.2,
+    "M40": 7.7,
+    "M41": 8.1,
+    "M42": 7.9,
+    "M43": 8.1,
+    "M44": 8.1,
+    "M45": 7.7,
+    "M46": 8.3,
+    "M47": 8.0,
+    "M48": 7.8,
+    "M49": 8.5,
+    "M50": 8.1
+  },
+  "toolEvidence": {
+    "M49": {
+      "score": 8.5,
+      "persona": "P49 Jennifer Lee (Toronto, tablet, sceptical)",
+      "bias": "Sceptical educator — over-weights revision loop + rejection reasons",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M44": {
+      "score": 8.1,
+      "persona": "P44 Deepa Krishnan (Chennai, tablet, first-time)",
+      "bias": "Profile-heavy — over-weights skill autocomplete + visibility honesty",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M05": {
+      "score": 7.5,
+      "persona": "P05 Reyansh Patel (Ahmedabad, phone, power)",
+      "bias": "First portal ever — over-weights empty-state teaching + plain language",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Legal footer",
+    "Skeleton vs empty distinct"
+  ],
+  "weaknesses": [
+    "Workbench checklist adds steps",
+    "Status ledger table dense"
+  ]
+}

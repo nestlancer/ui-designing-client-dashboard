@@ -1,0 +1,123 @@
+{
+  "family": "F14-billing-center",
+  "familyCode": "F14",
+  "variant": "V4",
+  "variantName": "Numbers-First Money Wall",
+  "path": "families/F14-billing-center/V4/index.html",
+  "meanScore": 7.23,
+  "rank": 4,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.1,
+    "M02": 7.1,
+    "M03": 6.9,
+    "M04": 7.4,
+    "M05": 7.0,
+    "M06": 7.4,
+    "M07": 6.8,
+    "M08": 7.1,
+    "M09": 7.3,
+    "M10": 7.4,
+    "M11": 7.1,
+    "M12": 7.6,
+    "M13": 7.4,
+    "M14": 7.0,
+    "M15": 7.4,
+    "M16": 7.6,
+    "M17": 7.5,
+    "M18": 6.9,
+    "M19": 7.3,
+    "M20": 7.4,
+    "M21": 6.8,
+    "M22": 7.1,
+    "M23": 7.8,
+    "M24": 6.8,
+    "M25": 6.8,
+    "M26": 6.8,
+    "M27": 7.5,
+    "M28": 6.9,
+    "M29": 7.5,
+    "M30": 7.3,
+    "M31": 7.4,
+    "M32": 7.0,
+    "M33": 7.5,
+    "M34": 6.9,
+    "M35": 6.8,
+    "M36": 8.1,
+    "M37": 6.8,
+    "M38": 7.6,
+    "M39": 7.6,
+    "M40": 7.7,
+    "M41": 7.5,
+    "M42": 7.0,
+    "M43": 7.3,
+    "M44": 7.0,
+    "M45": 6.8,
+    "M46": 7.2,
+    "M47": 7.4,
+    "M48": 7.1,
+    "M49": 7.5,
+    "M50": 7.3
+  },
+  "toolEvidence": {
+    "M36": {
+      "score": 8.1,
+      "persona": "P36 Isabella Rossi (Milan, desktop, cautious)",
+      "bias": "Explore critic — over-weights editorial hierarchy + image caption honesty",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M43": {
+      "score": 7.3,
+      "persona": "P43 Carlos Mendez (Mexico City, tablet, first-time)",
+      "bias": "LATAM other geo — over-weights settled vs outstanding + receipt clarity",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M45": {
+      "score": 6.8,
+      "persona": "P45 Khalid Rahman (Kuala Lumpur, tablet, first-time)",
+      "bias": "SEA low-band — over-weights perf weight + offline + no CDN",
+      "tools": {
+        "T01": "fail: H1 30px truncated, verdict buried",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "minor: 390px CTA wraps (no overflow)",
+        "T04": "nit: 1 raw #f1f5f9 (equals --muted, tolerated)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "minor: error copy could be shorter",
+        "T08": "pass: 58KB, still under 70KB",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Ask-AI + statement dialog demo-labelled",
+    "Honest degraded state"
+  ],
+  "weaknesses": [
+    "Bento wall KPI tiles dense for low-vision",
+    "Ledger V1 table full-width — 390px card fallback needed"
+  ]
+}

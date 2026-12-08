@@ -1,0 +1,123 @@
+{
+  "family": "F09-project-details",
+  "familyCode": "F09",
+  "variant": "V2",
+  "variantName": "Delivery Journey",
+  "path": "families/F09-project-details/V2/index.html",
+  "meanScore": 7.77,
+  "rank": 2,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 8.0,
+    "M02": 7.7,
+    "M03": 7.7,
+    "M04": 8.2,
+    "M05": 8.1,
+    "M06": 7.5,
+    "M07": 8.1,
+    "M08": 7.4,
+    "M09": 7.6,
+    "M10": 7.8,
+    "M11": 7.7,
+    "M12": 7.9,
+    "M13": 7.8,
+    "M14": 8.0,
+    "M15": 7.5,
+    "M16": 7.5,
+    "M17": 7.9,
+    "M18": 7.6,
+    "M19": 7.7,
+    "M20": 7.4,
+    "M21": 8.2,
+    "M22": 7.7,
+    "M23": 7.4,
+    "M24": 7.8,
+    "M25": 7.5,
+    "M26": 7.8,
+    "M27": 7.4,
+    "M28": 7.7,
+    "M29": 7.9,
+    "M30": 7.8,
+    "M31": 7.7,
+    "M32": 7.8,
+    "M33": 7.8,
+    "M34": 7.4,
+    "M35": 8.1,
+    "M36": 7.6,
+    "M37": 7.8,
+    "M38": 8.2,
+    "M39": 7.4,
+    "M40": 7.5,
+    "M41": 7.6,
+    "M42": 7.7,
+    "M43": 8.1,
+    "M44": 8.0,
+    "M45": 7.8,
+    "M46": 8.1,
+    "M47": 7.6,
+    "M48": 7.9,
+    "M49": 7.9,
+    "M50": 8.1
+  },
+  "toolEvidence": {
+    "M04": {
+      "score": 8.2,
+      "persona": "P04 Meera Nair (Kochi, phone, power)",
+      "bias": "Badge text must not be colour-alone — over-weights icon+text + AA status",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M37": {
+      "score": 7.8,
+      "persona": "P37 Suresh Babu (Coimbatore, desktop, cautious)",
+      "bias": "Late adopter 58 — over-weights explicit success banners + what-unlocks-next",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M39": {
+      "score": 7.4,
+      "persona": "P39 Tariq Mahmood (Lahore, desktop, cautious)",
+      "bias": "62 low-vision — over-weights 32px H1 + money hero + mono IDs",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Milestone locks + deliverable approve/reject-revision (ADD)",
+    "Messages + files + preview dialog real preview (C13)"
+  ],
+  "weaknesses": [
+    "Delivery Journey stepper spine needs 768+ for comfort",
+    "Console V5 power density may overwhelm first-time outsourcer"
+  ]
+}

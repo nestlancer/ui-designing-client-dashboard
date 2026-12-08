@@ -1,0 +1,123 @@
+{
+  "family": "F15-payment-methods",
+  "familyCode": "F15",
+  "variant": "V1",
+  "variantName": "Token Wallet Ledger",
+  "path": "families/F15-payment-methods/V1/index.html",
+  "meanScore": 8.67,
+  "rank": 1,
+  "methodsWon": 48,
+  "scores": {
+    "M01": 8.3,
+    "M02": 8.3,
+    "M03": 8.5,
+    "M04": 8.8,
+    "M05": 8.6,
+    "M06": 9.0,
+    "M07": 8.8,
+    "M08": 8.9,
+    "M09": 9.0,
+    "M10": 8.8,
+    "M11": 8.8,
+    "M12": 8.4,
+    "M13": 8.6,
+    "M14": 8.7,
+    "M15": 8.7,
+    "M16": 9.0,
+    "M17": 8.9,
+    "M18": 8.8,
+    "M19": 8.4,
+    "M20": 8.4,
+    "M21": 8.9,
+    "M22": 8.8,
+    "M23": 8.7,
+    "M24": 8.5,
+    "M25": 8.7,
+    "M26": 8.5,
+    "M27": 9.0,
+    "M28": 8.3,
+    "M29": 8.3,
+    "M30": 8.9,
+    "M31": 8.8,
+    "M32": 8.7,
+    "M33": 9.0,
+    "M34": 8.5,
+    "M35": 8.9,
+    "M36": 8.8,
+    "M37": 8.6,
+    "M38": 8.4,
+    "M39": 9.1,
+    "M40": 8.4,
+    "M41": 8.5,
+    "M42": 8.6,
+    "M43": 9.1,
+    "M44": 8.2,
+    "M45": 8.3,
+    "M46": 8.8,
+    "M47": 9.0,
+    "M48": 8.9,
+    "M49": 8.4,
+    "M50": 8.3
+  },
+  "toolEvidence": {
+    "M39": {
+      "score": 9.1,
+      "persona": "P39 Tariq Mahmood (Lahore, desktop, cautious)",
+      "bias": "62 low-vision — over-weights 32px H1 + money hero + mono IDs",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M15": {
+      "score": 8.7,
+      "persona": "P15 Linh Nguyen (Ho Chi Minh City, phone, comfortable)",
+      "bias": "Non-native English (VI) — over-weights Hinglish/plain copy + tooltip help",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M44": {
+      "score": 8.2,
+      "persona": "P44 Deepa Krishnan (Chennai, tablet, first-time)",
+      "bias": "Profile-heavy — over-weights skill autocomplete + visibility honesty",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Empty-first-use + saved card / UPI mandate (ADD)",
+    "Token-only wallet copy"
+  ],
+  "weaknesses": [
+    "Wallet ledger list length moderate",
+    "Card deck 2-col → 1-col at 390 (gap tight)"
+  ]
+}

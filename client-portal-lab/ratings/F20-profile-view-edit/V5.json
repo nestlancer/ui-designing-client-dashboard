@@ -1,0 +1,123 @@
+{
+  "family": "F20-profile-view-edit",
+  "familyCode": "F20",
+  "variant": "V5",
+  "variantName": "Guided Readiness Stepper",
+  "path": "families/F20-profile-view-edit/V5/index.html",
+  "meanScore": 8.12,
+  "rank": 2,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.8,
+    "M02": 8.2,
+    "M03": 7.9,
+    "M04": 7.8,
+    "M05": 8.2,
+    "M06": 7.8,
+    "M07": 8.3,
+    "M08": 8.3,
+    "M09": 8.0,
+    "M10": 8.5,
+    "M11": 8.2,
+    "M12": 8.2,
+    "M13": 7.8,
+    "M14": 8.4,
+    "M15": 7.9,
+    "M16": 8.2,
+    "M17": 8.3,
+    "M18": 7.9,
+    "M19": 7.9,
+    "M20": 7.7,
+    "M21": 8.5,
+    "M22": 8.2,
+    "M23": 7.8,
+    "M24": 8.2,
+    "M25": 8.1,
+    "M26": 8.0,
+    "M27": 7.8,
+    "M28": 7.9,
+    "M29": 7.8,
+    "M30": 8.1,
+    "M31": 7.9,
+    "M32": 8.1,
+    "M33": 8.0,
+    "M34": 8.1,
+    "M35": 7.8,
+    "M36": 8.1,
+    "M37": 8.2,
+    "M38": 8.1,
+    "M39": 8.5,
+    "M40": 8.1,
+    "M41": 8.5,
+    "M42": 8.6,
+    "M43": 8.6,
+    "M44": 8.2,
+    "M45": 8.5,
+    "M46": 8.5,
+    "M47": 8.4,
+    "M48": 7.8,
+    "M49": 8.2,
+    "M50": 8.2
+  },
+  "toolEvidence": {
+    "M42": {
+      "score": 8.6,
+      "persona": "P42 Noor Fatima (Hyderabad, tablet, first-time)",
+      "bias": "Settings explorer — over-weights grouped activity + filtered + paginated (C10)",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M25": {
+      "score": 8.1,
+      "persona": "P25 Sunita Joshi (Indore, desktop, comfortable)",
+      "bias": "Cautious NGO — over-weights empty-state honesty + help-hub guidance",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M20": {
+      "score": 7.7,
+      "persona": "P20 James Morrison (Manchester, desktop, comfortable)",
+      "bias": "Low vision 200% zoom — over-weights reflow + token-pure contrast at 200%",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Dropzone styled",
+    "Avatar + headline + bio + skill chips→autocomplete"
+  ],
+  "weaknesses": [
+    "Stepper wizard adds friction for simple edit",
+    "Split editor needs 1024+"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "family": "F06-request-new-form",
+  "familyCode": "F06",
+  "variant": "V2",
+  "variantName": "Three Steps",
+  "path": "families/F06-request-new-form/V2/index.html",
+  "meanScore": 8.12,
+  "rank": 2,
+  "methodsWon": 3,
+  "scores": {
+    "M01": 8.0,
+    "M02": 8.0,
+    "M03": 8.2,
+    "M04": 7.9,
+    "M05": 7.9,
+    "M06": 8.4,
+    "M07": 8.0,
+    "M08": 7.9,
+    "M09": 7.9,
+    "M10": 8.2,
+    "M11": 8.0,
+    "M12": 7.7,
+    "M13": 7.8,
+    "M14": 8.4,
+    "M15": 8.1,
+    "M16": 8.3,
+    "M17": 8.4,
+    "M18": 7.8,
+    "M19": 8.4,
+    "M20": 8.6,
+    "M21": 8.4,
+    "M22": 8.6,
+    "M23": 8.6,
+    "M24": 8.1,
+    "M25": 8.3,
+    "M26": 8.0,
+    "M27": 7.9,
+    "M28": 7.9,
+    "M29": 8.0,
+    "M30": 8.1,
+    "M31": 7.8,
+    "M32": 8.0,
+    "M33": 8.5,
+    "M34": 8.4,
+    "M35": 8.2,
+    "M36": 8.5,
+    "M37": 8.3,
+    "M38": 7.9,
+    "M39": 7.8,
+    "M40": 8.6,
+    "M41": 8.6,
+    "M42": 7.8,
+    "M43": 8.5,
+    "M44": 7.8,
+    "M45": 8.1,
+    "M46": 8.0,
+    "M47": 7.7,
+    "M48": 7.8,
+    "M49": 8.3,
+    "M50": 7.7
+  },
+  "toolEvidence": {
+    "M20": {
+      "score": 8.6,
+      "persona": "P20 James Morrison (Manchester, desktop, comfortable)",
+      "bias": "Low vision 200% zoom — over-weights reflow + token-pure contrast at 200%",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M45": {
+      "score": 8.1,
+      "persona": "P45 Khalid Rahman (Kuala Lumpur, tablet, first-time)",
+      "bias": "SEA low-band — over-weights perf weight + offline + no CDN",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M50": {
+      "score": 7.7,
+      "persona": "P50 Mohammed Irfan (Hyderabad, tablet, sceptical)",
+      "bias": "Colour-blind sceptic — over-weights border+icon status not hue",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Attachment dropzone styled, never native input (C15)",
+    "Budget guide uses only captured placeholders"
+  ],
+  "weaknesses": [
+    "Compact Desk cramped at 360px (needs 14px floor)",
+    "Wizard Back must preserve files (tested via jsdom, not Chromium)"
+  ]
+}

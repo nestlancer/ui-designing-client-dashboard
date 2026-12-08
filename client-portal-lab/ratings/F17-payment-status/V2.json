@@ -1,0 +1,123 @@
+{
+  "family": "F17-payment-status",
+  "familyCode": "F17",
+  "variant": "V2",
+  "variantName": "Milestone Timeline",
+  "path": "families/F17-payment-status/V2/index.html",
+  "meanScore": 8.82,
+  "rank": 1,
+  "methodsWon": 50,
+  "scores": {
+    "M01": 9.0,
+    "M02": 9.2,
+    "M03": 8.8,
+    "M04": 9.2,
+    "M05": 8.8,
+    "M06": 9.1,
+    "M07": 8.5,
+    "M08": 9.2,
+    "M09": 8.6,
+    "M10": 8.8,
+    "M11": 9.0,
+    "M12": 8.4,
+    "M13": 8.9,
+    "M14": 8.6,
+    "M15": 9.1,
+    "M16": 8.4,
+    "M17": 8.8,
+    "M18": 8.7,
+    "M19": 9.0,
+    "M20": 8.6,
+    "M21": 8.9,
+    "M22": 8.6,
+    "M23": 9.1,
+    "M24": 9.3,
+    "M25": 8.6,
+    "M26": 9.1,
+    "M27": 8.6,
+    "M28": 8.9,
+    "M29": 8.6,
+    "M30": 9.1,
+    "M31": 8.8,
+    "M32": 8.8,
+    "M33": 8.9,
+    "M34": 8.6,
+    "M35": 8.6,
+    "M36": 9.0,
+    "M37": 8.7,
+    "M38": 9.1,
+    "M39": 9.0,
+    "M40": 9.2,
+    "M41": 8.4,
+    "M42": 8.4,
+    "M43": 9.1,
+    "M44": 8.8,
+    "M45": 9.1,
+    "M46": 8.7,
+    "M47": 8.5,
+    "M48": 8.7,
+    "M49": 8.6,
+    "M50": 8.5
+  },
+  "toolEvidence": {
+    "M24": {
+      "score": 9.3,
+      "persona": "P24 Arjun Nair (Bengaluru, desktop, comfortable)",
+      "bias": "Screen reader power — over-weights aria-tablist + live region + no dead href=#",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M10": {
+      "score": 8.8,
+      "persona": "P10 Ethan Wright (London, phone, power)",
+      "bias": "Comparing 3 quotes — over-weights line-item ledger + expiry + T&C readability",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M42": {
+      "score": 8.4,
+      "persona": "P42 Noor Fatima (Hyderabad, tablet, first-time)",
+      "bias": "Settings explorer — over-weights grouped activity + filtered + paginated (C10)",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "What-unlocks-this deep link to milestone (C9)",
+    "Completed vs not-due both states"
+  ],
+  "weaknesses": [
+    "Timeline rail needs sticky at 768+",
+    "Workbench checklist adds steps"
+  ]
+}

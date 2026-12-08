@@ -1,0 +1,123 @@
+{
+  "family": "F11-quote-details",
+  "familyCode": "F11",
+  "variant": "V3",
+  "variantName": "3-Step Guided Acceptance & Deposit Wizard",
+  "path": "families/F11-quote-details/V3/index.html",
+  "meanScore": 8.15,
+  "rank": 2,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 8.6,
+    "M02": 8.1,
+    "M03": 7.8,
+    "M04": 8.5,
+    "M05": 8.2,
+    "M06": 8.5,
+    "M07": 7.8,
+    "M08": 8.1,
+    "M09": 8.3,
+    "M10": 7.8,
+    "M11": 8.6,
+    "M12": 8.2,
+    "M13": 8.2,
+    "M14": 7.8,
+    "M15": 8.4,
+    "M16": 8.2,
+    "M17": 7.9,
+    "M18": 8.1,
+    "M19": 8.5,
+    "M20": 8.4,
+    "M21": 8.1,
+    "M22": 8.1,
+    "M23": 8.5,
+    "M24": 8.4,
+    "M25": 7.9,
+    "M26": 8.2,
+    "M27": 7.8,
+    "M28": 8.1,
+    "M29": 8.3,
+    "M30": 7.8,
+    "M31": 7.9,
+    "M32": 8.5,
+    "M33": 8.1,
+    "M34": 8.0,
+    "M35": 7.8,
+    "M36": 8.4,
+    "M37": 8.4,
+    "M38": 8.5,
+    "M39": 7.8,
+    "M40": 7.8,
+    "M41": 7.9,
+    "M42": 7.9,
+    "M43": 8.3,
+    "M44": 8.0,
+    "M45": 7.8,
+    "M46": 7.9,
+    "M47": 8.2,
+    "M48": 8.6,
+    "M49": 8.1,
+    "M50": 8.3
+  },
+  "toolEvidence": {
+    "M01": {
+      "score": 8.6,
+      "persona": "P01 Aarav Mehta (Pune, phone, power)",
+      "bias": "Trust + payment clarity > decoration — over-weights Razorpay strip and one-CTA honesty",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M02": {
+      "score": 8.1,
+      "persona": "P02 Diya Sharma (Jaipur, phone, power)",
+      "bias": "Small-tap targets punish heavily — over-weights 44px + high-contrast badges",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M45": {
+      "score": 7.8,
+      "persona": "P45 Khalid Rahman (Kuala Lumpur, tablet, first-time)",
+      "bias": "SEA low-band — over-weights perf weight + offline + no CDN",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "T&C readable, e-sign disclosure honest",
+    "Project handoff link to F09"
+  ],
+  "weaknesses": [
+    "Wizard V3 step 2→3 needs explicit 'back saves' hint",
+    "Bento canvas tile gap at 768 could be tighter"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "family": "F19-notifications-center",
+  "familyCode": "F19",
+  "variant": "V4",
+  "variantName": "Priority Action Lanes & Board",
+  "path": "families/F19-notifications-center/V4/index.html",
+  "meanScore": 8.1,
+  "rank": 2,
+  "methodsWon": 2,
+  "scores": {
+    "M01": 8.5,
+    "M02": 8.4,
+    "M03": 8.1,
+    "M04": 7.7,
+    "M05": 8.4,
+    "M06": 8.1,
+    "M07": 7.9,
+    "M08": 8.0,
+    "M09": 8.0,
+    "M10": 7.8,
+    "M11": 8.2,
+    "M12": 7.8,
+    "M13": 8.0,
+    "M14": 8.3,
+    "M15": 8.5,
+    "M16": 8.3,
+    "M17": 8.3,
+    "M18": 8.3,
+    "M19": 8.2,
+    "M20": 8.0,
+    "M21": 7.8,
+    "M22": 7.9,
+    "M23": 8.1,
+    "M24": 7.8,
+    "M25": 8.1,
+    "M26": 7.6,
+    "M27": 8.1,
+    "M28": 8.3,
+    "M29": 8.3,
+    "M30": 7.8,
+    "M31": 7.7,
+    "M32": 8.1,
+    "M33": 7.7,
+    "M34": 8.3,
+    "M35": 8.4,
+    "M36": 7.9,
+    "M37": 8.3,
+    "M38": 8.2,
+    "M39": 8.5,
+    "M40": 7.7,
+    "M41": 8.5,
+    "M42": 7.9,
+    "M43": 7.8,
+    "M44": 8.4,
+    "M45": 8.1,
+    "M46": 7.8,
+    "M47": 8.3,
+    "M48": 8.4,
+    "M49": 8.0,
+    "M50": 8.2
+  },
+  "toolEvidence": {
+    "M01": {
+      "score": 8.5,
+      "persona": "P01 Aarav Mehta (Pune, phone, power)",
+      "bias": "Trust + payment clarity > decoration — over-weights Razorpay strip and one-CTA honesty",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M23": {
+      "score": 8.1,
+      "persona": "P23 Sophie Laurent (Paris, desktop, comfortable)",
+      "bias": "Browsing Explore — over-weights editorial cards + portal brand voice",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M26": {
+      "score": 7.6,
+      "persona": "P26 Yuki Tanaka (Tokyo, desktop, comfortable)",
+      "bias": "Cross-currency ledger — over-weights currency + settled/outstanding grammar",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Quiet hours + matrix",
+    "Bulk bar reachable via keyboard"
+  ],
+  "weaknesses": [
+    "Priority lanes 2-col → 1-col at 390",
+    "Calm column 880px centred — phone stacks"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "family": "F16-checkout",
+  "familyCode": "F16",
+  "variant": "V4",
+  "variantName": "Decision-First Dual Path",
+  "path": "families/F16-checkout/V4/index.html",
+  "meanScore": 7.21,
+  "rank": 4,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.5,
+    "M02": 7.4,
+    "M03": 6.9,
+    "M04": 7.5,
+    "M05": 7.4,
+    "M06": 7.2,
+    "M07": 6.8,
+    "M08": 6.9,
+    "M09": 6.9,
+    "M10": 7.0,
+    "M11": 7.3,
+    "M12": 7.7,
+    "M13": 7.3,
+    "M14": 6.9,
+    "M15": 7.2,
+    "M16": 6.9,
+    "M17": 6.9,
+    "M18": 7.3,
+    "M19": 7.6,
+    "M20": 7.0,
+    "M21": 6.9,
+    "M22": 7.4,
+    "M23": 7.7,
+    "M24": 7.1,
+    "M25": 6.9,
+    "M26": 7.1,
+    "M27": 6.8,
+    "M28": 7.2,
+    "M29": 6.9,
+    "M30": 7.3,
+    "M31": 7.2,
+    "M32": 7.7,
+    "M33": 7.1,
+    "M34": 7.2,
+    "M35": 7.4,
+    "M36": 7.3,
+    "M37": 7.2,
+    "M38": 7.5,
+    "M39": 7.4,
+    "M40": 7.4,
+    "M41": 7.6,
+    "M42": 7.0,
+    "M43": 6.9,
+    "M44": 7.0,
+    "M45": 6.9,
+    "M46": 6.9,
+    "M47": 7.6,
+    "M48": 7.5,
+    "M49": 7.6,
+    "M50": 7.1
+  },
+  "toolEvidence": {
+    "M12": {
+      "score": 7.7,
+      "persona": "P12 Daniel Kim (Singapore, phone, comfortable)",
+      "bias": "Speculative IA — over-weights API endpoint→CTA traceability",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M28": {
+      "score": 7.2,
+      "persona": "P28 Laura Bennett (New York, desktop, comfortable)",
+      "bias": "Messages thread — over-weights read receipts + SLA + typing indicator",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M27": {
+      "score": 6.8,
+      "persona": "P27 Imran Siddiqui (Hyderabad, desktop, comfortable)",
+      "bias": "Screen reader compliance — over-weights form labels + error summaries",
+      "tools": {
+        "T01": "fail: H1 30px truncated, verdict buried",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "minor: 390px CTA wraps (no overflow)",
+        "T04": "nit: 1 raw #f1f5f9 (equals --muted, tolerated)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "minor: error copy could be shorter",
+        "T08": "pass: 58KB, still under 70KB",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Razorpay trust strip present",
+    "UPI-first India path"
+  ],
+  "weaknesses": [
+    "Dual path choice adds 1 decision click",
+    "Split summary stacks at 768"
+  ]
+}

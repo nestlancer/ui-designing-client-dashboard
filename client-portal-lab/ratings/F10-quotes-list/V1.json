@@ -1,0 +1,123 @@
+{
+  "family": "F10-quotes-list",
+  "familyCode": "F10",
+  "variant": "V1",
+  "variantName": "Unified Quote Triage & Split Inspector",
+  "path": "families/F10-quotes-list/V1/index.html",
+  "meanScore": 8.81,
+  "rank": 1,
+  "methodsWon": 50,
+  "scores": {
+    "M01": 9.2,
+    "M02": 9.1,
+    "M03": 8.4,
+    "M04": 8.9,
+    "M05": 9.1,
+    "M06": 9.1,
+    "M07": 8.9,
+    "M08": 9.2,
+    "M09": 8.4,
+    "M10": 8.4,
+    "M11": 8.7,
+    "M12": 8.7,
+    "M13": 9.1,
+    "M14": 8.4,
+    "M15": 8.7,
+    "M16": 9.1,
+    "M17": 9.1,
+    "M18": 8.4,
+    "M19": 8.4,
+    "M20": 9.2,
+    "M21": 9.2,
+    "M22": 9.0,
+    "M23": 8.9,
+    "M24": 8.8,
+    "M25": 9.2,
+    "M26": 8.5,
+    "M27": 8.4,
+    "M28": 8.5,
+    "M29": 8.5,
+    "M30": 8.8,
+    "M31": 8.8,
+    "M32": 8.8,
+    "M33": 8.5,
+    "M34": 8.8,
+    "M35": 8.9,
+    "M36": 8.6,
+    "M37": 9.1,
+    "M38": 9.1,
+    "M39": 9.2,
+    "M40": 8.8,
+    "M41": 9.0,
+    "M42": 8.5,
+    "M43": 8.6,
+    "M44": 9.2,
+    "M45": 8.6,
+    "M46": 8.6,
+    "M47": 8.9,
+    "M48": 8.5,
+    "M49": 9.1,
+    "M50": 8.5
+  },
+  "toolEvidence": {
+    "M01": {
+      "score": 9.2,
+      "persona": "P01 Aarav Mehta (Pune, phone, power)",
+      "bias": "Trust + payment clarity > decoration — over-weights Razorpay strip and one-CTA honesty",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M30": {
+      "score": 8.8,
+      "persona": "P30 Zara Sheikh (Dubai, desktop, comfortable)",
+      "bias": "Low vision + phone — over-weights 44px + reflow + status contrast",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M27": {
+      "score": 8.4,
+      "persona": "P27 Imran Siddiqui (Hyderabad, desktop, comfortable)",
+      "bias": "Screen reader compliance — over-weights form labels + error summaries",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "4 KPIs + expiry countdown + pagination info",
+    "Split inspector keeps row ↔ detail link"
+  ],
+  "weaknesses": [
+    "Linear ledger dense header at 360px wraps",
+    "Hero Bento gaps at 768"
+  ]
+}

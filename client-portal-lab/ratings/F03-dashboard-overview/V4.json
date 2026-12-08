@@ -1,0 +1,123 @@
+{
+  "family": "F03-dashboard-overview",
+  "familyCode": "F03",
+  "variant": "V4",
+  "variantName": "Health Bento",
+  "path": "families/F03-dashboard-overview/V4/index.html",
+  "meanScore": 7.85,
+  "rank": 3,
+  "methodsWon": 1,
+  "scores": {
+    "M01": 8.2,
+    "M02": 8.2,
+    "M03": 8.0,
+    "M04": 8.1,
+    "M05": 7.5,
+    "M06": 7.4,
+    "M07": 7.8,
+    "M08": 7.7,
+    "M09": 7.5,
+    "M10": 8.1,
+    "M11": 7.8,
+    "M12": 7.6,
+    "M13": 8.0,
+    "M14": 8.2,
+    "M15": 8.0,
+    "M16": 7.7,
+    "M17": 8.0,
+    "M18": 7.3,
+    "M19": 8.2,
+    "M20": 8.0,
+    "M21": 7.7,
+    "M22": 7.6,
+    "M23": 8.7,
+    "M24": 7.8,
+    "M25": 7.4,
+    "M26": 8.0,
+    "M27": 7.7,
+    "M28": 7.7,
+    "M29": 8.1,
+    "M30": 7.5,
+    "M31": 7.6,
+    "M32": 7.8,
+    "M33": 7.9,
+    "M34": 7.9,
+    "M35": 7.6,
+    "M36": 8.6,
+    "M37": 8.1,
+    "M38": 8.2,
+    "M39": 7.5,
+    "M40": 7.6,
+    "M41": 7.8,
+    "M42": 7.6,
+    "M43": 8.1,
+    "M44": 8.2,
+    "M45": 7.8,
+    "M46": 7.4,
+    "M47": 7.6,
+    "M48": 7.8,
+    "M49": 8.2,
+    "M50": 7.8
+  },
+  "toolEvidence": {
+    "M23": {
+      "score": 8.7,
+      "persona": "P23 Sophie Laurent (Paris, desktop, comfortable)",
+      "bias": "Browsing Explore — over-weights editorial cards + portal brand voice",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M24": {
+      "score": 7.8,
+      "persona": "P24 Arjun Nair (Bengaluru, desktop, comfortable)",
+      "bias": "Screen reader power — over-weights aria-tablist + live region + no dead href=#",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M18": {
+      "score": 7.3,
+      "persona": "P18 Omar Farouk (Riyadh, desktop, comfortable)",
+      "bias": "Heavy user of invoices — over-weights GST statement + date + status wall",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "AA badges icon+colour+text (C4)",
+    "Offline: 44KB variant, no CDN (T08)"
+  ],
+  "weaknesses": [
+    "Verdict hero animation respects reduced-motion but adds weight",
+    "Dense V5 penalised by low-vision + low-bandwidth (T02/T08)"
+  ]
+}

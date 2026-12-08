@@ -1,0 +1,123 @@
+{
+  "family": "F22-settings-files",
+  "familyCode": "F22",
+  "variant": "V1",
+  "variantName": "Calm Unified Library & Bundles",
+  "path": "families/F22-settings-files/V1/index.html",
+  "meanScore": 7.51,
+  "rank": 3,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.2,
+    "M02": 7.4,
+    "M03": 7.4,
+    "M04": 7.4,
+    "M05": 7.5,
+    "M06": 7.3,
+    "M07": 7.6,
+    "M08": 7.7,
+    "M09": 7.9,
+    "M10": 7.4,
+    "M11": 7.7,
+    "M12": 7.5,
+    "M13": 7.5,
+    "M14": 7.9,
+    "M15": 7.1,
+    "M16": 7.3,
+    "M17": 7.4,
+    "M18": 7.7,
+    "M19": 7.4,
+    "M20": 7.4,
+    "M21": 7.5,
+    "M22": 7.7,
+    "M23": 7.7,
+    "M24": 7.5,
+    "M25": 7.5,
+    "M26": 7.5,
+    "M27": 7.3,
+    "M28": 7.2,
+    "M29": 7.5,
+    "M30": 7.8,
+    "M31": 7.6,
+    "M32": 7.4,
+    "M33": 7.9,
+    "M34": 7.5,
+    "M35": 7.6,
+    "M36": 7.7,
+    "M37": 7.2,
+    "M38": 7.4,
+    "M39": 7.4,
+    "M40": 7.2,
+    "M41": 7.8,
+    "M42": 7.7,
+    "M43": 7.5,
+    "M44": 7.8,
+    "M45": 8.1,
+    "M46": 7.2,
+    "M47": 7.1,
+    "M48": 7.7,
+    "M49": 7.4,
+    "M50": 7.4
+  },
+  "toolEvidence": {
+    "M45": {
+      "score": 8.1,
+      "persona": "P45 Khalid Rahman (Kuala Lumpur, tablet, first-time)",
+      "bias": "SEA low-band — over-weights perf weight + offline + no CDN",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M26": {
+      "score": 7.5,
+      "persona": "P26 Yuki Tanaka (Tokyo, desktop, comfortable)",
+      "bias": "Cross-currency ledger — over-weights currency + settled/outstanding grammar",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M47": {
+      "score": 7.1,
+      "persona": "P47 Robert Hughes (Sydney, tablet, sceptical)",
+      "bias": "Invoice auditor — over-weights date + total row + pagination info",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Dropzone + type chips + source tabs",
+    "Grid/list toggle + grouped docs"
+  ],
+  "weaknesses": [
+    "Unified library 1080px — phone cards",
+    "Drive 3-pane needs 1024+"
+  ]
+}

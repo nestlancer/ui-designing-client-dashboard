@@ -1,0 +1,123 @@
+{
+  "family": "F19-notifications-center",
+  "familyCode": "F19",
+  "variant": "V3",
+  "variantName": "Split Triage Reader & Queue",
+  "path": "families/F19-notifications-center/V3/index.html",
+  "meanScore": 8.72,
+  "rank": 1,
+  "methodsWon": 50,
+  "scores": {
+    "M01": 8.5,
+    "M02": 9.4,
+    "M03": 8.6,
+    "M04": 8.8,
+    "M05": 8.6,
+    "M06": 8.4,
+    "M07": 8.8,
+    "M08": 8.8,
+    "M09": 9.1,
+    "M10": 8.4,
+    "M11": 8.5,
+    "M12": 8.7,
+    "M13": 9.2,
+    "M14": 9.0,
+    "M15": 9.1,
+    "M16": 8.5,
+    "M17": 8.6,
+    "M18": 9.0,
+    "M19": 9.0,
+    "M20": 8.6,
+    "M21": 8.9,
+    "M22": 9.0,
+    "M23": 8.6,
+    "M24": 9.1,
+    "M25": 8.7,
+    "M26": 8.7,
+    "M27": 9.0,
+    "M28": 8.6,
+    "M29": 8.4,
+    "M30": 8.8,
+    "M31": 8.3,
+    "M32": 8.6,
+    "M33": 8.6,
+    "M34": 8.6,
+    "M35": 8.5,
+    "M36": 9.1,
+    "M37": 8.5,
+    "M38": 8.7,
+    "M39": 8.5,
+    "M40": 8.7,
+    "M41": 8.9,
+    "M42": 9.1,
+    "M43": 8.4,
+    "M44": 8.6,
+    "M45": 8.9,
+    "M46": 8.6,
+    "M47": 8.4,
+    "M48": 8.5,
+    "M49": 8.3,
+    "M50": 9.0
+  },
+  "toolEvidence": {
+    "M02": {
+      "score": 9.4,
+      "persona": "P02 Diya Sharma (Jaipur, phone, power)",
+      "bias": "Small-tap targets punish heavily — over-weights 44px + high-contrast badges",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M40": {
+      "score": 8.7,
+      "persona": "P40 Emily Carter (San Francisco, desktop, cautious)",
+      "bias": "Non-profit explorer — over-weights invoice archive + transparency + download",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M49": {
+      "score": 8.3,
+      "persona": "P49 Jennifer Lee (Toronto, tablet, sceptical)",
+      "bias": "Sceptical educator — over-weights revision loop + rejection reasons",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Notification prefs honest",
+    "Quiet hours + matrix"
+  ],
+  "weaknesses": [
+    "Split reader queue needs 1024+",
+    "Digest stepper adds clicks for power triager"
+  ]
+}

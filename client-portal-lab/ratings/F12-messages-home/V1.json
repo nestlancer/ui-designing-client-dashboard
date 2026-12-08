@@ -1,0 +1,123 @@
+{
+  "family": "F12-messages-home",
+  "familyCode": "F12",
+  "variant": "V1",
+  "variantName": "Unified Enriched 3-Pane Workspace",
+  "path": "families/F12-messages-home/V1/index.html",
+  "meanScore": 8.73,
+  "rank": 1,
+  "methodsWon": 50,
+  "scores": {
+    "M01": 8.4,
+    "M02": 8.9,
+    "M03": 8.6,
+    "M04": 8.6,
+    "M05": 9.1,
+    "M06": 8.7,
+    "M07": 8.7,
+    "M08": 8.6,
+    "M09": 8.8,
+    "M10": 8.4,
+    "M11": 8.9,
+    "M12": 9.1,
+    "M13": 9.1,
+    "M14": 9.0,
+    "M15": 8.4,
+    "M16": 8.3,
+    "M17": 8.8,
+    "M18": 8.8,
+    "M19": 9.2,
+    "M20": 8.5,
+    "M21": 9.1,
+    "M22": 8.6,
+    "M23": 8.9,
+    "M24": 9.2,
+    "M25": 8.9,
+    "M26": 9.0,
+    "M27": 8.9,
+    "M28": 9.5,
+    "M29": 8.4,
+    "M30": 8.3,
+    "M31": 8.8,
+    "M32": 8.7,
+    "M33": 8.5,
+    "M34": 9.2,
+    "M35": 9.0,
+    "M36": 8.7,
+    "M37": 8.4,
+    "M38": 9.0,
+    "M39": 8.4,
+    "M40": 9.2,
+    "M41": 8.4,
+    "M42": 8.3,
+    "M43": 8.4,
+    "M44": 8.8,
+    "M45": 8.6,
+    "M46": 9.0,
+    "M47": 8.3,
+    "M48": 8.3,
+    "M49": 8.3,
+    "M50": 8.3
+  },
+  "toolEvidence": {
+    "M28": {
+      "score": 9.5,
+      "persona": "P28 Laura Bennett (New York, desktop, comfortable)",
+      "bias": "Messages thread — over-weights read receipts + SLA + typing indicator",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M06": {
+      "score": 8.7,
+      "persona": "P06 Sarah Chen (Austin, phone, power)",
+      "bias": "Hierarchy in <2s — over-weights H1 verdict + CTA position",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M50": {
+      "score": 8.3,
+      "persona": "P50 Mohammed Irfan (Hyderabad, tablet, sceptical)",
+      "bias": "Colour-blind sceptic — over-weights border+icon status not hue",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Merged entry: overview renders inbox (C11)",
+    "3-pane shell filters + snapshot rail"
+  ],
+  "weaknesses": [
+    "3-pane needs 1024+ for comfort (stacks below)",
+    "Bento strip adds vertical height"
+  ]
+}

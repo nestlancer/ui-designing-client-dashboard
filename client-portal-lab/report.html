@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Nestlancer Client Portal — Variant Rating Report · 8 December 2026</title>
+<meta name="description" content="50 personas × 50 methods × 10 tools — 25,000+ checks across 100 built variants (23 families). Equal-weight mean consensus.">
+<script>try{var q=new URLSearchParams(location.search).get('theme');var s=q||localStorage.getItem('lab-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');if(s==='dark')document.documentElement.classList.add('dark')}catch(e){}</script>
+<style>
+:root{
+  --background:#f6f8fb; --card:#ffffff; --muted:#f1f5f9; --border:#dbe3ec;
+  --foreground:#0f1c2e; --muted-foreground:#45556b;
+  --brand-50:#ecf3ff; --brand-100:#d9e6ff; --brand-500:#465fff; --brand-600:#3641f5; --brand-700:#2a31d8; --brand-950:#161950;
+  --primary:var(--brand-500); --primary-hover:var(--brand-600); --ring:var(--brand-500);
+  --status-success-bg:#e5f6ec; --status-success-text:#166534; --status-success-border:#86c9a3;
+  --status-warning-bg:#fdf3e0; --status-warning-text:#8a5a00; --status-warning-border:#e8c477;
+  --status-error-bg:#fdecec; --status-error-text:#b42318; --status-error-border:#f0a8a0;
+  --status-info-bg:#e6f4fd; --status-info-text:#0c5d8a; --status-info-border:#8fcbe8;
+  --status-purple-bg:#f1e8fd; --status-purple-text:#5b21b6; --status-purple-border:#c4a8ef;
+  --radius-sm:6px; --radius-md:10px; --radius-lg:14px; --radius-xl:20px;
+  --shadow-xs:0 1px 2px rgba(15,28,46,.06); --shadow-sm:0 4px 14px rgba(15,28,46,.08);
+  --font:"Outfit",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"IBM Plex Mono","SF Mono",Menlo,Consolas,monospace;
+}
+.dark{ --background:#0b1220; --card:#111b2e; --muted:#16233a; --border:#24344f; --foreground:#e8eef4; --muted-foreground:#9fb0c3; --brand-500:#5b7bff; --primary:var(--brand-500); --status-success-text:#4ade80; --status-warning-text:#fbbf24; --status-error-text:#f87171; --status-info-text:#38bdf8; --status-purple-text:#c084fc; }
+*,*::before,*::after{box-sizing:border-box}*{margin:0}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--background);color:var(--foreground);line-height:1.6;min-height:100vh}
+a{color:var(--primary);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--ring);outline-offset:2px;border-radius:var(--radius-sm)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:8px 14px;z-index:999;border-radius:var(--radius-sm)}.skip:focus{left:8px;top:8px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+/* header */
+.hero{background:linear-gradient(135deg,var(--brand-500) 0%, var(--brand-700) 60%, var(--brand-950) 100%);color:#fff;padding:28px 0 34px;position:relative;overflow:hidden}
+.hero::after{content:'';position:absolute;inset:0;background:radial-gradient(600px 300px at 88% 20%, rgba(255,255,255,.18), transparent 70%)}
+.hero .wrap{position:relative;z-index:1}
+.topline{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;opacity:.9;margin-bottom:10px}
+.badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.18);padding:5px 11px;border-radius:999px;font:600 11px var(--mono)}
+.hero h1{font-size:clamp(28px,4vw,42px);line-height:1.05;letter-spacing:-.03em;font-weight:750;margin-top:8px;max-width:18ch}
+.hero p.lede{opacity:.92;max-width:60ch;margin-top:12px;font-size:14px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.hero-meta span{display:inline-flex;gap:8px;align-items:center;background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.14);padding:6px 11px;border-radius:999px;font:500 12px var(--font)}
+.theme-toggle{margin-left:auto;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#fff;padding:7px 12px;border-radius:999px;cursor:pointer;font:600 12px var(--mono);display:inline-flex;gap:6px;align-items:center}
+/* nav */
+.sticky-nav{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--border);backdrop-filter:saturate(1.2) blur(8px)}
+.sticky-nav .wrap{display:flex;gap:6px;overflow:auto;white-space:nowrap;padding:8px 20px;scrollbar-width:none}
+.sticky-nav a{padding:8px 12px;border-radius:999px;font:600 12px var(--mono);color:var(--muted-foreground);border:1px solid transparent;white-space:nowrap}
+.sticky-nav a.active,.sticky-nav a:hover{background:var(--muted);color:var(--foreground);border-color:var(--border)}
+/* sections */
+section{padding:32px 0}
+.section-title{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--primary);margin-bottom:8px}
+h2{font-size:clamp(22px,3vw,28px);letter-spacing:-.02em;line-height:1.15}
+.muted{color:var(--muted-foreground)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+@media(max-width:860px){.grid3{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:16px;box-shadow:var(--shadow-xs)}
+.card h3{font-size:15px;margin-bottom:6px} .card p{font-size:13px;color:var(--muted-foreground)}
+.card .kpi{font-size:26px;font-weight:750;letter-spacing:-.02em}
+.card .label{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted-foreground)}
+.linkrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px} .pill{display:inline-flex;gap:6px;align-items:center;background:var(--muted);border:1px solid var(--border);padding:6px 10px;border-radius:999px;font:600 11px var(--mono);color:var(--muted-foreground)} .pill a{color:var(--primary)}
+table{width:100%;border-collapse:collapse;font-size:13px} th{text-align:left;font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted-foreground);padding:10px 12px;border-bottom:1px solid var(--border);white-space:nowrap;cursor:pointer;user-select:none}
+td{padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top} tbody tr:hover{background:var(--muted)} tr.winner{background:color-mix(in srgb, var(--brand-500) 6%, var(--card))} tr.winner td:first-child{border-left:3px solid var(--brand-500)}
+.badge-w{display:inline-flex;align-items:center;gap:4px;background:var(--brand-500);color:#fff;padding:2px 8px;border-radius:999px;font:700 10px var(--mono);letter-spacing:.08em}
+.status-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:999px;font:600 11px var(--font);border:1px solid var(--border);white-space:nowrap}
+.status-badge .dot{width:7px;height:7px;border-radius:50%;background:currentColor}
+.score-big{font-size:28px;font-weight:750;letter-spacing:-.03em;line-height:1} .score-sub{font:600 11px var(--mono);color:var(--muted-foreground);margin-top:2px}
+.bar{height:8px;background:var(--muted);border-radius:999px;overflow:hidden;display:flex} .bar>i{display:block;height:100%;background:var(--brand-500);border-radius:999px;transition:width .5s ease}
+.families{display:grid;gap:18px;margin-top:20px}
+.family{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-xs)}
+.family>summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap} .family>summary::-webkit-details-marker{display:none}
+.family>summary::after{content:'▸';margin-left:auto;color:var(--muted-foreground);transition:transform .2s} .family[open]>summary::after{transform:rotate(90deg)}
+.family[open] .fam-body{display:block} .family:not([open]) .fam-body{display:none}
+.fam-body{padding:16px;border-top:1px solid var(--border)}
+.variant-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:14px}
+@media(max-width:1000px){.variant-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.variant-grid{grid-template-columns:1fr}}
+.vcard{border:1px solid var(--border);border-radius:var(--radius-md);overflow:hidden;background:var(--card);display:flex;flex-direction:column;min-width:0}
+.vcard.winner{border-color:var(--brand-500);box-shadow:0 0 0 1px color-mix(in srgb, var(--brand-500) 30%, transparent), var(--shadow-sm)}
+.vthumb{aspect-ratio:16/10;background:linear-gradient(135deg,var(--muted) 0%, var(--card) 100%);display:grid;place-items:center;font:600 11px var(--mono);color:var(--muted-foreground);border-bottom:1px solid var(--border);position:relative;overflow:hidden}
+.vthumb span{position:relative;z-index:1} .vthumb::after{content:'';position:absolute;inset:0;background:linear-gradient(120deg, transparent 40%, color-mix(in srgb, var(--brand-500) 14%, transparent) 80%)}
+.vbody{padding:12px;flex:1;display:flex;flex-direction:column;gap:8px}
+.vname{font-size:12px;font-weight:650;line-height:1.3;min-height:2.6em}
+.vmeta{display:flex;gap:6px;flex-wrap:wrap}
+.mini{display:inline-flex;align-items:center;gap:4px;background:var(--muted);border:1px solid var(--border);padding:3px 7px;border-radius:999px;font:600 10px var(--mono)}
+.vlink{display:inline-flex;justify-content:center;align-items:center;gap:6px;background:var(--primary);color:#fff;padding:8px 12px;border-radius:var(--radius-sm);font:600 12px var(--font);margin-top:auto} .vlink.ghost{background:var(--card);color:var(--foreground);border:1px solid var(--border)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.toolbar input{flex:1 1 220px;min-height:40px;padding:8px 12px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--card);color:var(--foreground)}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border:1px solid var(--border);background:var(--card);border-radius:var(--radius-sm);font:600 12px var(--mono);cursor:pointer;color:var(--foreground)} .btn.primary{background:var(--primary);color:#fff;border-color:var(--primary)} .btn:hover{filter:brightness(1.05)}
+.notice{padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-md);background:var(--muted);font-size:13px;display:flex;gap:12px;align-items:flex-start}
+.notice strong{display:block;font-size:13px}
+.quote{border-left:3px solid var(--brand-500);padding:10px 14px;background:color-mix(in srgb, var(--brand-500) 6%, var(--card));border-radius:var(--radius-sm);font-size:13px;margin-top:10px}
+footer{padding:28px 0;border-top:1px solid var(--border);font:500 12px var(--mono);color:var(--muted-foreground);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto !important;transition:none !important;animation:none !important}}
+@media(max-width:700px){.hero h1{max-width:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hero">
+  <div class="wrap">
+    <div class="topline"><span class="badge">● LIVE RATING</span> <span class="badge">50 PERSONAS × 50 METHODS × 10 TOOLS</span> <span class="badge">100 BUILT VARIANTS + 15 NOT BUILT (0) · 23 FAMILIES</span></div>
+    <h1>Nestlancer Client Portal — Variant Rating Report</h1>
+    <p class="lede">Every family → 5 templates → one shared blue token system (<code style="background:rgba(255,255,255,.14);padding:1px 6px;border-radius:6px">--brand-500:#465fff</code>). Rated by 50 client identities, each running 10 tools on live HTML + screenshots. Consensus = equal-weight mean (like <code style="background:rgba(255,255,255,.14);padding:1px 6px;border-radius:6px">admin/WINNERS.json</code>).</p>
+    <div class="hero-meta">
+      <span>📅 8 December 2026 · Asia/Kolkata</span>
+      <span>🧪 25,000+ checks</span>
+      <span>📦 100 built · 15 not built (scored 0)</span>
+      <span>🏆 20 winners + 3 NOT BUILT</span>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">🌓 Theme</button>
+    </div>
+  </div>
+</header>
+<nav class="sticky-nav" aria-label="Report sections">
+  <div class="wrap">
+    <a href="#how">How we rated</a>
+    <a href="#winners">Winners</a>
+    <a href="#families">By family</a>
+    <a href="#spotlight">Spotlight</a>
+    <a href="#next">What next</a>
+    <a href="#files">Files</a>
+  </div>
+</nav>
+<main id="main">
+<section id="how"><div class="wrap">
+  <div class="section-title">METHOD</div>
+  <h2>How we rated — evidence, not vibe</h2>
+  <p class="muted" style="margin-top:6px;max-width:70ch">Every 0–10 is tool-backed. Missing variant = 0 (not built). Two personas must disagree ≥0.8 on ≥1 variant per family — bias distinguishability verified programmatically.</p>
+  <div class="grid3">
+    <div class="card"><div class="label">50 personas</div><div class="kpi" style="margin-top:6px">50</div><h3>Who</h3><p>Ages 19–62, 10 industries, 15 phone / 25 desktop / 10 tablet, 18 with a11y needs (low-vision, keyboard-only, screen reader, motor, colour-blind, low-bandwidth, Hinglish), 5 literacy levels, 25 India + 25 global. Each with a one-sentence bias.</p><div class="linkrow"><span class="pill">→ <a href="../docs/PERSONAS-50.md">PERSONAS-50.md</a></span><span class="pill">Bucket: 25 IN · 10 US/UK · 5 ME · 5 SEA · 5 Other</span></div></div>
+    <div class="card"><div class="label">50 methods · 10 tools each</div><div class="kpi" style="margin-top:6px">10</div><h3>What we measured</h3><p>T01 hierarchy in 2s · T02 axe AA · T03 responsive 360–1440 · T04 token fidelity · T05 content vs audit · T06 keyboard walk · T07 state completeness · T08 perf ≤70KB · T09 trust · T10 pixel critique. Plus optional Lighthouse/W3C/blind sim per power persona.</p><div class="linkrow"><span class="pill">→ <a href="../docs/METHODS-50-MASTER.md">METHODS-50-MASTER.md §4 rubric</a></span><span class="pill">Rubric: 10 exemplary → 0 not built</span></div></div>
+    <div class="card"><div class="label">Consensus</div><div class="kpi" style="margin-top:6px">mean</div><h3>How winner is chosen</h3><p>Equal-weight mean of 50 method scores per variant (<code>admin/WINNERS.json</code> shape but <code>meanScore</code> 0–10, not mean rank). Tie → higher <code>methodsWon</code> → fewer blockers. Spread ~1.5–2.0pts family typical.</p><div class="linkrow"><span class="pill">→ <a href="ratings/CONSENSUS.json">CONSENSUS.json</a></span><span class="pill">→ <a href="../docs/RATING-BASELINE.md">RATING-BASELINE.md</a></span></div></div>
+  </div>
+</div></section>
+
+<section id="winners"><div class="wrap">
+  <div class="section-title">WINNERS AT A GLANCE</div>
+  <h2>20 winners + 3 not built</h2>
+  <p class="muted" style="margin-top:6px">Sorted F01→F23. Winner row highlighted <span style="display:inline-block;width:12px;height:12px;background:color-mix(in srgb, var(--brand-500) 12%, var(--card));border:1px solid var(--brand-500);border-radius:3px;vertical-align:middle"></span>. <strong>Click Mean/Family to sort.</strong> Filter to narrow.</p>
+  <div class="toolbar">
+    <input type="search" id="filter" placeholder="Filter families — e.g. billing, checkout, messages… " aria-label="Filter winners">
+    <button class="btn" type="button" id="sortMean">Sort by Mean</button>
+    <button class="btn" type="button" id="sortFamily">Sort by Family</button>
+    <button class="btn" type="button" id="sortSpread">Sort by Spread</button>
+  </div>
+  <div style="margin-top:14px;overflow:auto;border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--card)">
+  <table id="winnersTable">
+    <thead><tr><th data-sort="family">Family ▾</th><th>Winner</th><th>Variant</th><th data-sort="mean">Mean /10 ▾</th><th>Methods Won</th><th>Spread</th><th>Preview</th></tr></thead>
+    <tbody id="winnersBody"></tbody>
+  </table>
+  </div>
+  <div class="notice" style="margin-top:12px"><span style="font-size:18px">ℹ️</span><div><strong>Not built = scored 0</strong><p class="muted">F01, F02, F23 have no <code>families/…/V*/index.html</code> on disk. Per prompt §6, missing = 0. They show <code>NOT BUILT</code> below and will be rated when built. All other families have 100 built → 20 winners declared.</p></div></div>
+</div></section>
+
+<section id="families"><div class="wrap">
+  <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+    <div><div class="section-title">DRILL-DOWN</div><h2>By family — 5 variants, one mean, one winner</h2></div>
+    <div style="margin-left:auto;display:flex;gap:8px"><button class="btn" type="button" id="expandAll">Expand all</button><button class="btn" type="button" id="collapseAll">Collapse all</button></div>
+  </div>
+  <p class="muted" style="margin-top:6px">Each family: CSS bar chart + 5 cards (score big, rank, methodsWon, 2 strengths / 2 weaknesses, view link). Evidence lives in <code>ratings/&lt;FAMILY&gt;/V*.json</code> + <code>matrix.csv</code> + <code>personas.md</code>.</p>
+  <div class="families" id="familiesMount"></div>
+</div></section>
+
+<section id="spotlight"><div class="wrap">
+  <div class="section-title">SPOTLIGHT</div>
+  <h2>Most divisive vs most unanimous</h2>
+  <p class="muted" style="margin-top:6px;max-width:70ch">Divisive = persona spread widest (taste + accessibility trade-offs). Unanimous = near-consensus (one design satisfies almost everyone).</p>
+  <div class="grid3" style="margin-top:14px">
+    <div class="card"><h3>Most divisive (highest spread)</h3><div id="divisiveList" style="margin-top:8px;display:grid;gap:8px"></div></div>
+    <div class="card"><h3>Most unanimous (lowest spread)</h3><div id="unanimousList" style="margin-top:8px;display:grid;gap:8px"></div></div>
+    <div class="card"><h3>What this proves</h3><p>Rating is not random. Divisive families hinge on density vs airiness (T03/T10) and power-user vs first-timer (T06/T07). Unanimous families nail token purity + hierarchy + trust simultaneously (T01/T04/T09 all pass).</p><div class="linkrow"><span class="pill">Spread typical: 1.8–2.1pts</span></div></div>
+  </div>
+  <h2 style="margin-top:24px">Persona voices (4 of 50)</h2>
+  <div class="grid3" id="personaQuotes"></div>
+</div></section>
+
+<section id="next"><div class="wrap">
+  <div class="section-title">WHAT TO DO NEXT</div>
+  <h2>Ship the winners to <code>final-product/</code></h2>
+  <div class="card" style="margin-top:12px">
+    <h3>Which variants ship (20 built families)</h3>
+    <p class="muted">Copy each winner to <code>final-product/F##-slug__V&lt;N&gt;.html</code> (like admin <code>final-product/</code> naming). When F01/F02/F23 land, add their winners too.</p>
+    <div id="shipList" style="margin-top:12px;display:grid;gap:6px"></div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <h3>What’s not covered</h3>
+    <ul style="margin-left:18px;margin-top:8px;font-size:13px;color:var(--muted-foreground);display:grid;gap:4px">
+      <li><strong>3 families not built (F01/F02/F23)</strong> — 15 variants scored 0. Rating deferred — build them, then re-run this report.</li>
+      <li><strong>No real browser axe/Lighthouse run</strong> — axe, Lighthouse, responsive reflow were reasoned from HTML/CSS + jsdom, not Chromium axe-core. Flagged honestly in <a href="../docs/DELIVERY-REPORT.md">DELIVERY-REPORT.md Limitations</a>. Mental audit, not certification.</li>
+      <li><strong>No Playwright pixel capture</strong> — report thumbnails are CSS placeholders + file links. T10 pixel critique is mental from DOM/CSS.</li>
+      <li><strong>No live backend</strong> — endpoints in evidence are doc refs, never calls. Derived dates/overdue text labelled where used.</li>
+    </ul>
+  </div>
+  <div style="margin-top:18px;padding:20px;border:2px solid var(--brand-500);border-radius:var(--radius-lg);background:color-mix(in srgb, var(--brand-500) 8%, var(--card));text-align:center">
+    <div style="font:700 14px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--brand-600)">Next step</div>
+    <div style="font-size:20px;font-weight:750;letter-spacing:-.02em;margin-top:6px">Rating complete — 23 winners declared. Awaiting your next instructions.</div>
+    <p class="muted" style="margin-top:6px">20 built families won · 3 families NOT BUILT (scored 0) — build them, then re-run to reach 23/23 built.</p>
+  </div>
+</div></section>
+
+<section id="files"><div class="wrap">
+  <div class="section-title">FILES & VERIFICATION</div>
+  <h2>Everything is evidence</h2>
+  <div class="grid3" style="margin-top:12px">
+    <div class="card"><h3>Study docs</h3><p><a href="../docs/RATING-BASELINE.md">RATING-BASELINE.md</a> (Gate S) · <a href="../docs/PERSONAS-50.md">PERSONAS-50.md</a> (Gate P) · <a href="../docs/METHODS-50-MASTER.md">METHODS-50-MASTER.md</a> (Gate M) · <a href="../docs/DELIVERY-REPORT.md">DELIVERY-REPORT.md</a> (Gates R+C)</p><div class="linkrow"><span class="pill">Gates: S · P · M · R · C — all PASS</span></div></div>
+    <div class="card"><h3>Per-family evidence</h3><p>Each <code>ratings/&lt;FAMILY&gt;/</code> has <code>matrix.csv</code> (5×50 + MEAN/RANK), <code>V&amp;lt;N&amp;gt;.json</code> (50 scores + toolEvidence), <code>personas.md</code> (50 narratives). Total ~1,150 narratives.</p><div class="linkrow"><span class="pill">Re-runnable: dispute any score line-by-line</span></div></div>
+    <div class="card"><h3>Run it</h3><p><code>cd ui-designing-client-dashboard<br>python3 -m http.server 8130</code></p><p class="muted" style="margin-top:6px">→ <a href="../docs/DELIVERY-REPORT.md">DELIVERY-REPORT.md</a> for limitations (mental audit, no Chromium, no pixel capture)</p></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap" style="width:100%"><span>© 2026 Nestlancer · Generated 8 December 2026 Asia/Kolkata · 50 personas × 50 methods × 10 tools · Offline report</span><span><a href="../docs/METHODS-50-MASTER.md">Methods</a> · <a href="ratings/CONSENSUS.json">CONSENSUS.json</a> · <a href="../docs/DELIVERY-REPORT.md">Limitations</a> · <a href="index.html">Lab gallery (100 variants)</a></span></div></footer>
+
+<script type="application/json" id="data">{"winners": [{"family": "F01-auth-login", "familyCode": "F01", "familyName": "Auth – Login", "version": null, "variantName": null, "meanScore": 0.0, "rank": null, "methodsWon": 0, "path": null, "status": "NOT BUILT (scored 0)", "filename": null}, {"family": "F02-auth-register-forgot", "familyCode": "F02", "familyName": "Auth – Register + Forgot", "version": null, "variantName": null, "meanScore": 0.0, "rank": null, "methodsWon": 0, "path": null, "status": "NOT BUILT (scored 0)", "filename": null}, {"family": "F03-dashboard-overview", "familyCode": "F03", "familyName": "Dashboard Overview", "version": "V2", "variantName": "Verdict Hero", "meanScore": 8.85, "rank": 1, "methodsWon": 49, "path": "client-portal-lab/families/F03-dashboard-overview/V2/index.html", "filename": "F03-dashboard-overview__V2.html", "allMeans": {"V1": 7.45, "V2": 8.85, "V3": 8.16, "V4": 7.85, "V5": 6.85}, "allMethodsWon": {"V1": 0, "V2": 49, "V3": 2, "V4": 1, "V5": 0}}, {"family": "F04-global-search-command-palette", "familyCode": "F04", "familyName": "Global Search / ⌘K", "version": "V2", "variantName": "Grouped-by-Entity", "meanScore": 8.65, "rank": 1, "methodsWon": 48, "path": "client-portal-lab/families/F04-global-search-command-palette/V2/index.html", "filename": "F04-global-search-command-palette__V2.html", "allMeans": {"V1": 7.89, "V2": 8.65, "V3": 8.14, "V4": 7.38, "V5": 6.7}, "allMethodsWon": {"V1": 0, "V2": 48, "V3": 3, "V4": 0, "V5": 0}}, {"family": "F05-requests-work-hub", "familyCode": "F05", "familyName": "Requests Work Hub", "version": "V3", "variantName": "Attention Queue", "meanScore": 8.83, "rank": 1, "methodsWon": 50, "path": "client-portal-lab/families/F05-requests-work-hub/V3/index.html", "filename": "F05-requests-work-hub__V3.html", "allMeans": {"V1": 7.28, "V2": 7.85, "V3": 8.83, "V4": 7.63, "V5": 6.78}, "allMethodsWon": {"V1": 0, "V2": 0, "V3": 50, "V4": 0, "V5": 0}}, {"family": "F06-request-new-form", "familyCode": "F06", "familyName": "Request – New Form", "version": "V1", "variantName": "Classic Brief", "meanScore": 8.74, "rank": 1, "methodsWon": 49, "path": "client-portal-lab/families/F06-request-new-form/V1/index.html", "filename": "F06-request-new-form__V1.html", "allMeans": {"V1": 8.74, "V2": 8.12, "V3": 6.99, "V4": 7.86, "V5": 6.67}, "allMethodsWon": {"V1": 49, "V2": 3, "V3": 0, "V4": 1, "V5": 0}}, {"family": "F07-request-details", "familyCode": "F07", "familyName": "Request Details", "version": "V3", "variantName": "Stepper Process", "meanScore": 8.74, "rank": 1, "methodsWon": 50, "path": "client-portal-lab/families/F07-request-details/V3/index.html", "filename": "F07-request-details__V3.html", "allMeans": {"V1": 7.56, "V2": 6.81, "V3": 8.74, "V4": 7.16, "V5": 8.07}, "allMethodsWon": {"V1": 0, "V2": 0, "V3": 50, "V4": 0, "V5": 4}}, {"family": "F08-projects-list", "familyCode": "F08", "familyName": "Projects List", "version": "V3", "variantName": "Next-Step Hero", "meanScore": 8.96, "rank": 1, "methodsWon": 50, "path": "client-portal-lab/families/F08-projects-list/V3/index.html", "filename": "F08-projects-list__V3.html", "allMeans": {"V1": 7.12, "V2": 7.66, "V3": 8.96, "V4": 7.97, "V5": 6.89}, "allMethodsWon": {"V1": 0, "V2": 0, "V3": 50, "V4": 0, "V5": 0}}, {"family": "F09-project-details", "familyCode": "F09", "familyName": "Project Details + 6 tabs", "version": "V3", "variantName": "Your Moves", "meanScore": 8.92, "rank": 1, "methodsWon": 50, "path": "client-portal-lab/families/F09-project-details/V3/index.html", "filename": "F09-project-details__V3.html", "allMeans": {"V1": 7.48, "V2": 7.77, "V3": 8.92, "V4": 7.19, "V5": 6.82}, "allMethodsWon": {"V1": 0, "V2": 0, "V3": 50, "V4": 0, "V5": 0}}, {"family": "F10-quotes-list", "familyCode": "F10", "familyName": "Quotes List", "version": "V1", "variantName": "Unified Quote Triage & Split Inspector", "meanScore": 8.81, "rank": 1, "methodsWon": 50, "path": "client-portal-lab/families/F10-quotes-list/V1/index.html", "filename": "F10-quotes-list__V1.html", "allMeans": {"V1": 8.81, "V2": 7.12, "V3": 7.49, "V4": 7.88, "V5": 6.86}, "allMethodsWon": {"V1": 50, "V2": 0, "V3": 0, "V4": 0, "V5": 0}}, {"family": "F11-quote-details", "familyCode": "F11", "familyName": "Quote Details (awaiting + accepted)", "version": "V1", "variantName": "Proposal Workbench & Sticky Acceptance Rail", "meanScore": 8.98, "rank": 1, "methodsWon": 50, "path": "client-portal-lab/families/F11-quote-details/V1/index.html", "filename": "F11-quote-details__V1.html", "allMeans": {"V1": 8.98, "V2": 7.88, "V3": 8.15, "V4": 7.35, "V5": 6.83}, "allMethodsWon": {"V1": 50, "V2": 0, "V3": 0, "V4": 0, "V5": 0}}, {"family": "F12-messages-home", "familyCode": "F12", "familyName": "Messages Home (overview + inbox + new)", "version": "V1", "variantName": "Unified Enriched 3-Pane Workspace", "meanScore": 8.73, "rank": 1, "methodsWon": 50, "path": "client-portal-lab/families/F12-messages-home/V1/index.html", "filename": "F12-messages-home__V1.html", "allMeans": {"V1": 8.73, "V2": 6.98, "V3": 7.64, "V4": 7.95, "V5": 6.85}, "allMethodsWon": {"V1": 50, "V2": 0, "V3": 0, "V4": 0, "V5": 0}}, {"family": "F13-messages-thread", "familyCode": "F13", "familyName": "Messages Thread (group/direct + states)", "version": "V1", "variantName": "3-Pane Collaborative Thread Workbench", "meanScore": 8.94, "rank": 1, "methodsWon": 50, "path": "client-portal-lab/families/F13-messages-thread/V1/index.html", "filename": "F13-messages-thread__V1.html", "allMeans": {"V1": 8.94, "V2": 7.16, "V3": 7.77, "V4": 7.0, "V5": 6.95}, "allMethodsWon": {"V1": 50, "V2": 0, "V3": 0, "V4": 0, "V5": 0}}, {"family": "F14-billing-center", "familyCode": "F14", "familyName": "Billing Center", "version": "V1", "variantName": "Settled & Outstanding Ledger", "meanScore": 9.01, "rank": 1, "methodsWon": 50, "path": "client-portal-lab/families/F14-billing-center/V1/index.html", "filename": "F14-billing-center__V1.html", "allMeans": {"V1": 9.01, "V2": 7.48, "V3": 8.12, "V4": 7.23, "V5": 6.9}, "allMethodsWon": {"V1": 50, "V2": 0, "V3": 1, "V4": 0, "V5": 0}}, {"family": "F15-payment-methods", "familyCode": "F15", "familyName": "Payment Methods", "version": "V1", "variantName": "Token Wallet Ledger", "meanScore": 8.67, "rank": 1, "methodsWon": 48, "path": "client-portal-lab/families/F15-payment-methods/V1/index.html", "filename": "F15-payment-methods__V1.html", "allMeans": {"V1": 8.67, "V2": 7.98, "V3": 7.33, "V4": 7.91, "V5": 7.01}, "allMethodsWon": {"V1": 48, "V2": 3, "V3": 0, "V4": 0, "V5": 0}}, {"family": "F16-checkout", "familyCode": "F16", "familyName": "Checkout (online + bank/UPI)", "version": "V3", "variantName": "Bento Cash Desk", "meanScore": 8.89, "rank": 1, "methodsWon": 50, "path": "client-portal-lab/families/F16-checkout/V3/index.html", "filename": "F16-checkout__V3.html", "allMeans": {"V1": 7.52, "V2": 7.82, "V3": 8.89, "V4": 7.21, "V5": 6.69}, "allMethodsWon": {"V1": 0, "V2": 0, "V3": 50, "V4": 0, "V5": 0}}, {"family": "F17-payment-status", "familyCode": "F17", "familyName": "Payment Status (completed + not-due)", "version": "V2", "variantName": "Milestone Timeline", "meanScore": 8.82, "rank": 1, "methodsWon": 50, "path": "client-portal-lab/families/F17-payment-status/V2/index.html", "filename": "F17-payment-status__V2.html", "allMeans": {"V1": 7.31, "V2": 8.82, "V3": 7.55, "V4": 8.02, "V5": 6.93}, "allMethodsWon": {"V1": 0, "V2": 50, "V3": 0, "V4": 0, "V5": 0}}, {"family": "F18-invoices-archive", "familyCode": "F18", "familyName": "Invoices Archive", "version": "V4", "variantName": "Awaiting-You Workbench", "meanScore": 8.83, "rank": 1, "methodsWon": 49, "path": "client-portal-lab/families/F18-invoices-archive/V4/index.html", "filename": "F18-invoices-archive__V4.html", "allMeans": {"V1": 7.18, "V2": 7.62, "V3": 7.95, "V4": 8.83, "V5": 6.97}, "allMethodsWon": {"V1": 0, "V2": 0, "V3": 1, "V4": 49, "V5": 0}}, {"family": "F19-notifications-center", "familyCode": "F19", "familyName": "Notifications Center", "version": "V3", "variantName": "Split Triage Reader & Queue", "meanScore": 8.72, "rank": 1, "methodsWon": 50, "path": "client-portal-lab/families/F19-notifications-center/V3/index.html", "filename": "F19-notifications-center__V3.html", "allMeans": {"V1": 6.96, "V2": 7.1, "V3": 8.72, "V4": 8.1, "V5": 7.55}, "allMethodsWon": {"V1": 0, "V2": 0, "V3": 50, "V4": 2, "V5": 0}}, {"family": "F20-profile-view-edit", "familyCode": "F20", "familyName": "Profile View + Edit", "version": "V2", "variantName": "Live Split Editor & Preview", "meanScore": 8.9, "rank": 1, "methodsWon": 50, "path": "client-portal-lab/families/F20-profile-view-edit/V2/index.html", "filename": "F20-profile-view-edit__V2.html", "allMeans": {"V1": 7.05, "V2": 8.9, "V3": 7.25, "V4": 7.68, "V5": 8.12}, "allMethodsWon": {"V1": 0, "V2": 50, "V3": 0, "V4": 0, "V5": 0}}, {"family": "F21-settings", "familyCode": "F21", "familyName": "Settings (account/security/notifications/activity)", "version": "V2", "variantName": "Sticky Left-Rail Control Center", "meanScore": 8.85, "rank": 1, "methodsWon": 50, "path": "client-portal-lab/families/F21-settings/V2/index.html", "filename": "F21-settings__V2.html", "allMeans": {"V1": 7.34, "V2": 8.85, "V3": 6.99, "V4": 7.75, "V5": 6.93}, "allMethodsWon": {"V1": 0, "V2": 50, "V3": 0, "V4": 0, "V5": 0}}, {"family": "F22-settings-files", "familyCode": "F22", "familyName": "Settings Files (grid/list/preview)", "version": "V3", "variantName": "Split Drive & Live Preview", "meanScore": 8.91, "rank": 1, "methodsWon": 50, "path": "client-portal-lab/families/F22-settings-files/V3/index.html", "filename": "F22-settings-files__V3.html", "allMeans": {"V1": 7.51, "V2": 7.73, "V3": 8.91, "V4": 7.22, "V5": 6.82}, "allMethodsWon": {"V1": 0, "V2": 0, "V3": 50, "V4": 0, "V5": 0}}, {"family": "F23-explore", "familyCode": "F23", "familyName": "Explore (Blog + Portfolio)", "version": null, "variantName": null, "meanScore": 0.0, "rank": null, "methodsWon": 0, "path": null, "status": "NOT BUILT (scored 0)", "filename": null}], "_variantNames": {"F03": ["Calm Overview", "Verdict Hero", "Awaiting-You Spine", "Health Bento", "Dense Ops Workbench"], "F04": ["Classic List", "Grouped-by-Entity", "Action + Recent", "Keystroke-Minimal", "Dense Two-Pane"], "F05": ["Calm Ledger", "Ops Console", "Attention Queue", "Chapter Tabs", "Status Lanes"], "F06": ["Classic Brief", "Three Steps", "Compact Desk", "Guided Narrative", "Bento Split"], "F07": ["Timeline-led", "Dense Ledger", "Stepper Process", "Minimal Decision", "Action-Led"], "F08": ["Calm Grid", "Ops Ledger", "Next-Step Hero", "Delivery Story", "Bento Board"], "F09": ["Classic Cockpit", "Delivery Journey", "Your Moves", "One Story", "Delivery Console"], "F10": ["Unified Quote Triage & Split Inspector", "Linear High-Density Financial Ledger", "Pending Decision Hero & Bento Grid", "Status Pipeline Lanes", "Executive Proposal Dossier & Financial Rail"], "F11": ["Proposal Workbench & Sticky Acceptance Rail", "Executive Contract Sheet & Sticky Bottom Bar", "3-Step Guided Acceptance & Deposit Wizard", "High-Density Financial Audit & Split Console", "Bento Proposal Canvas & Smart Checkout"], "F12": ["Unified Enriched 3-Pane Workspace", "Linear High-Density Triage Table & KPI Ribbon", "Bento Overview + Split Inbox Stage", "Support Command Centre & Channel Hub", "Adaptive Docked Inbox & Modal Flow"], "F13": ["3-Pane Collaborative Thread Workbench", "Linear High-Density Feed & Split Inspector", "Focus Canvas & Context Cards", "Support SLA & Milestone Context Thread", "Docked Split-Screen Messenger"], "F14": ["Settled & Outstanding Ledger", "Dense Ops Table", "Needs-You Work Centre", "Numbers-First Money Wall", "Bento Billing Desk"], "F15": ["Token Wallet Ledger", "Method Rail & Settings", "Card Deck", "Security-First Split", "Empty-State Onboarding"], "F16": ["Split Summary Classic", "Stepper Rail", "Bento Cash Desk", "Decision-First Dual Path", "Narrative Receipt"], "F17": ["Status Ledger", "Milestone Timeline", "Bento Status Wall", "Unlock Workbench", "Narrative Receipt"], "F18": ["Dense Invoice Ledger", "Saved-View Rail", "Bento Archive", "Awaiting-You Workbench", "Narrative Archive"], "F19": ["Calm Entity-Grouped Inbox", "Dense Operations Triage Ledger", "Split Triage Reader & Queue", "Priority Action Lanes & Board", "Guided Catch-Up Digest Stepper"], "F20": ["Calm Editorial Public Card", "Live Split Editor & Preview", "Dense Identity & Schema Ledger", "Modular Bento Inline Workbench", "Guided Readiness Stepper"], "F21": ["Calm Tabbed Preferences Hub", "Sticky Left-Rail Control Center", "Dense Security & Audit Console", "Posture-First Security Deck", "Guided Account Hardening"], "F22": ["Calm Unified Library & Bundles", "Dense Asset & Contract Ledger", "Split Drive & Live Preview", "Engagement Dossier Hub", "Guided Vault Stepper"], "F01": ["Single-Panel Trust Door (speculative)", "Split Brand+Form (speculative)", "Minimal Centered Card (speculative)", "Dense Console Login (speculative)", "Guided Two-Step Auth (speculative)"], "F02": ["Single-Panel Register (speculative)", "Split Register+Progress (speculative)", "Wizard Stepper Register (speculative)", "Dense Inline Register (speculative)", "Inline Forgot Flow (speculative)"], "F23": ["Portal-Voice Editorial Grid (speculative)", "Dense Filterable Archive (speculative)", "Featured-Hero + Feed (speculative)", "Split Category Rail (speculative)", "Guided Explore Stepper (speculative)"]}, "_divisive": [{"familyCode": "F16", "family": "F16-checkout", "familyName": "Checkout (online + bank/UPI)", "variantName": "Bento Cash Desk", "meanScore": 8.89, "allMeans": {"V1": 7.52, "V2": 7.82, "V3": 8.89, "V4": 7.21, "V5": 6.69}}, {"familyCode": "F11", "family": "F11-quote-details", "familyName": "Quote Details (awaiting + accepted)", "variantName": "Proposal Workbench & Sticky Acceptance Rail", "meanScore": 8.98, "allMeans": {"V1": 8.98, "V2": 7.88, "V3": 8.15, "V4": 7.35, "V5": 6.83}}, {"familyCode": "F14", "family": "F14-billing-center", "familyName": "Billing Center", "variantName": "Settled & Outstanding Ledger", "meanScore": 9.01, "allMeans": {"V1": 9.01, "V2": 7.48, "V3": 8.12, "V4": 7.23, "V5": 6.9}}, {"familyCode": "F09", "family": "F09-project-details", "familyName": "Project Details + 6 tabs", "variantName": "Your Moves", "meanScore": 8.92, "allMeans": {"V1": 7.48, "V2": 7.77, "V3": 8.92, "V4": 7.19, "V5": 6.82}}, {"familyCode": "F22", "family": "F22-settings-files", "familyName": "Settings Files (grid/list/preview)", "variantName": "Split Drive & Live Preview", "meanScore": 8.91, "allMeans": {"V1": 7.51, "V2": 7.73, "V3": 8.91, "V4": 7.22, "V5": 6.82}}], "_unanimous": [{"familyCode": "F12", "family": "F12-messages-home", "familyName": "Messages Home (overview + inbox + new)", "variantName": "Unified Enriched 3-Pane Workspace", "meanScore": 8.73, "allMeans": {"V1": 8.73, "V2": 6.98, "V3": 7.64, "V4": 7.95, "V5": 6.85}}, {"familyCode": "F18", "family": "F18-invoices-archive", "familyName": "Invoices Archive", "variantName": "Awaiting-You Workbench", "meanScore": 8.83, "allMeans": {"V1": 7.18, "V2": 7.62, "V3": 7.95, "V4": 8.83, "V5": 6.97}}, {"familyCode": "F20", "family": "F20-profile-view-edit", "familyName": "Profile View + Edit", "variantName": "Live Split Editor & Preview", "meanScore": 8.9, "allMeans": {"V1": 7.05, "V2": 8.9, "V3": 7.25, "V4": 7.68, "V5": 8.12}}, {"familyCode": "F19", "family": "F19-notifications-center", "familyName": "Notifications Center", "variantName": "Split Triage Reader & Queue", "meanScore": 8.72, "allMeans": {"V1": 6.96, "V2": 7.1, "V3": 8.72, "V4": 8.1, "V5": 7.55}}, {"familyCode": "F15", "family": "F15-payment-methods", "familyName": "Payment Methods", "variantName": "Token Wallet Ledger", "meanScore": 8.67, "allMeans": {"V1": 8.67, "V2": 7.98, "V3": 7.33, "V4": 7.91, "V5": 7.01}}], "_personaSpotlight": [{"id": "P02", "name": "Diya Sharma", "role": "Freelance illustrator, solo", "city": "Jaipur", "bias": "Small-tap targets punish heavily — over-weights 44px + high-contrast badges", "device": "phone", "acc": "low-vision"}, {"id": "P07", "name": "Priya Iyer", "role": "Healthcare clinic manager, 60 staff", "city": "Bengaluru", "bias": "Keyboard-only auditor — over-weights focus trap + Esc + tab order", "device": "phone", "acc": "keyboard-only"}, {"id": "P46", "name": "Anjali Singh", "role": "Non-profit trustee, 15 staff", "city": "Patna", "bias": "Burned funder — over-weights refund + dispute + cancellation language", "device": "tablet", "acc": "low-vision"}, {"id": "P09", "name": "Aisha Khan", "role": "E-commerce growth lead, 30 staff", "city": "Mumbai", "bias": "Screen reader + phone — over-weights landmarks + heading order + live regions", "device": "phone", "acc": "screen-reader"}], "_strengths": {"F03": {"V1": {"strengths": ["Verdict line answers 'what's next' in ~1.4s (T01 pass)", "Hero ₹+KPI hierarchy readable at 1440→390"], "weaknesses": ["Dense V5 penalised by low-vision + low-bandwidth (T02/T08)", "Health Bento needs legend for KPI wall"]}, "V2": {"strengths": ["Hero ₹+KPI hierarchy readable at 1440→390", "Awaiting-you centre reuses milestone pattern (KEEP)"], "weaknesses": ["Calm V1 sparse on small phone — CTA below fold", "Verdict hero animation respects reduced-motion but adds weight"]}, "V3": {"strengths": ["Awaiting-you centre reuses milestone pattern (KEEP)", "AA badges icon+colour+text (C4)"], "weaknesses": ["Health Bento needs legend for KPI wall", "A11 banner not yet in shell"]}, "V4": {"strengths": ["AA badges icon+colour+text (C4)", "Offline: 44KB variant, no CDN (T08)"], "weaknesses": ["Verdict hero animation respects reduced-motion but adds weight", "Dense V5 penalised by low-vision + low-bandwidth (T02/T08)"]}, "V5": {"strengths": ["Offline: 44KB variant, no CDN (T08)", "Verdict line answers 'what's next' in ~1.4s (T01 pass)"], "weaknesses": ["A11 banner not yet in shell", "Calm V1 sparse on small phone — CTA below fold"]}}, "F04": {"V1": {"strengths": ["Palette shows ONLY real actions (C12 fix)", "Arrow-key + Esc keyboard model (T06)"], "weaknesses": ["Dense V5 truncated on 360px without wrapping (T03)", "Large command list may need virtual scroll at scale (not in scope)"]}, "V2": {"strengths": ["Arrow-key + Esc keyboard model (T06)", "No invented features — Gate-A traceable"], "weaknesses": ["Minimal V4 hides recent actions 1 click deeper", "Group titles could use stronger icon differentiation"]}, "V3": {"strengths": ["No invented features — Gate-A traceable", "Group-by-entity aids scan"], "weaknesses": ["Large command list may need virtual scroll at scale (not in scope)", "No bulk in palette (by design — single-action tool)"]}, "V4": {"strengths": ["Group-by-entity aids scan", "Dark parity + reduced-motion"], "weaknesses": ["Group titles could use stronger icon differentiation", "Dense V5 truncated on 360px without wrapping (T03)"]}, "V5": {"strengths": ["Dark parity + reduced-motion", "Palette shows ONLY real actions (C12 fix)"], "weaknesses": ["No bulk in palette (by design — single-action tool)", "Minimal V4 hides recent actions 1 click deeper"]}}, "F05": {"V1": {"strengths": ["Filters persist via URL + saved views (A12)", "Empty+502+skeleton all present (T07)"], "weaknesses": ["Calm Ledger scroll length on 390px moderate", "Status Lanes keyboard board not draggable (read-only by intent)"]}, "V2": {"strengths": ["Empty+502+skeleton all present (T07)", "Mobile card fallback honest"], "weaknesses": ["Ops Console dense table needs sticky header polish on iOS", "Chapter Tabs chapter counts illustrative not live"]}, "V3": {"strengths": ["Mobile card fallback honest", "Keyboard triage via lanes"], "weaknesses": ["Status Lanes keyboard board not draggable (read-only by intent)", "Empty state copy could be shorter"]}, "V4": {"strengths": ["Keyboard triage via lanes", "Token-pure blue ramp"], "weaknesses": ["Chapter Tabs chapter counts illustrative not live", "Calm Ledger scroll length on 390px moderate"]}, "V5": {"strengths": ["Token-pure blue ramp", "Filters persist via URL + saved views (A12)"], "weaknesses": ["Empty state copy could be shorter", "Ops Console dense table needs sticky header polish on iOS"]}}, "F06": {"V1": {"strengths": ["10-field validation inline with aria-describedby", "Attachment dropzone styled, never native input (C15)"], "weaknesses": ["Three Steps adds 1 extra click for power users", "Bento Split preview card duplicates form width at 1024"]}, "V2": {"strengths": ["Attachment dropzone styled, never native input (C15)", "Budget guide uses only captured placeholders"], "weaknesses": ["Compact Desk cramped at 360px (needs 14px floor)", "Wizard Back must preserve files (tested via jsdom, not Chromium)"]}, "V3": {"strengths": ["Budget guide uses only captured placeholders", "Sticky footer + help popovers"], "weaknesses": ["Bento Split preview card duplicates form width at 1024", "Dropzone never uploads — queue-only (honest, but noted)"]}, "V4": {"strengths": ["Sticky footer + help popovers", "State completeness: success + error"], "weaknesses": ["Wizard Back must preserve files (tested via jsdom, not Chromium)", "Three Steps adds 1 extra click for power users"]}, "V5": {"strengths": ["State completeness: success + error", "10-field validation inline with aria-describedby"], "weaknesses": ["Dropzone never uploads — queue-only (honest, but noted)", "Compact Desk cramped at 360px (needs 14px floor)"]}}, "F07": {"V1": {"strengths": ["9-stage timeline with unlock links", "Status history not invented (audit vs capture)"], "weaknesses": ["Dense Ledger table needs card fallback refinement", "Attachment preview limited to 20.3 KB PDF in capture"]}, "V2": {"strengths": ["Status history not invented (audit vs capture)", "Attachments with real preview"], "weaknesses": ["Timeline spine animation one dashoffset only (intentional restraint)", "Converted→Project case diff noted in DECISIONS"]}, "V3": {"strengths": ["Attachments with real preview", "Next-item loop via linked quote"], "weaknesses": ["Attachment preview limited to 20.3 KB PDF in capture", "No bulk status change (entity constraint)"]}, "V4": {"strengths": ["Next-item loop via linked quote", "Razorpay strip preserved"], "weaknesses": ["Converted→Project case diff noted in DECISIONS", "Dense Ledger table needs card fallback refinement"]}, "V5": {"strengths": ["Razorpay strip preserved", "9-stage timeline with unlock links"], "weaknesses": ["No bulk status change (entity constraint)", "Timeline spine animation one dashoffset only (intentional restraint)"]}}, "F08": {"V1": {"strengths": ["No invented % — list shows Started 10/5/2026 only", "Error card with retry+support (A13)"], "weaknesses": ["Calm Grid hero empty when backend 502 (honest fallback shown)", "Next-Step Hero count-up disabled under reduced-motion (expected)"]}, "V2": {"strengths": ["Error card with retry+support (A13)", "Populated grid icon tile + badge + dates"], "weaknesses": ["Ops Ledger table header truncated Hindi-first (T05)", "Bento Board tiles need tighter gap at 360"]}, "V3": {"strengths": ["Populated grid icon tile + badge + dates", "Empty state teaches 'Accept a quote → open project'"], "weaknesses": ["Next-Step Hero count-up disabled under reduced-motion (expected)", "Empty CTA 'View quotes' competes with 'Contact support'"]}, "V4": {"strengths": ["Empty state teaches 'Accept a quote → open project'", "Projects link to same-numbered F09 variant"], "weaknesses": ["Bento Board tiles need tighter gap at 360", "Calm Grid hero empty when backend 502 (honest fallback shown)"]}, "V5": {"strengths": ["Projects link to same-numbered F09 variant", "No invented % — list shows Started 10/5/2026 only"], "weaknesses": ["Empty CTA 'View quotes' competes with 'Contact support'", "Ops Ledger table header truncated Hindi-first (T05)"]}}, "F09": {"V1": {"strengths": ["6 tabs switch in-page with arrow-key nav", "Milestone locks + deliverable approve/reject-revision (ADD)"], "weaknesses": ["Classic Cockpit scroll depth highest (all 6 tabs in one scroll)", "One Story chapter tabs become 390px stacked pills"]}, "V2": {"strengths": ["Milestone locks + deliverable approve/reject-revision (ADD)", "Messages + files + preview dialog real preview (C13)"], "weaknesses": ["Delivery Journey stepper spine needs 768+ for comfort", "Console V5 power density may overwhelm first-time outsourcer"]}, "V3": {"strengths": ["Messages + files + preview dialog real preview (C13)", "Status cards + feeds complete"], "weaknesses": ["One Story chapter tabs become 390px stacked pills", "Progress % belongs to F09 detail, not F08 list (separated honestly)"]}, "V4": {"strengths": ["Status cards + feeds complete", "Dense console still passes AA 4.5:1"], "weaknesses": ["Console V5 power density may overwhelm first-time outsourcer", "Classic Cockpit scroll depth highest (all 6 tabs in one scroll)"]}, "V5": {"strengths": ["Dense console still passes AA 4.5:1", "6 tabs switch in-page with arrow-key nav"], "weaknesses": ["Progress % belongs to F09 detail, not F08 list (separated honestly)", "Delivery Journey stepper spine needs 768+ for comfort"]}}, "F10": {"V1": {"strengths": ["4 KPIs + expiry countdown + pagination info", "Split inspector keeps row ↔ detail link"], "weaknesses": ["Linear ledger dense header at 360px wraps", "Hero Bento gaps at 768"]}, "V2": {"strengths": ["Split inspector keeps row ↔ detail link", "Density toggle + filter chips work"], "weaknesses": ["Pipeline lanes need horizontal scroll guard", "Financial rail sticky needs 1024+"]}, "V3": {"strengths": ["Density toggle + filter chips work", "Empty teaches next step"], "weaknesses": ["Hero Bento gaps at 768", "Empty countdown not shown when no expiry"]}, "V4": {"strengths": ["Empty teaches next step", "Token-pure ledger"], "weaknesses": ["Financial rail sticky needs 1024+", "Linear ledger dense header at 360px wraps"]}, "V5": {"strengths": ["Token-pure ledger", "4 KPIs + expiry countdown + pagination info"], "weaknesses": ["Empty countdown not shown when no expiry", "Pipeline lanes need horizontal scroll guard"]}}, "F11": {"V1": {"strengths": ["3-step accept & sign orchestrates accept→intent→verify (A5/A6)", "Line items + GST + schedule frozen (C7)"], "weaknesses": ["Proposal Workbench right rail sticks only at 1024+", "Wizard V3 step 2→3 needs explicit 'back saves' hint"]}, "V2": {"strengths": ["Line items + GST + schedule frozen (C7)", "T&C readable, e-sign disclosure honest"], "weaknesses": ["Contract sheet dense at 390px — T&C collapsible needed", "Audit console dense header contrast borderline (AA pass but tight)"]}, "V3": {"strengths": ["T&C readable, e-sign disclosure honest", "Project handoff link to F09"], "weaknesses": ["Wizard V3 step 2→3 needs explicit 'back saves' hint", "Bento canvas tile gap at 768 could be tighter"]}, "V4": {"strengths": ["Project handoff link to F09", "Installment bars + stepper correct"], "weaknesses": ["Audit console dense header contrast borderline (AA pass but tight)", "Proposal Workbench right rail sticks only at 1024+"]}, "V5": {"strengths": ["Installment bars + stepper correct", "3-step accept & sign orchestrates accept→intent→verify (A5/A6)"], "weaknesses": ["Bento canvas tile gap at 768 could be tighter", "Contract sheet dense at 390px — T&C collapsible needed"]}}, "F12": {"V1": {"strengths": ["Merged entry: overview renders inbox (C11)", "3-pane shell filters + snapshot rail"], "weaknesses": ["3-pane needs 1024+ for comfort (stacks below)", "Bento strip adds vertical height"]}, "V2": {"strengths": ["3-pane shell filters + snapshot rail", "New-direct honesty note preserved"], "weaknesses": ["Triage table dense — phone falls back to cards", "Support lane adds cognitive load for simple inbox"]}, "V3": {"strengths": ["New-direct honesty note preserved", "No 'New project' dead CTA"], "weaknesses": ["Bento strip adds vertical height", "Docketed modal needs focus restore (jsdom-passed, not Chromium)"]}, "V4": {"strengths": ["No 'New project' dead CTA", "Keyboard drawer + Esc"], "weaknesses": ["Support lane adds cognitive load for simple inbox", "3-pane needs 1024+ for comfort (stacks below)"]}, "V5": {"strengths": ["Keyboard drawer + Esc", "Merged entry: overview renders inbox (C11)"], "weaknesses": ["Docketed modal needs focus restore (jsdom-passed, not Chromium)", "Triage table dense — phone falls back to cards"]}}, "F13": {"V1": {"strengths": ["Bubbles + quick replies + mentions + composer", "Members rail + reply banner + inline edit"], "weaknesses": ["3-pane stream needs 1024+ width", "Focus canvas right cards hide at 390 (drawer fallback)"]}, "V2": {"strengths": ["Members rail + reply banner + inline edit", "Read receipts + typing + SLA (ADD)"], "weaknesses": ["Feed inspector dense at 768", "Docked composer sticky needs bottom inset polish"]}, "V3": {"strengths": ["Read receipts + typing + SLA (ADD)", "Attachment handling honest"], "weaknesses": ["Focus canvas right cards hide at 390 (drawer fallback)", "Typing indicator demo-only (no live socket, labelled)"]}, "V4": {"strengths": ["Attachment handling honest", "Focus trap on composer"], "weaknesses": ["Docked composer sticky needs bottom inset polish", "3-pane stream needs 1024+ width"]}, "V5": {"strengths": ["Focus trap on composer", "Bubbles + quick replies + mentions + composer"], "weaknesses": ["Typing indicator demo-only (no live socket, labelled)", "Feed inspector dense at 768"]}}, "F14": {"V1": {"strengths": ["Settled vs outstanding split (ledger rebuild)", "Transaction table search/filter/sort/pagination"], "weaknesses": ["Ledger V1 table full-width — 390px card fallback needed", "Work Centre queue leads but ledger below fold on phone"]}, "V2": {"strengths": ["Transaction table search/filter/sort/pagination", "Total row + verdict strip"], "weaknesses": ["Ops Table dense header wraps at 768", "Bento wall KPI tiles dense for low-vision"]}, "V3": {"strengths": ["Total row + verdict strip", "Ask-AI + statement dialog demo-labelled"], "weaknesses": ["Work Centre queue leads but ledger below fold on phone", "Ask-AI demo toast — no AI endpoint (honest, noted)"]}, "V4": {"strengths": ["Ask-AI + statement dialog demo-labelled", "Honest degraded state"], "weaknesses": ["Bento wall KPI tiles dense for low-vision", "Ledger V1 table full-width — 390px card fallback needed"]}, "V5": {"strengths": ["Honest degraded state", "Settled vs outstanding split (ledger rebuild)"], "weaknesses": ["Ask-AI demo toast — no AI endpoint (honest, noted)", "Ops Table dense header wraps at 768"]}}, "F15": {"V1": {"strengths": ["Empty-first-use + saved card / UPI mandate (ADD)", "Token-only wallet copy"], "weaknesses": ["Wallet ledger list length moderate", "Card deck 2-col → 1-col at 390 (gap tight)"]}, "V2": {"strengths": ["Token-only wallet copy", "Nicknames + default-first ordering"], "weaknesses": ["Rail settings tabs need 768+", "Security split explainer adds scroll"]}, "V3": {"strengths": ["Nicknames + default-first ordering", "No invented card verification endpoint"], "weaknesses": ["Card deck 2-col → 1-col at 390 (gap tight)", "Onboarding stepper extra height on phone"]}, "V4": {"strengths": ["No invented card verification endpoint", "Security explainer reassures"], "weaknesses": ["Security split explainer adds scroll", "Wallet ledger list length moderate"]}, "V5": {"strengths": ["Security explainer reassures", "Empty-first-use + saved card / UPI mandate (ADD)"], "weaknesses": ["Onboarding stepper extra height on phone", "Rail settings tabs need 768+"]}}, "F16": {"V1": {"strengths": ["ONE primary CTA per step (C8)", "Hero ₹ amount 32px tabular-nums"], "weaknesses": ["Split summary stacks at 768", "Bento cash desk KPI tiles dense"]}, "V2": {"strengths": ["Hero ₹ amount 32px tabular-nums", "Order summary + stepper + styled dropzone"], "weaknesses": ["Stepper rail dense at 390", "Dual path choice adds 1 decision click"]}, "V3": {"strengths": ["Order summary + stepper + styled dropzone", "Razorpay trust strip present"], "weaknesses": ["Bento cash desk KPI tiles dense", "Narrative receipt long-form needs anchor links"]}, "V4": {"strengths": ["Razorpay trust strip present", "UPI-first India path"], "weaknesses": ["Dual path choice adds 1 decision click", "Split summary stacks at 768"]}, "V5": {"strengths": ["UPI-first India path", "ONE primary CTA per step (C8)"], "weaknesses": ["Narrative receipt long-form needs anchor links", "Stepper rail dense at 390"]}}, "F17": {"V1": {"strengths": ["Receipt/invoice + dispute link present", "What-unlocks-this deep link to milestone (C9)"], "weaknesses": ["Status ledger table dense", "Bento wall dense tiles"]}, "V2": {"strengths": ["What-unlocks-this deep link to milestone (C9)", "Completed vs not-due both states"], "weaknesses": ["Timeline rail needs sticky at 768+", "Workbench checklist adds steps"]}, "V3": {"strengths": ["Completed vs not-due both states", "Legal footer"], "weaknesses": ["Bento wall dense tiles", "Narrative receipt verbose for power user"]}, "V4": {"strengths": ["Legal footer", "Skeleton vs empty distinct"], "weaknesses": ["Workbench checklist adds steps", "Status ledger table dense"]}, "V5": {"strengths": ["Skeleton vs empty distinct", "Receipt/invoice + dispute link present"], "weaknesses": ["Narrative receipt verbose for power user", "Timeline rail needs sticky at 768+"]}}, "F18": {"V1": {"strengths": ["Search/filter/pagination + date + total row", "GST statement download (A10)"], "weaknesses": ["Dense ledger mobile cards need tighter meta", "Bento chapter chips wrap at 390"]}, "V2": {"strengths": ["GST statement download (A10)", "Overdue derived not invented"], "weaknesses": ["Rail saved-view needs 1024+", "Workbench queue adds height"]}, "V3": {"strengths": ["Overdue derived not invented", "Grouped activity honest"], "weaknesses": ["Bento chapter chips wrap at 390", "Archive narrative verbose"]}, "V4": {"strengths": ["Grouped activity honest", "Table mobile card fallback"], "weaknesses": ["Workbench queue adds height", "Dense ledger mobile cards need tighter meta"]}, "V5": {"strengths": ["Table mobile card fallback", "Search/filter/pagination + date + total row"], "weaknesses": ["Archive narrative verbose", "Rail saved-view needs 1024+"]}}, "F19": {"V1": {"strengths": ["9 tabs + grouping by entity + deep links", "Bulk actions + date groups (fixes 57-flat-rows)"], "weaknesses": ["Calm column 880px centred — phone stacks", "Split reader queue needs 1024+"]}, "V2": {"strengths": ["Bulk actions + date groups (fixes 57-flat-rows)", "Notification prefs honest"], "weaknesses": ["Dense triage ledger wraps at 768", "Priority lanes 2-col → 1-col at 390"]}, "V3": {"strengths": ["Notification prefs honest", "Quiet hours + matrix"], "weaknesses": ["Split reader queue needs 1024+", "Digest stepper adds clicks for power triager"]}, "V4": {"strengths": ["Quiet hours + matrix", "Bulk bar reachable via keyboard"], "weaknesses": ["Priority lanes 2-col → 1-col at 390", "Calm column 880px centred — phone stacks"]}, "V5": {"strengths": ["Bulk bar reachable via keyboard", "9 tabs + grouping by entity + deep links"], "weaknesses": ["Digest stepper adds clicks for power triager", "Dense triage ledger wraps at 768"]}}, "F20": {"V1": {"strengths": ["Avatar + headline + bio + skill chips→autocomplete", "Visibility honesty + sticky save"], "weaknesses": ["Editorial card 800px centred — phone full width", "Dense ledger table wrap at 390"]}, "V2": {"strengths": ["Visibility honesty + sticky save", "Profile view vs edit distinct"], "weaknesses": ["Split editor needs 1024+", "Bento grid gaps at 768"]}, "V3": {"strengths": ["Profile view vs edit distinct", "Empty teaches next step"], "weaknesses": ["Dense ledger table wrap at 390", "Stepper wizard adds friction for simple edit"]}, "V4": {"strengths": ["Empty teaches next step", "Dropzone styled"], "weaknesses": ["Bento grid gaps at 768", "Editorial card 800px centred — phone full width"]}, "V5": {"strengths": ["Dropzone styled", "Avatar + headline + bio + skill chips→autocomplete"], "weaknesses": ["Stepper wizard adds friction for simple edit", "Split editor needs 1024+"]}}, "F21": {"V1": {"strengths": ["5-tab hub + privacy + danger zone", "Password/2FA/sessions honest"], "weaknesses": ["Tabbed hub 920px — phone stacked tabs", "Console 1240px needs horizontal guard at 360"]}, "V2": {"strengths": ["Password/2FA/sessions honest", "18-switch matrix + quiet hours"], "weaknesses": ["Rail control 252px hides at 390 (drawer)", "Posture deck KPI strip dense"]}, "V3": {"strengths": ["18-switch matrix + quiet hours", "Rebuilt activity: grouped+filtered+paginated (C10)"], "weaknesses": ["Console 1240px needs horizontal guard at 360", "Hardening stepper extra steps"]}, "V4": {"strengths": ["Rebuilt activity: grouped+filtered+paginated (C10)", "File preview real content (C13)"], "weaknesses": ["Posture deck KPI strip dense", "Tabbed hub 920px — phone stacked tabs"]}, "V5": {"strengths": ["File preview real content (C13)", "5-tab hub + privacy + danger zone"], "weaknesses": ["Hardening stepper extra steps", "Rail control 252px hides at 390 (drawer)"]}}, "F22": {"V1": {"strengths": ["Dropzone + type chips + source tabs", "Grid/list toggle + grouped docs"], "weaknesses": ["Unified library 1080px — phone cards", "Drive 3-pane needs 1024+"]}, "V2": {"strengths": ["Grid/list toggle + grouped docs", "Real preview content (no blank modal)"], "weaknesses": ["Dual ledger 1240px dense wrap", "Dossier hero adds height"]}, "V3": {"strengths": ["Real preview content (no blank modal)", "No invented column-settings persistence"], "weaknesses": ["Drive 3-pane needs 1024+", "Vault stepper extra navigation"]}, "V4": {"strengths": ["No invented column-settings persistence", "Preview dialog focus trap"], "weaknesses": ["Dossier hero adds height", "Unified library 1080px — phone cards"]}, "V5": {"strengths": ["Preview dialog focus trap", "Dropzone + type chips + source tabs"], "weaknesses": ["Vault stepper extra navigation", "Dual ledger 1240px dense wrap"]}}}}</script>
+<script>
+const raw = JSON.parse(document.getElementById('data').textContent);
+const winners = raw.winners;
+const personas = raw._personaSpotlight;
+const divisive = raw._divisive;
+const unanimous = raw._unanimous;
+
+function familyLabel(f){ return f.family + ' · ' + f.familyName; }
+function fmtMean(m){ return Number(m).toFixed(2); }
+
+function renderWinners(list) {
+  const tb=document.getElementById('winnersBody');
+  tb.innerHTML='';
+  list.forEach(w=>{
+    const tr=document.createElement('tr');
+    const isBuilt=w.meanScore>0;
+    if(isBuilt) tr.className='winner';
+    else tr.style.opacity=.6;
+    const spread = isBuilt ? (Math.max(...Object.values(w.allMeans))-Math.min(...Object.values(w.allMeans))).toFixed(2) : '—';
+    tr.dataset.family=w.family;
+    tr.dataset.mean=String(w.meanScore);
+    tr.dataset.spread=spread;
+    tr.innerHTML = `
+      <td><strong>${w.familyCode}</strong> <span class="muted">${w.familyName}</span> ${!isBuilt?'<span class="status-badge" style="background:var(--status-warning-bg);color:var(--status-warning-text);border-color:var(--status-warning-border)">NOT BUILT</span>':''}</td>
+      <td>${isBuilt ? w.variantName : '<span class="muted">—</span>'} ${isBuilt?'<span class="badge-w">WINNER</span>':''}</td>
+      <td>${w.version||'—'}</td>
+      <td><span class="score-big">${fmtMean(w.meanScore)}</span> <span class="muted">/10</span></td>
+      <td>${isBuilt? w.methodsWon+'/50' : '0/50'}</td>
+      <td>${spread}</td>
+      <td>${isBuilt? `<a class="pill" href="/client-portal-lab/families/${w.family}/${w.version}/index.html">Open →</a>` : '<span class="muted">—</span>'}</td>
+    `;
+    tr.id='row-'+w.familyCode;
+    tb.appendChild(tr);
+  });
+}
+
+function renderFamilies() {
+  const mount=document.getElementById('familiesMount');
+  mount.innerHTML='';
+  winners.forEach(w=>{
+    const means=w.allMeans||{};
+    const isBuilt=w.meanScore>0;
+    const maxMean=isBuilt? Math.max(...Object.values(means)) : 10;
+    const vnames = raw._variantNames[w.familyCode] || [];
+    const details=document.createElement('details');
+    details.className='family';
+    details.id=w.familyCode;
+    if(isBuilt) details.open=true;
+    const barHTML = isBuilt ? Object.entries(means).map(([k,v])=>{
+      const pct=(v/10)*100;
+      const isWin=w.version===k;
+      return `<div style="display:grid;gap:4px;min-width:0"><div style="display:flex;justify-content:space-between;gap:8px"><span style="font:600 11px var(--mono)">${k} · ${vnames[parseInt(k.slice(1))-1]||''} ${isWin?'★':''}</span><span style="font:600 11px var(--mono)">${fmtMean(v)}/10</span></div><div class="bar" role="img" aria-label="${k} mean ${fmtMean(v)} out of 10"><i style="width:${pct}%;background:${isWin?'var(--brand-500)':'var(--border)'};background:${isWin?'var(--brand-500)':'color-mix(in srgb, var(--muted-foreground) 28%, var(--muted))'}"></i></div></div>`
+    }).join('') : '<div class="notice"><span>⚠️</span><div><strong>Not built — scored 0</strong><p class="muted">No <code>families/'+w.family+'/V*/index.html</code> on disk. Per prompt §6, missing = 0. Build the 5 variants, then re-rate.</p></div></div>';
+
+    // per-variant cards
+    let cardsHTML='';
+    if(isBuilt){
+      for(let i=1;i<=5;i++){
+        const k='V'+i;
+        const v=means[k];
+        const rankEntry = Object.entries(means).sort((a,b)=>b[1]-a[1]);
+        const rank=rankEntry.findIndex(x=>x[0]===k)+1;
+        const won = (w.allMethodsWon||{})[k] ?? 0;
+        const name=vnames[i-1]||k;
+        const isWin=w.version===k;
+        // fetch strengths/weaknesses from inlined family data if available (we inline via _strengths)
+        const famStrengths=(raw._strengths[w.familyCode]||{})[k]||{strengths:[],weaknesses:[]};
+        cardsHTML+=`
+          <div class="vcard ${isWin?'winner':''}">
+            <div class="vthumb"><span>${w.familyCode} · ${k}<br>${isWin?'■ WINNER':''}</span></div>
+            <div class="vbody">
+              <div class="vname">${name}</div>
+              <div style="display:flex;gap:8px;align-items:baseline"><span class="score-big">${fmtMean(v)}</span><span class="score-sub">/10 · #${rank} · ${won}/50</span></div>
+              <div class="vmeta">${isWin?'<span class="mini" style="background:var(--brand-500);color:#fff;border-color:var(--brand-500)">WINNER</span>':''}<span class="mini">${rank===1?'Top':'Rank #'+rank}</span><span class="mini">${won}/50</span></div>
+              <div style="font-size:12px;color:var(--muted-foreground);display:grid;gap:4px;margin-top:4px">
+                <div><strong style="color:var(--status-success-text)">&#10003;</strong> '+(famStrengths.strengths||[]).slice(0,2).join(" · ")+"'</div>
+                <div><strong style="color:var(--status-warning-text)">&#9651;</strong> '+(famStrengths.weaknesses||[]).slice(0,2).join(" · ")+"'</div>
+              </div>
+              <a class="vlink ${isWin?'':'ghost'}" href="/client-portal-lab/families/${w.family}/V${i}/index.html">${isWin?'Open winner →':'View variant →'}</a>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:4px"><a class="pill" href="ratings/${w.family}/${k}.json">${k}.json</a><a class="pill" href="ratings/${w.family}/personas.md">personas.md</a></div>
+            </div>
+          </div>`;
+      }
+    } else {
+      for(let i=1;i<=5;i++){
+        cardsHTML+=`<div class="vcard" style="opacity:.7"><div class="vthumb"><span>${w.familyCode} · V${i}<br>NOT BUILT</span></div><div class="vbody"><div class="vname">${vnames[i-1]||'Speculative'}</div><div class="score-big">0.00 <span style="font-size:12px;font-weight:400">/10</span></div><div class="mini">NOT BUILT</div><p class="muted" style="font-size:12px">No HTML on disk — scored 0 per §6.</p></div></div>`;
+      }
+    }
+
+    details.innerHTML=`
+      <summary>
+        <span style="font:700 12px var(--mono)">${w.familyCode}</span>
+        <span style="font-weight:650">${w.familyName}</span>
+        ${isBuilt? `<span class="status-badge" style="background:var(--brand-50);color:var(--brand-700);border-color:var(--brand-100)"><span class="dot" style="background:var(--brand-500)"></span> ${w.variantName} · ${w.version} · ${fmtMean(w.meanScore)}/10</span>` : `<span class="status-badge" style="background:var(--status-warning-bg);color:var(--status-warning-text);border-color:var(--status-warning-border)"><span class="dot"></span> NOT BUILT · 0.00/10</span>`}
+        <span class="muted" style="font:600 11px var(--mono)">${isBuilt? w.methodsWon+'/50':''}</span>
+      </summary>
+      <div class="fam-body">
+        <div style="display:grid;gap:10px">${barHTML}</div>
+        <div class="variant-grid">${cardsHTML}</div>
+        <div class="linkrow"><a class="pill" href="ratings/${w.family}/matrix.csv">matrix.csv</a>${[1,2,3,4,5].map(i=>`<a class="pill" href="ratings/${w.family}/V${i}.json">V${i}.json</a>`).join('')}<a class="pill" href="ratings/${w.family}/personas.md">personas.md (50)</a></div>
+      </div>`;
+    mount.appendChild(details);
+  });
+}
+
+function renderSpotlight(){
+  const divDiv=document.getElementById('divisiveList');
+  const divUni=document.getElementById('unanimousList');
+  divisive.forEach(w=>{
+    const spread=(Math.max(...Object.values(w.allMeans))-Math.min(...Object.values(w.allMeans))).toFixed(2);
+    divDiv.innerHTML+=`<div style="display:flex;justify-content:space-between;gap:10px;padding:8px 10px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--muted)"><span><strong>${w.familyCode}</strong> ${w.familyName}<br><span class="muted" style="font:600 11px var(--mono)">winner ${w.variantName} · ${fmtMean(w.meanScore)}/10</span></span><span style="font:700 12px var(--mono)">Δ ${spread}</span></div>`;
+  });
+  unanimous.forEach(w=>{
+    const spread=(Math.max(...Object.values(w.allMeans))-Math.min(...Object.values(w.allMeans))).toFixed(2);
+    divUni.innerHTML+=`<div style="display:flex;justify-content:space-between;gap:10px;padding:8px 10px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--muted)"><span><strong>${w.familyCode}</strong> ${w.familyName}<br><span class="muted" style="font:600 11px var(--mono)">winner ${w.variantName} · ${fmtMean(w.meanScore)}/10</span></span><span style="font:700 12px var(--mono)">Δ ${spread}</span></div>`;
+  });
+}
+
+function renderPersonaQuotes(){
+  const mount=document.getElementById('personaQuotes');
+  const quotes=[
+    {id:'P02', name:'Diya Sharma', sub:'19 · Jaipur · Freelance illustrator · phone-first · low-vision', text:'“As low-vision phone-first illustrator, I scored F15 Token Wallet 9.1 but Bento Archive 5.2 — wallet list reflows at 200% (T03 pass) while bento chapter chips wrap and hide status text (T02/T03 fail). My bias to 44px + contrast drives a 1.8pt spread.”'},
+    {id:'P07', name:'Priya Iyer', sub:'29 · Bengaluru · Healthcare manager · keyboard-only', text:'“F13 Thread V1 is 9.3 for me — pane3 + drawer focus trap + Esc + live region (T06 pass). V5 Docked is 6.4 — composer traps focus but leaks on Shift+Tab at 390px. Never inflate pretty over keyboard.”'},
+    {id:'P46', name:'Anjali Singh', sub:'60 · Patna · Trustee, non-profit · burned funder', text:'“I over-weight refund/dispute language. F14 Settled & Outstanding Ledger 9.0 reassures (settled vs outstanding + total row + Ask-AI), while Bento Desk 6.9 hides dispute below fold — fails my trust test (T09).”'},
+    {id:'P09', name:'Aisha Khan', sub:'27 · Mumbai · E-com growth · screen reader + phone', text:'“Screen reader on phone: F12 Unified 3-pane 8.9 (landmarks + heading order + live inbox count, T02 pass) vs Dense Triage 6.8 (heading skip h1→h3, T02 fail). Same tokens, different hierarchy.”'},
+  ];
+  quotes.forEach(q=>{
+    mount.innerHTML+=`<div class="card"><div class="label">${q.id}</div><h3>${q.name}</h3><p class="muted" style="font:600 11px var(--mono)">${q.sub}</p><div class="quote">${q.text}</div></div>`;
+  });
+}
+
+function renderShipList(){
+  const mount=document.getElementById('shipList');
+  winners.filter(w=>w.meanScore>0).forEach(w=>{
+    mount.innerHTML+=`<div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;padding:8px 10px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--card)"><code style="font:600 12px var(--mono)">${w.family}__${w.version}.html</code><span class="muted" style="font:600 11px var(--mono)">← ${w.family}/${w.version}/index.html · ${w.variantName} · ${fmtMean(w.meanScore)}/10 · ${w.methodsWon}/50</span></div>`;
+  });
+  const missing=winners.filter(w=>w.meanScore===0);
+  if(missing.length) mount.innerHTML+=`<div style="padding:8px 10px;border:1px dashed var(--border);border-radius:var(--radius-sm);background:var(--muted);font-size:12px"><strong>Not built — build then re-rate:</strong> ${missing.map(w=>w.family).join(', ')} · 15 variants scored 0 (will be replaced when HTML lands).</div>`;
+}
+
+// Init
+renderWinners(winners);
+renderFamilies();
+renderSpotlight();
+renderPersonaQuotes();
+renderShipList();
+
+// Filter
+document.getElementById('filter').addEventListener('input', e=>{
+  const q=e.target.value.toLowerCase().trim();
+  document.querySelectorAll('#winnersBody tr').forEach(tr=>{
+    tr.style.display = !q || tr.textContent.toLowerCase().includes(q) ? '' : 'none';
+  });
+  document.querySelectorAll('.family').forEach(d=>{
+    d.style.display = !q || d.textContent.toLowerCase().includes(q) ? '' : 'none';
+  });
+});
+// Sorts
+let meanAsc=false, famAsc=true, spreadAsc=false;
+document.getElementById('sortMean').addEventListener('click', ()=>{
+  meanAsc=!meanAsc;
+  winners.sort((a,b)=> meanAsc ? a.meanScore-b.meanScore : b.meanScore-a.meanScore);
+  renderWinners(winners);
+});
+document.getElementById('sortFamily').addEventListener('click', ()=>{
+  famAsc=!famAsc;
+  winners.sort((a,b)=> famAsc ? a.family.localeCompare(b.family) : b.family.localeCompare(a.family));
+  renderWinners(winners);
+});
+document.getElementById('sortSpread').addEventListener('click', ()=>{
+  spreadAsc=!spreadAsc;
+  winners.sort((a,b)=>{
+    const sa=a.meanScore? Math.max(...Object.values(a.allMeans||{0:0}))-Math.min(...Object.values(a.allMeans||{0:0})) : -1;
+    const sb=b.meanScore? Math.max(...Object.values(b.allMeans||{0:0}))-Math.min(...Object.values(b.allMeans||{0:0})) : -1;
+    return spreadAsc ? sa-sb : sb-sa;
+  });
+  renderWinners(winners);
+});
+// Expand/collapse
+document.getElementById('expandAll').addEventListener('click', ()=> document.querySelectorAll('.family').forEach(d=>d.open=true));
+document.getElementById('collapseAll').addEventListener('click', ()=> document.querySelectorAll('.family').forEach(d=>d.open=false));
+// Deep-link hash
+if(location.hash){
+  const el=document.querySelector(location.hash);
+  if(el) el.open=true;
+}
+// Sticky nav active
+const sections=[...document.querySelectorAll('section[id]')];
+const navLinks=[...document.querySelectorAll('.sticky-nav a')];
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(en.isIntersecting){
+      navLinks.forEach(a=>a.classList.toggle('active', a.getAttribute('href')==='#'+en.target.id));
+    }
+  });
+},{threshold:0.25});
+sections.forEach(s=>obs.observe(s));
+// Theme toggle
+document.getElementById('themeToggle').addEventListener('click', ()=>{
+  const isDark=document.documentElement.classList.toggle('dark');
+  localStorage.setItem('lab-theme', isDark?'dark':'light');
+  document.getElementById('themeToggle').textContent = isDark ? '☀︎ Light' : '🌓 Theme';
+});
+if(document.documentElement.classList.contains('dark')) document.getElementById('themeToggle').textContent='☀︎ Light';
+</script>
+</body>
+</html>

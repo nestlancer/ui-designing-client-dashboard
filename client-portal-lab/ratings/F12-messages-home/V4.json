@@ -1,0 +1,123 @@
+{
+  "family": "F12-messages-home",
+  "familyCode": "F12",
+  "variant": "V4",
+  "variantName": "Support Command Centre & Channel Hub",
+  "path": "families/F12-messages-home/V4/index.html",
+  "meanScore": 7.95,
+  "rank": 2,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.5,
+    "M02": 8.0,
+    "M03": 8.0,
+    "M04": 7.9,
+    "M05": 7.8,
+    "M06": 7.7,
+    "M07": 7.8,
+    "M08": 8.0,
+    "M09": 8.2,
+    "M10": 8.1,
+    "M11": 8.2,
+    "M12": 8.0,
+    "M13": 7.8,
+    "M14": 7.9,
+    "M15": 8.2,
+    "M16": 8.0,
+    "M17": 8.0,
+    "M18": 8.3,
+    "M19": 7.9,
+    "M20": 7.9,
+    "M21": 7.7,
+    "M22": 8.0,
+    "M23": 8.2,
+    "M24": 7.9,
+    "M25": 7.9,
+    "M26": 7.8,
+    "M27": 7.8,
+    "M28": 8.0,
+    "M29": 8.1,
+    "M30": 8.2,
+    "M31": 7.5,
+    "M32": 8.1,
+    "M33": 7.8,
+    "M34": 7.8,
+    "M35": 7.8,
+    "M36": 7.7,
+    "M37": 8.1,
+    "M38": 8.2,
+    "M39": 8.2,
+    "M40": 7.6,
+    "M41": 8.3,
+    "M42": 7.7,
+    "M43": 8.3,
+    "M44": 8.1,
+    "M45": 8.2,
+    "M46": 8.0,
+    "M47": 8.0,
+    "M48": 8.2,
+    "M49": 7.8,
+    "M50": 7.5
+  },
+  "toolEvidence": {
+    "M18": {
+      "score": 8.3,
+      "persona": "P18 Omar Farouk (Riyadh, desktop, comfortable)",
+      "bias": "Heavy user of invoices — over-weights GST statement + date + status wall",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M28": {
+      "score": 8.0,
+      "persona": "P28 Laura Bennett (New York, desktop, comfortable)",
+      "bias": "Messages thread — over-weights read receipts + SLA + typing indicator",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M50": {
+      "score": 7.5,
+      "persona": "P50 Mohammed Irfan (Hyderabad, tablet, sceptical)",
+      "bias": "Colour-blind sceptic — over-weights border+icon status not hue",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "No 'New project' dead CTA",
+    "Keyboard drawer + Esc"
+  ],
+  "weaknesses": [
+    "Support lane adds cognitive load for simple inbox",
+    "3-pane needs 1024+ for comfort (stacks below)"
+  ]
+}

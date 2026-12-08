@@ -1,0 +1,123 @@
+{
+  "family": "F07-request-details",
+  "familyCode": "F07",
+  "variant": "V5",
+  "variantName": "Action-Led",
+  "path": "families/F07-request-details/V5/index.html",
+  "meanScore": 8.07,
+  "rank": 2,
+  "methodsWon": 4,
+  "scores": {
+    "M01": 8.1,
+    "M02": 8.7,
+    "M03": 8.0,
+    "M04": 8.2,
+    "M05": 7.7,
+    "M06": 8.3,
+    "M07": 7.8,
+    "M08": 8.0,
+    "M09": 8.2,
+    "M10": 7.9,
+    "M11": 8.2,
+    "M12": 7.7,
+    "M13": 8.4,
+    "M14": 8.0,
+    "M15": 8.2,
+    "M16": 8.4,
+    "M17": 7.8,
+    "M18": 7.7,
+    "M19": 8.0,
+    "M20": 8.2,
+    "M21": 7.8,
+    "M22": 7.8,
+    "M23": 8.4,
+    "M24": 8.4,
+    "M25": 8.3,
+    "M26": 8.0,
+    "M27": 7.8,
+    "M28": 8.1,
+    "M29": 8.0,
+    "M30": 8.7,
+    "M31": 8.1,
+    "M32": 7.7,
+    "M33": 8.2,
+    "M34": 7.8,
+    "M35": 7.8,
+    "M36": 8.1,
+    "M37": 7.7,
+    "M38": 7.8,
+    "M39": 8.3,
+    "M40": 8.4,
+    "M41": 8.3,
+    "M42": 8.4,
+    "M43": 8.0,
+    "M44": 8.4,
+    "M45": 7.6,
+    "M46": 7.5,
+    "M47": 8.0,
+    "M48": 8.1,
+    "M49": 7.9,
+    "M50": 8.4
+  },
+  "toolEvidence": {
+    "M02": {
+      "score": 8.7,
+      "persona": "P02 Diya Sharma (Jaipur, phone, power)",
+      "bias": "Small-tap targets punish heavily — over-weights 44px + high-contrast badges",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M48": {
+      "score": 8.1,
+      "persona": "P48 Sameer Qureshi (Mumbai, tablet, sceptical)",
+      "bias": "First-time outsourcer — over-weights ask-AI + help hub + milestone explainer",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M46": {
+      "score": 7.5,
+      "persona": "P46 Anjali Singh (Patna, tablet, sceptical)",
+      "bias": "Burned funder — over-weights refund + dispute + cancellation language",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Razorpay strip preserved",
+    "9-stage timeline with unlock links"
+  ],
+  "weaknesses": [
+    "No bulk status change (entity constraint)",
+    "Timeline spine animation one dashoffset only (intentional restraint)"
+  ]
+}

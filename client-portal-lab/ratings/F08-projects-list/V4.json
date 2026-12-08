@@ -1,0 +1,123 @@
+{
+  "family": "F08-projects-list",
+  "familyCode": "F08",
+  "variant": "V4",
+  "variantName": "Delivery Story",
+  "path": "families/F08-projects-list/V4/index.html",
+  "meanScore": 7.97,
+  "rank": 2,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 8.1,
+    "M02": 8.0,
+    "M03": 8.0,
+    "M04": 7.7,
+    "M05": 8.3,
+    "M06": 8.4,
+    "M07": 7.8,
+    "M08": 7.7,
+    "M09": 8.4,
+    "M10": 8.0,
+    "M11": 7.9,
+    "M12": 7.9,
+    "M13": 8.4,
+    "M14": 8.1,
+    "M15": 8.3,
+    "M16": 7.6,
+    "M17": 7.8,
+    "M18": 7.8,
+    "M19": 8.1,
+    "M20": 7.8,
+    "M21": 7.8,
+    "M22": 7.8,
+    "M23": 8.1,
+    "M24": 8.2,
+    "M25": 8.2,
+    "M26": 7.6,
+    "M27": 7.5,
+    "M28": 7.6,
+    "M29": 7.9,
+    "M30": 8.2,
+    "M31": 8.0,
+    "M32": 8.1,
+    "M33": 8.3,
+    "M34": 7.9,
+    "M35": 7.8,
+    "M36": 8.0,
+    "M37": 8.3,
+    "M38": 7.6,
+    "M39": 8.2,
+    "M40": 8.2,
+    "M41": 8.2,
+    "M42": 7.8,
+    "M43": 8.3,
+    "M44": 7.5,
+    "M45": 8.3,
+    "M46": 8.1,
+    "M47": 7.6,
+    "M48": 7.9,
+    "M49": 7.6,
+    "M50": 7.8
+  },
+  "toolEvidence": {
+    "M06": {
+      "score": 8.4,
+      "persona": "P06 Sarah Chen (Austin, phone, power)",
+      "bias": "Hierarchy in <2s — over-weights H1 verdict + CTA position",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M31": {
+      "score": 8.0,
+      "persona": "P31 Michael O'Brien (Dublin, desktop, cautious)",
+      "bias": "Sceptical ex-Agency — over-weights scope creep + revision notes + honesty microcopy",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M44": {
+      "score": 7.5,
+      "persona": "P44 Deepa Krishnan (Chennai, tablet, first-time)",
+      "bias": "Profile-heavy — over-weights skill autocomplete + visibility honesty",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Empty state teaches 'Accept a quote → open project'",
+    "Projects link to same-numbered F09 variant"
+  ],
+  "weaknesses": [
+    "Bento Board tiles need tighter gap at 360",
+    "Calm Grid hero empty when backend 502 (honest fallback shown)"
+  ]
+}

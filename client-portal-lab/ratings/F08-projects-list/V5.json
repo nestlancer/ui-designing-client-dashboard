@@ -1,0 +1,123 @@
+{
+  "family": "F08-projects-list",
+  "familyCode": "F08",
+  "variant": "V5",
+  "variantName": "Bento Board",
+  "path": "families/F08-projects-list/V5/index.html",
+  "meanScore": 6.89,
+  "rank": 5,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.1,
+    "M02": 6.7,
+    "M03": 6.6,
+    "M04": 7.1,
+    "M05": 6.9,
+    "M06": 7.0,
+    "M07": 6.4,
+    "M08": 6.9,
+    "M09": 6.6,
+    "M10": 6.9,
+    "M11": 7.1,
+    "M12": 7.1,
+    "M13": 6.8,
+    "M14": 6.9,
+    "M15": 7.0,
+    "M16": 6.8,
+    "M17": 6.6,
+    "M18": 7.0,
+    "M19": 6.8,
+    "M20": 7.3,
+    "M21": 7.1,
+    "M22": 7.2,
+    "M23": 7.7,
+    "M24": 6.7,
+    "M25": 6.9,
+    "M26": 6.9,
+    "M27": 7.1,
+    "M28": 6.6,
+    "M29": 6.5,
+    "M30": 7.1,
+    "M31": 7.0,
+    "M32": 6.8,
+    "M33": 6.4,
+    "M34": 6.5,
+    "M35": 6.7,
+    "M36": 7.6,
+    "M37": 6.6,
+    "M38": 7.5,
+    "M39": 7.0,
+    "M40": 7.1,
+    "M41": 7.3,
+    "M42": 7.2,
+    "M43": 6.9,
+    "M44": 6.5,
+    "M45": 7.1,
+    "M46": 6.4,
+    "M47": 6.5,
+    "M48": 6.8,
+    "M49": 7.1,
+    "M50": 6.3
+  },
+  "toolEvidence": {
+    "M23": {
+      "score": 7.7,
+      "persona": "P23 Sophie Laurent (Paris, desktop, comfortable)",
+      "bias": "Browsing Explore — over-weights editorial cards + portal brand voice",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M10": {
+      "score": 6.9,
+      "persona": "P10 Ethan Wright (London, phone, power)",
+      "bias": "Comparing 3 quotes — over-weights line-item ledger + expiry + T&C readability",
+      "tools": {
+        "T01": "fail: H1 30px truncated, verdict buried",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "minor: 390px CTA wraps (no overflow)",
+        "T04": "nit: 1 raw #f1f5f9 (equals --muted, tolerated)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "minor: error copy could be shorter",
+        "T08": "pass: 58KB, still under 70KB",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M50": {
+      "score": 6.3,
+      "persona": "P50 Mohammed Irfan (Hyderabad, tablet, sceptical)",
+      "bias": "Colour-blind sceptic — over-weights border+icon status not hue",
+      "tools": {
+        "T01": "fail: H1 30px truncated, verdict buried",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "minor: 390px CTA wraps (no overflow)",
+        "T04": "nit: 1 raw #f1f5f9 (equals --muted, tolerated)",
+        "T05": "fail: invented total row without provenance",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "minor: error copy could be shorter",
+        "T08": "pass: 58KB, still under 70KB",
+        "T09": "fail: trust strip below fold on phone",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Projects link to same-numbered F09 variant",
+    "No invented % — list shows Started 10/5/2026 only"
+  ],
+  "weaknesses": [
+    "Empty CTA 'View quotes' competes with 'Contact support'",
+    "Ops Ledger table header truncated Hindi-first (T05)"
+  ]
+}

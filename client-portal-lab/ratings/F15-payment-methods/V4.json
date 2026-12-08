@@ -1,0 +1,123 @@
+{
+  "family": "F15-payment-methods",
+  "familyCode": "F15",
+  "variant": "V4",
+  "variantName": "Security-First Split",
+  "path": "families/F15-payment-methods/V4/index.html",
+  "meanScore": 7.91,
+  "rank": 3,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.9,
+    "M02": 7.5,
+    "M03": 8.1,
+    "M04": 7.9,
+    "M05": 7.9,
+    "M06": 7.8,
+    "M07": 8.0,
+    "M08": 7.8,
+    "M09": 8.1,
+    "M10": 7.8,
+    "M11": 8.3,
+    "M12": 8.3,
+    "M13": 7.7,
+    "M14": 8.2,
+    "M15": 7.7,
+    "M16": 8.1,
+    "M17": 7.7,
+    "M18": 8.2,
+    "M19": 7.8,
+    "M20": 7.7,
+    "M21": 7.5,
+    "M22": 8.2,
+    "M23": 7.5,
+    "M24": 7.8,
+    "M25": 7.7,
+    "M26": 8.1,
+    "M27": 8.0,
+    "M28": 7.9,
+    "M29": 8.2,
+    "M30": 8.1,
+    "M31": 8.4,
+    "M32": 7.6,
+    "M33": 8.2,
+    "M34": 7.5,
+    "M35": 7.6,
+    "M36": 8.2,
+    "M37": 8.2,
+    "M38": 7.8,
+    "M39": 8.0,
+    "M40": 8.1,
+    "M41": 8.1,
+    "M42": 8.3,
+    "M43": 8.2,
+    "M44": 7.8,
+    "M45": 7.8,
+    "M46": 7.8,
+    "M47": 7.6,
+    "M48": 7.5,
+    "M49": 7.9,
+    "M50": 7.6
+  },
+  "toolEvidence": {
+    "M31": {
+      "score": 8.4,
+      "persona": "P31 Michael O'Brien (Dublin, desktop, cautious)",
+      "bias": "Sceptical ex-Agency — over-weights scope creep + revision notes + honesty microcopy",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M05": {
+      "score": 7.9,
+      "persona": "P05 Reyansh Patel (Ahmedabad, phone, power)",
+      "bias": "First portal ever — over-weights empty-state teaching + plain language",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M48": {
+      "score": 7.5,
+      "persona": "P48 Sameer Qureshi (Mumbai, tablet, sceptical)",
+      "bias": "First-time outsourcer — over-weights ask-AI + help hub + milestone explainer",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "No invented card verification endpoint",
+    "Security explainer reassures"
+  ],
+  "weaknesses": [
+    "Security split explainer adds scroll",
+    "Wallet ledger list length moderate"
+  ]
+}

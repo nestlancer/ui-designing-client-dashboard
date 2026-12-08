@@ -1,0 +1,123 @@
+{
+  "family": "F10-quotes-list",
+  "familyCode": "F10",
+  "variant": "V4",
+  "variantName": "Status Pipeline Lanes",
+  "path": "families/F10-quotes-list/V4/index.html",
+  "meanScore": 7.88,
+  "rank": 2,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.5,
+    "M02": 7.7,
+    "M03": 7.5,
+    "M04": 7.7,
+    "M05": 8.3,
+    "M06": 8.1,
+    "M07": 7.6,
+    "M08": 8.1,
+    "M09": 8.3,
+    "M10": 8.2,
+    "M11": 7.7,
+    "M12": 8.1,
+    "M13": 7.8,
+    "M14": 7.8,
+    "M15": 7.5,
+    "M16": 7.6,
+    "M17": 8.2,
+    "M18": 7.9,
+    "M19": 8.0,
+    "M20": 8.3,
+    "M21": 8.2,
+    "M22": 7.6,
+    "M23": 7.7,
+    "M24": 8.3,
+    "M25": 7.4,
+    "M26": 7.4,
+    "M27": 8.2,
+    "M28": 8.2,
+    "M29": 7.6,
+    "M30": 8.0,
+    "M31": 8.1,
+    "M32": 7.6,
+    "M33": 7.9,
+    "M34": 8.1,
+    "M35": 7.6,
+    "M36": 8.2,
+    "M37": 8.0,
+    "M38": 7.9,
+    "M39": 7.8,
+    "M40": 8.1,
+    "M41": 7.5,
+    "M42": 8.3,
+    "M43": 8.0,
+    "M44": 7.5,
+    "M45": 7.8,
+    "M46": 8.2,
+    "M47": 7.5,
+    "M48": 8.2,
+    "M49": 7.9,
+    "M50": 7.5
+  },
+  "toolEvidence": {
+    "M05": {
+      "score": 8.3,
+      "persona": "P05 Reyansh Patel (Ahmedabad, phone, power)",
+      "bias": "First portal ever — over-weights empty-state teaching + plain language",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M33": {
+      "score": 7.9,
+      "persona": "P33 David Park (Seoul, desktop, cautious)",
+      "bias": "Power ops — over-weights bulk + keyboard density + saved views",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M26": {
+      "score": 7.4,
+      "persona": "P26 Yuki Tanaka (Tokyo, desktop, comfortable)",
+      "bias": "Cross-currency ledger — over-weights currency + settled/outstanding grammar",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Empty teaches next step",
+    "Token-pure ledger"
+  ],
+  "weaknesses": [
+    "Financial rail sticky needs 1024+",
+    "Linear ledger dense header at 360px wraps"
+  ]
+}

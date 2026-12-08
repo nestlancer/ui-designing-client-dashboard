@@ -1,0 +1,123 @@
+{
+  "family": "F21-settings",
+  "familyCode": "F21",
+  "variant": "V2",
+  "variantName": "Sticky Left-Rail Control Center",
+  "path": "families/F21-settings/V2/index.html",
+  "meanScore": 8.85,
+  "rank": 1,
+  "methodsWon": 50,
+  "scores": {
+    "M01": 9.2,
+    "M02": 8.9,
+    "M03": 9.2,
+    "M04": 9.0,
+    "M05": 9.2,
+    "M06": 8.8,
+    "M07": 8.6,
+    "M08": 8.8,
+    "M09": 9.2,
+    "M10": 9.0,
+    "M11": 8.4,
+    "M12": 8.6,
+    "M13": 8.9,
+    "M14": 9.4,
+    "M15": 8.6,
+    "M16": 8.7,
+    "M17": 8.8,
+    "M18": 9.2,
+    "M19": 9.3,
+    "M20": 8.7,
+    "M21": 9.2,
+    "M22": 9.1,
+    "M23": 8.5,
+    "M24": 8.7,
+    "M25": 9.0,
+    "M26": 9.0,
+    "M27": 8.8,
+    "M28": 8.6,
+    "M29": 8.6,
+    "M30": 8.6,
+    "M31": 8.7,
+    "M32": 8.4,
+    "M33": 9.2,
+    "M34": 9.1,
+    "M35": 9.1,
+    "M36": 8.8,
+    "M37": 8.8,
+    "M38": 8.9,
+    "M39": 8.4,
+    "M40": 9.1,
+    "M41": 8.4,
+    "M42": 8.9,
+    "M43": 8.4,
+    "M44": 8.5,
+    "M45": 9.2,
+    "M46": 8.4,
+    "M47": 8.9,
+    "M48": 9.0,
+    "M49": 8.7,
+    "M50": 9.2
+  },
+  "toolEvidence": {
+    "M14": {
+      "score": 9.4,
+      "persona": "P14 Rohan Desai (Pune, phone, comfortable)",
+      "bias": "Burned by agency before — over-weights cancellation + dispute + unlock links",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M47": {
+      "score": 8.9,
+      "persona": "P47 Robert Hughes (Sydney, tablet, sceptical)",
+      "bias": "Invoice auditor — over-weights date + total row + pagination info",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M46": {
+      "score": 8.4,
+      "persona": "P46 Anjali Singh (Patna, tablet, sceptical)",
+      "bias": "Burned funder — over-weights refund + dispute + cancellation language",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Password/2FA/sessions honest",
+    "18-switch matrix + quiet hours"
+  ],
+  "weaknesses": [
+    "Rail control 252px hides at 390 (drawer)",
+    "Posture deck KPI strip dense"
+  ]
+}

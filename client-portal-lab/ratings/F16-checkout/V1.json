@@ -1,0 +1,123 @@
+{
+  "family": "F16-checkout",
+  "familyCode": "F16",
+  "variant": "V1",
+  "variantName": "Split Summary Classic",
+  "path": "families/F16-checkout/V1/index.html",
+  "meanScore": 7.52,
+  "rank": 3,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.9,
+    "M02": 7.5,
+    "M03": 7.9,
+    "M04": 7.3,
+    "M05": 7.5,
+    "M06": 7.2,
+    "M07": 7.6,
+    "M08": 7.5,
+    "M09": 7.4,
+    "M10": 7.4,
+    "M11": 7.5,
+    "M12": 7.2,
+    "M13": 7.5,
+    "M14": 7.3,
+    "M15": 7.4,
+    "M16": 7.8,
+    "M17": 7.7,
+    "M18": 7.3,
+    "M19": 7.7,
+    "M20": 7.7,
+    "M21": 7.7,
+    "M22": 7.8,
+    "M23": 7.2,
+    "M24": 7.5,
+    "M25": 7.8,
+    "M26": 7.5,
+    "M27": 7.5,
+    "M28": 7.2,
+    "M29": 7.8,
+    "M30": 7.5,
+    "M31": 7.5,
+    "M32": 7.3,
+    "M33": 7.7,
+    "M34": 8.1,
+    "M35": 7.7,
+    "M36": 7.7,
+    "M37": 7.9,
+    "M38": 7.5,
+    "M39": 7.1,
+    "M40": 7.8,
+    "M41": 7.2,
+    "M42": 7.9,
+    "M43": 7.3,
+    "M44": 7.1,
+    "M45": 7.4,
+    "M46": 7.4,
+    "M47": 7.1,
+    "M48": 7.5,
+    "M49": 7.5,
+    "M50": 7.7
+  },
+  "toolEvidence": {
+    "M34": {
+      "score": 8.1,
+      "persona": "P34 Ritu Agarwal (Jaipur, desktop, cautious)",
+      "bias": "Motor + tablet — over-weights tap target + no drag + drawer Esc",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M24": {
+      "score": 7.5,
+      "persona": "P24 Arjun Nair (Bengaluru, desktop, comfortable)",
+      "bias": "Screen reader power — over-weights aria-tablist + live region + no dead href=#",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M47": {
+      "score": 7.1,
+      "persona": "P47 Robert Hughes (Sydney, tablet, sceptical)",
+      "bias": "Invoice auditor — over-weights date + total row + pagination info",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "ONE primary CTA per step (C8)",
+    "Hero ₹ amount 32px tabular-nums"
+  ],
+  "weaknesses": [
+    "Split summary stacks at 768",
+    "Bento cash desk KPI tiles dense"
+  ]
+}

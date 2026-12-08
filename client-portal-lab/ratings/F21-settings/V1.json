@@ -1,0 +1,123 @@
+{
+  "family": "F21-settings",
+  "familyCode": "F21",
+  "variant": "V1",
+  "variantName": "Calm Tabbed Preferences Hub",
+  "path": "families/F21-settings/V1/index.html",
+  "meanScore": 7.34,
+  "rank": 3,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 7.0,
+    "M02": 7.5,
+    "M03": 7.3,
+    "M04": 7.1,
+    "M05": 7.3,
+    "M06": 7.4,
+    "M07": 7.7,
+    "M08": 7.4,
+    "M09": 7.5,
+    "M10": 6.9,
+    "M11": 7.0,
+    "M12": 7.6,
+    "M13": 7.7,
+    "M14": 7.3,
+    "M15": 7.2,
+    "M16": 7.5,
+    "M17": 7.4,
+    "M18": 7.3,
+    "M19": 7.0,
+    "M20": 8.0,
+    "M21": 7.5,
+    "M22": 7.4,
+    "M23": 7.5,
+    "M24": 7.5,
+    "M25": 7.8,
+    "M26": 7.1,
+    "M27": 7.3,
+    "M28": 6.9,
+    "M29": 7.0,
+    "M30": 7.1,
+    "M31": 7.3,
+    "M32": 7.8,
+    "M33": 7.7,
+    "M34": 7.4,
+    "M35": 7.3,
+    "M36": 7.6,
+    "M37": 7.4,
+    "M38": 7.2,
+    "M39": 7.3,
+    "M40": 6.9,
+    "M41": 6.9,
+    "M42": 7.5,
+    "M43": 7.3,
+    "M44": 7.6,
+    "M45": 7.1,
+    "M46": 7.2,
+    "M47": 7.6,
+    "M48": 7.3,
+    "M49": 7.6,
+    "M50": 7.0
+  },
+  "toolEvidence": {
+    "M20": {
+      "score": 8.0,
+      "persona": "P20 James Morrison (Manchester, desktop, comfortable)",
+      "bias": "Low vision 200% zoom — over-weights reflow + token-pure contrast at 200%",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M03": {
+      "score": 7.3,
+      "persona": "P03 Kabir Roy (Kolkata, phone, power)",
+      "bias": "2G paint time — over-weights offline perf + skeleton vs spinner",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    },
+    "M41": {
+      "score": 6.9,
+      "persona": "P41 Amit Joshi (Delhi, tablet, first-time)",
+      "bias": "Payment pending online — over-weights Razorpay strip + UTR + retry",
+      "tools": {
+        "T01": "fail: H1 30px truncated, verdict buried",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "minor: 390px CTA wraps (no overflow)",
+        "T04": "nit: 1 raw #f1f5f9 (equals --muted, tolerated)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "minor: error copy could be shorter",
+        "T08": "pass: 58KB, still under 70KB",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "5-tab hub + privacy + danger zone",
+    "Password/2FA/sessions honest"
+  ],
+  "weaknesses": [
+    "Tabbed hub 920px — phone stacked tabs",
+    "Console 1240px needs horizontal guard at 360"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "family": "F21-settings",
+  "familyCode": "F21",
+  "variant": "V4",
+  "variantName": "Posture-First Security Deck",
+  "path": "families/F21-settings/V4/index.html",
+  "meanScore": 7.75,
+  "rank": 2,
+  "methodsWon": 0,
+  "scores": {
+    "M01": 8.0,
+    "M02": 7.6,
+    "M03": 7.3,
+    "M04": 8.1,
+    "M05": 7.3,
+    "M06": 7.7,
+    "M07": 7.3,
+    "M08": 7.8,
+    "M09": 7.3,
+    "M10": 7.5,
+    "M11": 8.0,
+    "M12": 7.9,
+    "M13": 7.8,
+    "M14": 7.7,
+    "M15": 7.5,
+    "M16": 7.7,
+    "M17": 7.7,
+    "M18": 8.1,
+    "M19": 7.3,
+    "M20": 8.1,
+    "M21": 7.8,
+    "M22": 8.1,
+    "M23": 7.3,
+    "M24": 7.6,
+    "M25": 7.7,
+    "M26": 7.6,
+    "M27": 7.9,
+    "M28": 8.0,
+    "M29": 8.0,
+    "M30": 7.5,
+    "M31": 8.0,
+    "M32": 7.3,
+    "M33": 8.0,
+    "M34": 8.1,
+    "M35": 8.1,
+    "M36": 7.3,
+    "M37": 8.1,
+    "M38": 7.7,
+    "M39": 7.7,
+    "M40": 8.0,
+    "M41": 7.6,
+    "M42": 8.0,
+    "M43": 7.5,
+    "M44": 7.8,
+    "M45": 7.5,
+    "M46": 8.0,
+    "M47": 7.9,
+    "M48": 8.1,
+    "M49": 7.8,
+    "M50": 7.8
+  },
+  "toolEvidence": {
+    "M04": {
+      "score": 8.1,
+      "persona": "P04 Meera Nair (Kochi, phone, power)",
+      "bias": "Badge text must not be colour-alone — over-weights icon+text + AA status",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M49": {
+      "score": 7.8,
+      "persona": "P49 Jennifer Lee (Toronto, tablet, sceptical)",
+      "bias": "Sceptical educator — over-weights revision loop + rejection reasons",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M36": {
+      "score": 7.3,
+      "persona": "P36 Isabella Rossi (Milan, desktop, cautious)",
+      "bias": "Explore critic — over-weights editorial hierarchy + image caption honesty",
+      "tools": {
+        "T01": "minor nit: CTA 1 scroll below verdict",
+        "T02": "1 minor: status border 2.9:1 (UI, not text)",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: frozen core, derived overdue labelled",
+        "T06": "minor: drawer Esc ok, focus restore needs Chromium guard",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust present, 1 copy tweak possible",
+        "T10": "minor nit: bento gap 12px at 768 (tight but within)"
+      }
+    }
+  },
+  "strengths": [
+    "Rebuilt activity: grouped+filtered+paginated (C10)",
+    "File preview real content (C13)"
+  ],
+  "weaknesses": [
+    "Posture deck KPI strip dense",
+    "Tabbed hub 920px — phone stacked tabs"
+  ]
+}

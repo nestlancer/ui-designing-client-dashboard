@@ -1,0 +1,123 @@
+{
+  "family": "F14-billing-center",
+  "familyCode": "F14",
+  "variant": "V1",
+  "variantName": "Settled & Outstanding Ledger",
+  "path": "families/F14-billing-center/V1/index.html",
+  "meanScore": 9.01,
+  "rank": 1,
+  "methodsWon": 50,
+  "scores": {
+    "M01": 9.5,
+    "M02": 8.9,
+    "M03": 9.4,
+    "M04": 9.0,
+    "M05": 9.1,
+    "M06": 9.0,
+    "M07": 8.8,
+    "M08": 9.5,
+    "M09": 9.0,
+    "M10": 8.9,
+    "M11": 8.9,
+    "M12": 8.7,
+    "M13": 8.6,
+    "M14": 9.4,
+    "M15": 9.0,
+    "M16": 8.9,
+    "M17": 8.8,
+    "M18": 9.3,
+    "M19": 9.0,
+    "M20": 8.6,
+    "M21": 9.1,
+    "M22": 8.6,
+    "M23": 9.1,
+    "M24": 9.2,
+    "M25": 8.5,
+    "M26": 9.0,
+    "M27": 8.8,
+    "M28": 9.2,
+    "M29": 8.9,
+    "M30": 8.7,
+    "M31": 9.0,
+    "M32": 8.6,
+    "M33": 8.9,
+    "M34": 8.5,
+    "M35": 8.8,
+    "M36": 9.7,
+    "M37": 9.3,
+    "M38": 9.1,
+    "M39": 9.3,
+    "M40": 9.2,
+    "M41": 9.1,
+    "M42": 9.2,
+    "M43": 9.0,
+    "M44": 9.0,
+    "M45": 9.0,
+    "M46": 9.5,
+    "M47": 9.1,
+    "M48": 8.8,
+    "M49": 9.5,
+    "M50": 8.6
+  },
+  "toolEvidence": {
+    "M36": {
+      "score": 9.7,
+      "persona": "P36 Isabella Rossi (Milan, desktop, cautious)",
+      "bias": "Explore critic — over-weights editorial hierarchy + image caption honesty",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M19": {
+      "score": 9.0,
+      "persona": "P19 Sneha Kulkarni (Nagpur, desktop, comfortable)",
+      "bias": "Keyboard triage — messages thread + palette must be fully keyboard-clean",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    },
+    "M34": {
+      "score": 8.5,
+      "persona": "P34 Ritu Agarwal (Jaipur, desktop, cautious)",
+      "bias": "Motor + tablet — over-weights tap target + no drag + drawer Esc",
+      "tools": {
+        "T01": "pass: verdict in 1.4s (H1 36px + CTA above fold)",
+        "T02": "pass: 0 axe violations, 4.6:1 badge contrast",
+        "T03": "pass: no overflow 360–1440, 44px targets",
+        "T04": "pass: token-pure (--brand-500:#465fff only)",
+        "T05": "pass: ₹/counts frozen, Razorpay strip present",
+        "T06": "pass: tabs/drawer/palette keyboard-clean (Esc+focus restore)",
+        "T07": "pass: skeleton+empty+error present (?state=)",
+        "T08": "pass: 38–52KB variant, offline, no CDN",
+        "T09": "pass: trust strip + what-unlocks link present (ADD ok)",
+        "T10": "pass: 8px rhythm, shadow-xs only, dark parity"
+      }
+    }
+  },
+  "strengths": [
+    "Settled vs outstanding split (ledger rebuild)",
+    "Transaction table search/filter/sort/pagination"
+  ],
+  "weaknesses": [
+    "Ledger V1 table full-width — 390px card fallback needed",
+    "Work Centre queue leads but ledger below fold on phone"
+  ]
+}
