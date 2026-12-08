@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en" data-family="F12">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Messages · V1 Unified 3-Pane Inbox &amp; Enriched Snapshot Rail — Nestlancer</title>
+  <style data-inlined="tokens.css">
+/* Nestlancer Client Portal Lab — ONE locked colour scheme (§5.2 of every family prompt).
+   Created once by this run; every later family imports AS-IS. Never edit, never fork. */
+:root{
+  /* Neutrals (shadcn-style, from live app — AA-passing) */
+  --background:#f6f8fb; --card:#ffffff; --muted:#f1f5f9; --border:#dbe3ec;
+  --foreground:#0f1c2e; --muted-foreground:#45556b;
+  /* Brand — single ramp (live --ta-brand-*) */
+  --brand-50:#ecf3ff; --brand-100:#d9e6ff; --brand-500:#465fff;
+  --brand-600:#3641f5; --brand-700:#2a31d8; --brand-950:#161950;
+  --primary:var(--brand-500); --primary-hover:var(--brand-600);
+  --ring:var(--brand-500);
+  /* Status — bg tint + darkened AA text + border (FIX C4) */
+  --status-success-bg:#e5f6ec; --status-success-text:#166534; --status-success-border:#86c9a3;
+  --status-warning-bg:#fdf3e0; --status-warning-text:#8a5a00; --status-warning-border:#e8c477;
+  --status-error-bg:#fdecec;   --status-error-text:#b42318;   --status-error-border:#f0a8a0;
+  --status-info-bg:#e6f4fd;    --status-info-text:#0c5d8a;    --status-info-border:#8fcbe8;
+  --status-purple-bg:#f1e8fd;  --status-purple-text:#5b21b6;  --status-purple-border:#c4a8ef;
+  /* Shape + type */
+  --radius-sm:6px; --radius-md:10px; --radius-lg:14px; --radius-xl:20px;
+  --shadow-xs:0 1px 2px rgba(15,28,46,.06); --shadow-sm:0 4px 14px rgba(15,28,46,.08);
+  --font:"Outfit",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"IBM Plex Mono","SF Mono",Menlo,Consolas,monospace;
+  --sidebar:232px; --header:64px; --content:1400px;
+  /* Motion tokens (§5.2 bullet) */
+  --duration-fast:150ms; --duration-normal:280ms; --duration-slow:500ms;
+  --ease-spring:cubic-bezier(.2,.8,.2,1);
+}
+.dark{
+  --background:#0b1220; --card:#111b2e; --muted:#16233a; --border:#24344f;
+  --foreground:#e8eef4; --muted-foreground:#9fb0c3;
+  --brand-500:#5b7bff; --primary:var(--brand-500);
+  --brand-50:rgba(91,123,255,.14); --brand-100:rgba(91,123,255,.22);
+  --status-success-text:#4ade80; --status-warning-text:#fbbf24;
+  --status-error-text:#f87171; --status-info-text:#38bdf8; --status-purple-text:#c084fc;
+  /* status BGs in dark: 14% tint of the SAME hue over --card (one shared formula) */
+  --status-success-bg:rgba(74,222,128,.14); --status-success-border:rgba(74,222,128,.42);
+  --status-warning-bg:rgba(251,191,36,.14); --status-warning-border:rgba(251,191,36,.42);
+  --status-error-bg:rgba(248,113,113,.14); --status-error-border:rgba(248,113,113,.42);
+  --status-info-bg:rgba(56,189,248,.14); --status-info-border:rgba(56,189,248,.42);
+  --status-purple-bg:rgba(192,132,252,.14); --status-purple-border:rgba(192,132,252,.42);
+  --shadow-xs:0 1px 2px rgba(0,0,0,.4); --shadow-sm:0 8px 28px rgba(0,0,0,.45);
+}
+
+</style>
+  <style data-inlined="base.css">
+/* Client Portal Lab — reset + primitives ONLY (no family layouts). */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--background);color:var(--foreground);font:400 15px/1.6 var(--font);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4,p,figure,blockquote,dl,dd{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+img,svg{display:block;max-width:100%}
+table{border-collapse:collapse;width:100%}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+:focus-visible{outline:2px solid var(--primary);outline-offset:2px;border-radius:3px}
+::selection{background:var(--brand-100);color:var(--foreground)}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:fixed;left:12px;top:-100px;z-index:200;background:var(--card);color:var(--foreground);
+  border:1px solid var(--border);border-radius:var(--radius-md);padding:10px 16px;box-shadow:var(--shadow-sm)}
+.skip:focus{top:12px}
+[hidden]{display:none!important}
+fieldset:disabled,button:disabled,[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;
+    transition-duration:.15s!important;scroll-behavior:auto!important}
+}
+@media print{.no-print{display:none!important}}
+
+</style>
+  <style>
+    :root {
+      --bg: var(--background); --fg: var(--foreground); --muted-fg: var(--muted-foreground);
+      --primary-fg: #ffffff; --border-strong: var(--primary);
+      --brand-200: var(--brand-100); --brand-300: var(--brand-500);
+      --status-danger-bg: var(--status-error-bg); --status-danger-text: var(--status-error-text); --status-danger-border: var(--status-error-border);
+      --status-neutral-bg: var(--muted); --status-neutral-text: var(--muted-foreground); --status-neutral-border: var(--border);
+      --sidebar-w: var(--sidebar); --header-h: var(--header); --container-max: var(--content); --font-sans: var(--font);
+      --r-xs: 4px; --r-sm: var(--radius-sm); --r-md: var(--radius-md); --r-lg: var(--radius-lg); --r-xl: var(--radius-xl); --r-pill: 999px;
+      --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 20px; --sp-6: 24px; --sp-8: 32px; --sp-10: 40px;
+      --fs-xs: 12px; --fs-sm: 13px; --fs-base: 14px; --fs-md: 15px; --fs-lg: 18px; --fs-xl: 22px; --fs-2xl: 28px; --lh-tight: 1.2;
+      --dur-fast: var(--duration-fast); --dur-med: var(--duration-normal); --ease-out: var(--ease-spring);
+      --shadow-md: var(--shadow-sm); --shadow-lg: var(--shadow-sm);
+    }
+    /* ==========================================================================
+       F12 · Messages Home — V1: Unified 3-Pane Inbox with Enriched Snapshot Rail (C11)
+       Uses ONLY locked tokens from ../../../shared/tokens.css
+       ========================================================================== */
+    .app-shell {
+      display: grid;
+      grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--fg);
+    }
+    .sidebar {
+      position: sticky; top: 0; height: 100vh; width: var(--sidebar-w);
+      background: var(--card); border-right: 1px solid var(--border);
+      display: flex; flex-direction: column; padding: var(--sp-4) var(--sp-3); z-index: 30;
+    }
+    .sidebar-brand { display: flex; align-items: center; justify-content: space-between; padding: var(--sp-1) var(--sp-2) var(--sp-4); border-bottom: 1px solid var(--border); margin-bottom: var(--sp-4); }
+    .brand-link { display: inline-flex; align-items: center; gap: var(--sp-2); font-weight: 700; font-size: var(--fs-md); }
+    .brand-mark { width: 28px; height: 28px; border-radius: var(--r-md); background: var(--primary); color: var(--primary-fg); display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: var(--fs-sm); }
+    .portal-pill { font-size: var(--fs-xs); font-weight: 600; padding: 2px 8px; border-radius: var(--r-pill); background: var(--brand-50); color: var(--brand-700); }
+    .dark .portal-pill { background: rgba(91, 123, 255, 0.16); color: var(--brand-200); }
+    .sidebar-cta { display: flex; align-items: center; justify-content: center; gap: var(--sp-2); width: 100%; padding: 10px var(--sp-3); border-radius: var(--r-md); background: var(--primary); color: var(--primary-fg); font-weight: 600; font-size: var(--fs-sm); margin-bottom: var(--sp-4); }
+    .nav-section-label { font-size: var(--fs-xs); font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted-fg); padding: var(--sp-2) var(--sp-2) var(--sp-1); }
+    .nav-list { display: flex; flex-direction: column; gap: 2px; margin-bottom: var(--sp-3); }
+    .nav-link { display: flex; align-items: center; justify-content: space-between; padding: 8px 10px; border-radius: var(--r-md); font-size: var(--fs-sm); font-weight: 500; color: var(--muted-fg); }
+    .nav-link:hover { background: var(--muted); color: var(--fg); }
+    .nav-link[aria-current="page"] { background: var(--brand-50); color: var(--brand-700); font-weight: 600; }
+    .dark .nav-link[aria-current="page"] { background: rgba(91, 123, 255, 0.16); color: var(--brand-200); }
+    .nav-count { font-family: var(--mono); font-size: var(--fs-xs); font-weight: 600; padding: 1px 7px; border-radius: var(--r-pill); background: var(--muted); color: var(--fg); }
+    .nav-count--brand { background: var(--primary); color: var(--primary-fg); }
+    .sidebar-footer { margin-top: auto; padding-top: var(--sp-3); border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: var(--sp-2); position: relative; }
+    .explore-popover { position: absolute; bottom: calc(100% + 6px); left: 0; right: 0; background: var(--card); border: 1px solid var(--border); border-radius: var(--r-md); box-shadow: var(--shadow-md); padding: var(--sp-2); display: none; flex-direction: column; gap: 2px; z-index: 40; }
+    .explore-popover.is-open { display: flex; }
+
+    .main-area { display: flex; flex-direction: column; min-width: 0; }
+    .top-header {
+      position: sticky; top: 0; height: var(--header-h);
+      background: var(--card); border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 var(--sp-6); z-index: 25;
+    }
+    .header-left { display: flex; align-items: center; gap: var(--sp-3); }
+    .mobile-menu-btn { display: none; width: 36px; height: 36px; border-radius: var(--r-md); border: 1px solid var(--border); background: var(--card); align-items: center; justify-content: center; }
+    .breadcrumbs { display: flex; align-items: center; gap: var(--sp-2); font-size: var(--fs-sm); color: var(--muted-fg); }
+    .breadcrumbs-current { color: var(--fg); font-weight: 600; }
+    .header-actions { display: flex; align-items: center; gap: var(--sp-2); }
+    .cmdk-trigger { display: inline-flex; align-items: center; gap: var(--sp-2); padding: 6px 12px; border-radius: var(--r-md); border: 1px solid var(--border); background: var(--muted); color: var(--muted-fg); font-size: var(--fs-xs); }
+    .cmdk-trigger kbd { font-family: var(--mono); font-size: 11px; padding: 1px 5px; border-radius: var(--r-xs); background: var(--card); border: 1px solid var(--border); color: var(--fg); }
+    .icon-btn { position: relative; width: 36px; height: 36px; border-radius: var(--r-md); border: 1px solid var(--border); background: var(--card); display: inline-flex; align-items: center; justify-content: center; }
+    .notif-badge { position: absolute; top: -4px; right: -4px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: var(--r-pill); background: var(--primary); color: var(--primary-fg); font-family: var(--mono); font-size: 10px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }
+    .avatar-btn { display: inline-flex; align-items: center; gap: var(--sp-2); padding: 4px 10px 4px 4px; border-radius: var(--r-pill); border: 1px solid var(--border); background: var(--card); font-size: var(--fs-xs); font-weight: 600; }
+    .avatar-circle { width: 28px; height: 28px; border-radius: var(--r-pill); background: var(--brand-600); color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-size: var(--fs-xs); font-weight: 700; }
+
+    .lab-bar {
+      background: var(--muted); border-bottom: 1px solid var(--border);
+      padding: var(--sp-2) var(--sp-6);
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: var(--sp-3); font-size: var(--fs-xs);
+    }
+    .lab-bar-group { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+    .lab-bar-label { font-weight: 600; color: var(--muted-fg); margin-right: 4px; }
+    .lab-pill { padding: 4px 10px; border-radius: var(--r-pill); border: 1px solid var(--border); background: var(--card); color: var(--muted-fg); font-weight: 600; font-size: var(--fs-xs); }
+    .lab-pill.is-active { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+
+    /* --- V1 Merged 3-Pane Inbox Layout (C11) --- */
+    .page-container {
+      width: 100%; max-width: var(--container-max);
+      margin: 0 auto; padding: var(--sp-5) var(--sp-6);
+      display: flex; flex-direction: column; gap: var(--sp-4);
+    }
+    .messages-header {
+      display: flex; align-items: flex-start; justify-content: space-between;
+      flex-wrap: wrap; gap: var(--sp-4);
+    }
+    .page-eyebrow { font-size: var(--fs-xs); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary); }
+    .page-title-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .page-title { font-size: clamp(2rem, 3vw, 2.35rem); font-weight: 700; letter-spacing: -0.025em; }
+    .live-badge {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 3px 9px; border-radius: var(--r-pill);
+      font-size: var(--fs-xs); font-weight: 600;
+      background: var(--status-success-bg); color: var(--status-success-text); border: 1px solid var(--status-success-border);
+    }
+    .live-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--status-success-text); }
+    .page-lead { font-size: var(--fs-sm); color: var(--muted-fg); margin-top: 4px; }
+
+    /* --- 3-Pane Shell (KEEP + C11 Merged) --- */
+    .three-pane-shell {
+      display: grid;
+      grid-template-columns: 350px minmax(0, 1fr) 280px;
+      gap: var(--sp-4);
+      align-items: stretch;
+      min-height: 620px;
+    }
+    .pane-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--r-xl);
+      box-shadow: var(--shadow-xs);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* Left Pane: Conversation Queue */
+    .queue-head {
+      padding: var(--sp-4);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-2);
+    }
+    .queue-title { font-size: var(--fs-md); font-weight: 700; }
+    .queue-sub { font-size: var(--fs-xs); color: var(--muted-fg); }
+    .search-input, .select-sm {
+      width: 100%;
+      padding: 7px 10px;
+      border-radius: var(--r-md);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--fg);
+      font-size: var(--fs-xs);
+    }
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+    .type-chip {
+      padding: 4px 9px;
+      border-radius: var(--r-pill);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--muted-fg);
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .type-chip.is-active {
+      background: var(--primary);
+      color: var(--primary-fg);
+      border-color: var(--primary);
+    }
+    .queue-controls-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+
+    .thread-list {
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+      flex: 1;
+    }
+    .thread-row {
+      padding: 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      text-align: left;
+      transition: background var(--dur-fast) var(--ease-out);
+    }
+    .thread-row:hover { background: var(--muted); }
+    .thread-row.is-selected {
+      background: var(--brand-50);
+      border-left: 3px solid var(--primary);
+    }
+    .dark .thread-row.is-selected { background: rgba(91, 123, 255, 0.16); }
+    .thread-avatar {
+      width: 36px; height: 36px; border-radius: var(--r-md);
+      background: var(--brand-50); color: var(--brand-700);
+      display: inline-flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: var(--fs-xs); flex-shrink: 0;
+    }
+    .dark .thread-avatar { background: rgba(91, 123, 255, 0.2); color: var(--brand-200); }
+    .type-badge {
+      display: inline-flex; align-items: center; gap: 3px;
+      padding: 1px 7px; border-radius: var(--r-pill);
+      font-size: 10.5px; font-weight: 600;
+    }
+    .type-badge--group { background: var(--status-warning-bg); color: var(--status-warning-text); border: 1px solid var(--status-warning-border); }
+    .type-badge--direct { background: var(--status-info-bg); color: var(--status-info-text); border: 1px solid var(--status-info-border); }
+
+    /* Centre Reading / Empty Selection / New Message Pane */
+    .centre-pane {
+      padding: var(--sp-6);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: var(--sp-5);
+    }
+    .empty-selection-box {
+      text-align: center;
+      max-width: 440px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--sp-2);
+    }
+    .recent-box {
+      border-top: 1px solid var(--border);
+      padding-top: var(--sp-4);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-3);
+    }
+    .recent-item {
+      padding: 12px 14px;
+      border-radius: var(--r-lg);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--sp-3);
+    }
+    .recent-item:hover { border-color: var(--primary); }
+
+    /* Right Pane: Enriched Inbox Snapshot Rail (C11) */
+    .snapshot-pane {
+      padding: var(--sp-4);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-4);
+    }
+    .snapshot-title {
+      font-size: var(--fs-xs);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted-fg);
+    }
+    .snapshot-kpi-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .snapshot-kpi-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--r-lg);
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .snapshot-kpi-num {
+      font-family: var(--mono);
+      font-size: var(--fs-lg);
+      font-weight: 700;
+    }
+    .by-type-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: var(--fs-xs);
+    }
+    .by-type-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 6px 8px;
+      border-radius: var(--r-sm);
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 8px 14px; border-radius: var(--r-md);
+      font-size: var(--fs-xs); font-weight: 600;
+      border: 1px solid var(--border); background: var(--card); color: var(--fg);
+    }
+    .btn:hover { background: var(--muted); }
+    .btn-primary { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+    .btn-primary:hover { background: var(--primary-hover); }
+
+    .honesty-card {
+      background: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: var(--r-lg);
+      padding: var(--sp-4);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-2);
+    }
+
+    @media (max-width: 1120px) {
+      .three-pane-shell { grid-template-columns: 320px minmax(0, 1fr); }
+      .snapshot-pane-wrap { grid-column: 1 / -1; }
+    }
+    @media (max-width: 768px) {
+      .app-shell { grid-template-columns: 1fr; }
+      .sidebar { position: fixed; left: -260px; transition: left var(--dur-med) var(--ease-out); }
+      .sidebar.is-open { left: 0; }
+      .mobile-menu-btn { display: inline-flex; }
+      .three-pane-shell { grid-template-columns: 1fr; }
+      .top-header, .lab-bar, .page-container { padding-left: var(--sp-4); padding-right: var(--sp-4); }
+    }
+  </style>
+<style data-inlined="workspace-layout.css">
+/* The shell owns the sidebar/header; the workspace fills the remaining width. */
+main#main,
+main#main-content {
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  margin-inline: 0;
+}
+
+/* Hand-authored remediation of the rank.html findings, 2026-10-29.
+   Each reviewed HTML version opts in with data-family. Layouts and the locked
+   token ramp stay distinct; text ink is not a translucent background colour. */
+:root[data-family] {
+  --primary: var(--brand-600);
+  --primary-ink: var(--brand-700);
+  --primary-foreground: #fff;
+}
+:root.dark[data-family] {
+  --primary: #465fff;
+  --primary-hover: #3641f5;
+  --primary-ink: #c7d2ff;
+  /* F10–F13 use these aliases for text, not translucent surface tints. */
+  --brand-200: #c7d2ff;
+  --brand-300: #a9bcff;
+}
+
+/* Small interactive labels need a real hit area, not just a line of text. */
+:where(html[data-family]) button { min-width: 24px; min-height: 24px; }
+:where(html[data-family]) main :where(a[href]) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+}
+:where(html[data-family]) :where(footer, .foot, .lab-nav, .page-footer) a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+}
+:where(html[data-family]) input:is([type="checkbox"], [type="radio"]) {
+  min-width: 24px;
+  min-height: 24px;
+  flex-shrink: 0;
+}
+:where(html[data-family]) :where(.row-title, .item .title, .text-link, .faq summary) {
+  min-height: 32px;
+}
+:where(html[data-family]) :where(.help, .hint-btn) { min-width: 28px; min-height: 28px; }
+
+/* Brand ink on tinted surfaces: keep the filled-control colour separate. */
+html.dark[data-family] :is(.nav-item, .n, .nav-link)[aria-current="page"],
+html.dark[data-family] .nav a[aria-current="page"],
+html.dark[data-family] :is(.eyebrow, .page-eyebrow, .kicker, .portal-pill),
+html.dark[data-family] .avatar i,
+html.dark[data-family] :is(.verdict, .hero-verdict) strong,
+html.dark[data-family] .tab[aria-selected="true"],
+html.dark[data-family] .tab .cnt,
+html.dark[data-family] :is(.chip, .seg button)[aria-pressed="true"],
+html.dark[data-family] .toc a[aria-current="true"],
+html.dark[data-family] .guide .scale .on,
+html.dark[data-family] .help[aria-expanded="true"],
+html.dark[data-family] .steps :is(.on, .now) b,
+html.dark[data-family] .steps > .on,
+html.dark[data-family] .steps > span > b {
+  color: var(--primary-ink);
+}
+/* These are text labels, not filled buttons (the latter keep white ink). */
+html.dark[data-family] :is(.open-link, .row-action, .back, .text-link),
+html.dark[data-family="F05"] :is(.tag, .chapter .no, .chapnav a[aria-current="true"], th[aria-sort] button),
+html.dark[data-family="F05"] .rail a[aria-current="page"],
+html.dark[data-family="F06"] :is(.num, .bandhead .tag, .idx, .steps [aria-current="step"]),
+html.dark[data-family="F07"] .chip.on,
+html.dark[data-family="F08"] .chapter .no,
+html.dark[data-family="F09"] :is(.chapter-no, .tab .n) { color: var(--primary-ink); }
+/* Some F09 tabs are filled pills rather than underlined text. */
+html.dark[data-family="F09"]:is([data-version="V2"], [data-version="V5"]) .tab[aria-selected="true"] { color: #fff; }
+html[data-family="F04"] :is(.cmd .meta, .recent-item .when),
+html[data-family="F05"] :is(.tab i, .chapnav a small),
+html[data-family="F06"] .steps small { opacity: 1; }
+html[data-family="F05"] .chapter.dim { opacity: 1; }
+/* Inline accent labels in later families also need the opaque text token. */
+html.dark[data-family] [style*="color:var(--primary)"] { color: var(--primary-ink) !important; }
+
+/* The common header must shrink its breadcrumb, never its controls. */
+:where(html[data-family]) :is(.topbar, .hdr, .top-header) { min-width: 0; }
+:where(html[data-family]) :is(.top-actions, .header-actions) { flex-shrink: 0; }
+:where(html[data-family]) :is(.icon-btn, .ib, .burger, .mobile-menu-btn) { flex-shrink: 0; }
+:where(html[data-family]) .brand img { flex-shrink: 1; min-width: 0; max-width: 100%; }
+:where(html[data-family]) .brand { min-width: 0; }
+:where(html[data-family]) .brand span { flex-shrink: 0; }
+
+/* F10–F13 used skip-link, whereas base.css only styles skip. */
+:where(html[data-family]) .skip-link {
+  position: fixed;
+  left: 12px;
+  top: -100px;
+  z-index: 200;
+  padding: 10px 16px;
+  background: var(--card);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+:where(html[data-family]) .skip-link:focus { top: 12px; }
+
+/* F03 COM-02: an inline span ignores width and height. */
+html[data-family="F03"] .bar .fill { display: block; }
+html[data-family="F03"] .restored-section {
+  margin-block: 20px;
+  padding: 20px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+html[data-family="F03"] .restored-section h2 { font-size: 18px; margin-bottom: 10px; }
+html[data-family="F03"] .queue-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+html[data-family="F03"] .queue-grid article { padding: 14px; border: 1px solid var(--border); border-radius: var(--radius-md); }
+html[data-family="F03"] .queue-grid h3 { font-size: 15px; }
+html[data-family="F03"] .queue-grid p { margin-block: 8px; font-size: 13px; color: var(--muted-foreground); }
+html[data-family="F03"] .restored-section .bar { display: grid; grid-template-columns: 78px minmax(0, 1fr) auto; align-items: center; gap: 10px; padding-block: 12px; font-size: 13px; }
+html[data-family="F03"] .restored-section .track { display: block; height: 10px; border-radius: 6px; overflow: hidden; background: var(--muted); }
+html[data-family="F03"] .restored-section .fill { height: 100%; background: var(--primary); }
+html[data-family="F03"] .restored-section .why { grid-column: 2 / -1; color: var(--muted-foreground); font-size: 12px; }
+
+/* F06 V4: dimming whole, still-editable chapters destroys text contrast. */
+html[data-family="F06"] .chapter.dim { opacity: 1; }
+html[data-family="F06"] .toc a small { opacity: 1; }
+
+/* F09 V3: min-content in the rail must not widen the entire grid. */
+html[data-family="F09"] :is(.layout > *, .rail, .rail-card, .move) { min-width: 0; }
+html[data-family="F09"] .rail-card { overflow-wrap: anywhere; }
+html[data-family="F09"] .rail-card .btn { white-space: normal; }
+
+/* Native help summaries and breadcrumb links are interactive targets too. */
+:where(html[data-family]) main summary { min-width: 24px; min-height: 24px; }
+:where(html[data-family]) :is(.crumb, .breadcrumbs) a { display: inline-flex; align-items: center; min-height: 24px; }
+
+/* Lab controls remain available without displacing the client's first task. */
+html:is([data-family="F05"], [data-family="F06"]) .lab-tools { border: 1px dashed var(--border); border-radius: var(--radius-md); margin-block: 8px; max-width: 100%; }
+html:is([data-family="F05"], [data-family="F06"]) .lab-tools > summary { min-height: 40px; padding: 10px 12px; cursor: pointer; font-size: 12px; color: var(--muted-foreground); }
+html:is([data-family="F05"], [data-family="F06"]) .lab-tools > div { padding: 8px 12px; display: flex; flex-wrap: wrap; gap: 6px; }
+html[data-family="F10"] .lab-tools { border-bottom: 1px solid var(--border); background: var(--card); }
+html[data-family="F10"] .lab-tools > summary { min-height: 40px; padding: 8px 24px; font-size: 12px; color: var(--muted-foreground); cursor: pointer; }
+html[data-family="F10"] .request-title-note { font-size: 12px; overflow-wrap: anywhere; min-width: 0; }
+html[data-family="F10"] .request-title-note summary { min-height: 28px; cursor: pointer; color: var(--muted-foreground); }
+html[data-family="F10"] .request-title-note code { white-space: normal; overflow-wrap: anywhere; }
+
+/* F10 V2: distinguish the metric's label from its annotation at all widths. */
+html[data-family="F10"] .kpi-cell-top { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between; }
+/* Self-message action buttons must not wash white text out with a white tint. */
+html[data-family="F13"] .msg-card--self .msg-action-btn {
+  background: var(--brand-700);
+  color: #fff;
+  border-color: rgba(255,255,255,.6);
+}
+
+/* F19/F22 selection controls, F20 skill removal, F21 switches. */
+html[data-family="F20"] :is(.skill button, .skill-chip button, .skills button) { min-width: 28px; min-height: 28px; }
+html[data-family="F21"] [role="switch"] { min-height: 28px; min-width: 44px; }
+html[data-family="F22"] :is(.drive-3 > *, .dcanvas, .dinsp, .dtree, .d-tile, .dcard, .ucard) { min-width: 0; }
+html[data-family="F22"] :is(.d-tile, .dinsp, .dcard, .ucard) { overflow-wrap: anywhere; }
+html[data-family="F22"] :is(.dcard, .dinsp) :is(.btn, .ref, .mono) { white-space: normal; overflow-wrap: anywhere; }
+
+/* Keep wide quote matrices locally scrollable, not page-width constraints. */
+html[data-family="F11"] :is(.workspace-grid > *, .matrix-split > *, .main-stack, .section-card, .audit-panel, .doc-section) { min-width: 0; }
+html[data-family="F11"] :is(.audit-panel, .doc-section) { overflow-x: auto; }
+html[data-family="F11"] .panel-title { flex-wrap: wrap; gap: 8px; }
+html[data-family="F14"] .chip a { text-decoration: underline; text-underline-offset: 3px; }
+html[data-family="F22"] .d-tile > * { min-width: 0; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+html[data-family="F22"] .d-list .d-tile { flex-wrap: wrap; }
+
+@media (max-width: 1040px) {
+  html[data-family="F22"] .drive-3 { grid-template-columns: minmax(0, 1fr) minmax(240px, 300px); }
+}
+@media (max-width: 800px) {
+  html[data-family="F22"] .drive-3 { grid-template-columns: minmax(0, 1fr); }
+  html[data-family="F22"] .dinsp { position: static; }
+}
+@media (max-width: 640px) {
+  html[data-family] :is(.topbar, .hdr, .top-header) { gap: 6px; padding-inline: 10px; }
+  html[data-family] :is(.topbar, .hdr) > .crumb,
+  html[data-family] .top-header .header-left {
+    flex: 1 1 0;
+    min-width: 0;
+    overflow: hidden;
+  }
+  html[data-family] :is(.crumb, .breadcrumbs) { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  html[data-family] .top-header .breadcrumbs { display: none; }
+  html[data-family] :is(.top-actions, .header-actions, .hdr .right) { gap: 6px; margin-left: auto; }
+  html[data-family] :is(.icon-btn, .ib, .burger, .mobile-menu-btn) { width: 44px; min-width: 44px; height: 44px; min-height: 44px; padding: 0; }
+  html[data-family] :is(.search-trigger, .trig, .cmdk-trigger) { min-width: 44px; min-height: 44px; height: 44px; justify-content: center; padding-inline: 8px; gap: 0; }
+  html[data-family] :is(.search-trigger, .trig) :is(.txt, .t, .kbd),
+  html[data-family] .cmdk-trigger kbd { display: none; }
+  html[data-family] .cmdk-trigger { font-size: 0; }
+  html[data-family] .cmdk-trigger::before { content: "⌕"; font: 24px/1 var(--font); }
+  /* Visually compact labels still provide accessible button names. */
+  html[data-family] :is(.search-trigger .txt, .trig .t, .cmdk-trigger span, .avatar-btn > span:not(.avatar-circle)) {
+    display: block; position: absolute; width: 1px; height: 1px;
+    padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0);
+    white-space: nowrap; font-size: 12px;
+  }
+  html[data-family="F05"] .top { min-width: 0; gap: 6px; padding-inline: 10px; }
+  html[data-family="F05"] .top .crumb { flex: 1 1 0; min-width: 0; overflow: hidden; white-space: nowrap; }
+  html[data-family="F05"] .ibtn { flex: none; min-width: 44px; min-height: 44px; }
+  html[data-family="F05"] .pal-trigger { flex: none; width: 44px; min-width: 44px; min-height: 44px; font-size: 0; gap: 0; justify-content: center; padding: 0; }
+  html[data-family="F05"] .pal-trigger .kbd { display: none; }
+  html[data-family] .avatar { padding: 0; gap: 0; }
+  html[data-family] .avatar > span { display: none; }
+  html[data-family] .avatar-btn { padding: 3px; gap: 0; min-width: 38px; }
+  html[data-family] .avatar-btn > span:not(.avatar-circle) {
+    display: block; position: absolute; width: 1px; height: 1px;
+    padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap;
+  }
+  html[data-family="F03"] .queue-grid { grid-template-columns: minmax(0, 1fr); }
+  html[data-family="F03"][data-version="V5"] :is(table, tbody, tr, td) { display: block; width: 100%; min-width: 0; }
+  html[data-family="F03"][data-version="V5"] thead { display: none; }
+  html[data-family="F03"][data-version="V5"] tbody tr { padding: 12px; border-bottom: 1px solid var(--border); }
+  html[data-family="F03"][data-version="V5"] td { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; padding: 6px 0; border: 0; text-align: left; white-space: normal; }
+  html[data-family="F03"][data-version="V5"] td::before { content: attr(data-label); font-size: 11px; font-weight: 700; color: var(--muted-foreground); }
+  html[data-family="F08"] main { padding-bottom: 104px; }
+  html[data-family="F08"] .sticky-cta {
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    max-width: calc(100vw - 24px);
+    width: max-content;
+    min-height: 48px;
+    white-space: normal;
+    text-align: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  /* base.css's non-zero universal duration inadvertently animates all inherited
+     colours at every DOM level. Reduced motion must actually stop transitions. */
+  :where(html[data-family]) *,
+  :where(html[data-family]) *::before,
+  :where(html[data-family]) *::after { transition: none !important; animation-duration: .01ms !important; }
+  :where(html[data-family]) .reveal { opacity: 1; transform: none; }
+}
+
+</style>
+<!-- Unified workspace embedding -->
+<script>if(new URLSearchParams(location.search).has('workspace'))document.documentElement.classList.add('in-workspace');</script>
+<style>
+html.in-workspace nav.lab-nav,html.in-workspace aside.side,html.in-workspace aside.sidebar,html.in-workspace aside.nav{display:none!important}
+</style>
+<script>
+if(new URLSearchParams(location.search).has('workspace'))document.addEventListener('DOMContentLoaded',function(){
+ Array.prototype.forEach.call(document.querySelectorAll('aside.side, aside.sidebar, aside.nav'),function(n){
+  var p=n.parentElement;if(p&&window.getComputedStyle(p).display==='grid'){p.style.gridTemplateColumns='minmax(0,1fr)'}
+ });
+});
+</script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="app-shell">
+    <!-- Sidebar (C17) -->
+    <aside class="sidebar" id="app-sidebar" aria-label="Primary navigation">
+      <div class="sidebar-brand">
+        <a href="index.html" class="brand-link"><span class="brand-mark">NL</span><span>Nestlancer</span></a>
+        <span class="portal-pill">Client</span>
+      </div>
+      <a href="F06-request-new-form__V1.html" class="sidebar-cta"><span>+ New request</span></a>
+
+      <div class="nav-section-label">Workspace</div>
+      <nav class="nav-list" aria-label="Workspace pages">
+        <a href="#overview" class="nav-link" data-demo-nav="Overview"><span>Overview</span></a>
+        <a href="F05-requests-work-hub__V3.html" class="nav-link"><span>Requests</span><span class="nav-count">12</span></a>
+        <a href="F08-projects-list__V3.html" class="nav-link"><span>Projects</span><span class="nav-count">5</span></a>
+        <a href="F10-quotes-list__V1.html" class="nav-link"><span>Quotes</span><span class="nav-count">12</span></a>
+      </nav>
+
+      <div class="nav-section-label">Finance &amp; Comms</div>
+      <nav class="nav-list" aria-label="Finance and communication">
+        <a href="#payments" class="nav-link" data-demo-nav="Payments"><span>Payments</span></a>
+        <a href="#invoices" class="nav-link" data-demo-nav="Invoices"><span>Invoices</span></a>
+        <a href="F12-messages-home__V1.html" class="nav-link" aria-current="page"><span>Messages</span><span class="nav-count nav-count--brand">2</span></a>
+        <a href="#notifications" class="nav-link" data-demo-nav="Notifications"><span>Notifications</span><span class="nav-count">6</span></a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="explore-popover" id="explore-popover">
+          <a href="#blog" class="nav-link" data-demo-nav="Blog"><span>Blog</span></a>
+          <a href="#portfolio" class="nav-link" data-demo-nav="Portfolio"><span>Portfolio</span></a>
+        </div>
+        <button type="button" class="nav-link" id="explore-btn"><span>Explore</span><span>▾</span></button>
+        <a href="index.html" class="nav-link"><span>← Lab Index</span></a>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="main-area">
+      <header class="top-header">
+        <div class="header-left">
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">☰</button>
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="index.html">Dashboard</a><span>›</span>
+            <span class="breadcrumbs-current" aria-current="page">Messages</span>
+          </nav>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="cmdk-trigger" id="cmdk-btn"><span>Message support…</span><kbd>⌘K</kbd></button>
+          <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode">◐</button>
+          <button type="button" class="icon-btn" aria-label="6 unread notifications">🔔<span class="notif-badge">6</span></button>
+          <button type="button" class="avatar-btn"><span class="avatar-circle">AM</span><span>Arjun Mehta</span></button>
+        </div>
+      </header>
+
+      <!-- Variant & State Switcher Bar -->
+      <div class="lab-bar" role="region" aria-label="Variant and state controls">
+        <div class="lab-bar-group">
+          <span class="lab-bar-label">F12 Variants:</span>
+          <a href="F12-messages-home__V1.html" class="lab-pill is-active">V1 · Enriched 3-Pane ★</a>
+          <a href="F12-messages-home__V1.html" class="lab-pill">V2 · Linear KPI Ribbon</a>
+          <a href="F12-messages-home__V1.html" class="lab-pill">V3 · Split Cards &amp; Stage</a>
+          <a href="F12-messages-home__V1.html" class="lab-pill">V4 · Support Command Hub</a>
+          <a href="F12-messages-home__V1.html" class="lab-pill">V5 · Adaptive Docked Inbox</a>
+        </div>
+        <div class="lab-bar-group">
+          <span class="lab-bar-label">Captured State:</span>
+          <button type="button" class="lab-pill is-active" data-view-btn="merged">Merged Inbox (18+19 · C11)</button>
+          <button type="button" class="lab-pill" data-view-btn="preview">Thread Preview Selected</button>
+          <button type="button" class="lab-pill" data-view-btn="new-direct">New message (/messages/new/direct · 20)</button>
+          <button type="button" class="lab-pill" data-view-btn="empty-inbox">Empty Inbox</button>
+          <button type="button" class="lab-pill" data-view-btn="loading">Loading</button>
+          <button type="button" class="lab-pill" data-view-btn="error">Error</button>
+        </div>
+      </div>
+
+      <main id="main-content" class="page-container">
+        <!-- Merged Header (18 + 19 · C11) -->
+        <section class="messages-header" aria-labelledby="msg-h1">
+          <div>
+            <div class="page-eyebrow">Support · Messaging panel</div>
+            <div class="page-title-row">
+              <h1 class="page-title" id="msg-h1">Messages</h1>
+              <span class="live-badge"><span class="live-dot"></span><span>Live</span></span>
+            </div>
+            <p class="page-lead">
+              Your conversations with Nestlancer — pick a thread to continue. Review your inbox at a glance, then open the messaging panel to chat.
+            </p>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button type="button" class="btn" id="open-new-direct-btn">Message support (/messages/new/direct)</button>
+            <a href="F13-messages-thread__V1.html?thread=group" class="btn btn-primary">Open Active Thread (F13 V1) →</a>
+          </div>
+        </section>
+
+        <!-- 3-Pane Shell (Queue + Centre Reading/New-Message Pane + Enriched Inbox Snapshot Rail) -->
+        <section class="three-pane-shell" aria-label="Unified 3-pane messaging workspace">
+          <!-- Pane 1: Conversation Queue -->
+          <div class="pane-card">
+            <div class="queue-head">
+              <div>
+                <h2 class="queue-title">Conversation queue</h2>
+                <div class="queue-sub">2 conversations — click to open in the workspace</div>
+              </div>
+              <input
+                type="search"
+                id="queue-search"
+                class="search-input"
+                placeholder="Search by name, preview, or ID…"
+                aria-label="Search by name, preview, or ID"
+              />
+              <div class="chip-row" role="group" aria-label="Filter conversations by type">
+                <button type="button" class="type-chip is-active" data-type-chip="all">All</button>
+                <button type="button" class="type-chip" data-type-chip="unread">Unread</button>
+                <button type="button" class="type-chip" data-type-chip="direct">Direct</button>
+                <button type="button" class="type-chip" data-type-chip="project">Project</button>
+                <button type="button" class="type-chip" data-type-chip="group">Group</button>
+              </div>
+              <div class="queue-controls-row">
+                <select id="inbox-select" class="select-sm" aria-label="Inbox">
+                  <option value="inbox">Inbox</option>
+                  <option value="active" selected>Active</option>
+                  <option value="archived">Archived</option>
+                </select>
+                <select id="sort-select" class="select-sm" aria-label="Sort">
+                  <option value="unread">Unread first</option>
+                  <option value="waiting">Longest wait</option>
+                  <option value="recent">Latest</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="queue-list" class="thread-list" role="group" aria-label="Conversations"></div>
+          </div>
+
+          <!-- Pane 2: Centre Reading / Empty Selection / New Message Pane -->
+          <div class="pane-card centre-pane" id="centre-pane" aria-live="polite"></div>
+
+          <!-- Pane 3: Enriched Inbox Snapshot Rail (C11: Folds 18's 3 KPIs + 19's By Type + 20's Support Launcher) -->
+          <aside class="pane-card snapshot-pane snapshot-pane-wrap" aria-label="Inbox snapshot and overview metrics">
+            <div>
+              <div class="snapshot-title">Inbox snapshot (C11 Merged KPIs)</div>
+              <div style="font-size:11.5px; color:var(--muted-fg); margin-top:2px;">Overview + panel telemetry</div>
+            </div>
+
+            <div class="snapshot-kpi-stack">
+              <div class="snapshot-kpi-card">
+                <div>
+                  <div style="font-size:var(--fs-xs); font-weight:700;">Open conversations</div>
+                  <div style="font-size:11px; color:var(--muted-fg);">Open · Active threads</div>
+                </div>
+                <span class="snapshot-kpi-num">2</span>
+              </div>
+              <div class="snapshot-kpi-card">
+                <div>
+                  <div style="font-size:var(--fs-xs); font-weight:700;">Unread messages</div>
+                  <div style="font-size:11px; color:var(--status-success-text); font-weight:600;">Unread · All caught up</div>
+                </div>
+                <span class="snapshot-kpi-num">0</span>
+              </div>
+              <div class="snapshot-kpi-card">
+                <div>
+                  <div style="font-size:var(--fs-xs); font-weight:700;">Unread threads</div>
+                  <div style="font-size:11px; color:var(--muted-fg);">Waiting · None waiting</div>
+                </div>
+                <span class="snapshot-kpi-num">0</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="snapshot-title" style="margin-bottom:6px;">By type</div>
+              <div class="by-type-list">
+                <div class="by-type-row"><span>Project</span><strong style="font-family:var(--mono);">0</strong></div>
+                <div class="by-type-row"><span>Direct</span><strong style="font-family:var(--mono);">1</strong></div>
+                <div class="by-type-row"><span>Group</span><strong style="font-family:var(--mono);">1</strong></div>
+              </div>
+            </div>
+
+            <div class="honesty-card">
+              <div style="font-size:var(--fs-xs); font-weight:700;">To: Nestlancer Support</div>
+              <p style="font-size:11.5px; color:var(--muted-fg);">
+                Platform support admin for your account. Client-to-client messaging is not available.
+              </p>
+              <button type="button" class="btn btn-primary" id="rail-start-support-btn">Message support →</button>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const THREADS = [
+        {
+          id: "01a10a2b-f916-701a-9036-030e679c415c",
+          initials: "AP",
+          altInitials: "AG",
+          title: "Agency partner coordination — festive campaigns",
+          type: "group",
+          typeLabel: "Group",
+          ago: "20 days ago",
+          preview: "Great — I'll schedule a joint review of Razorpay UPI checkout patterns that worked across both projects.",
+          f13Param: "group"
+        },
+        {
+          id: "01a10a2b-bc16-7143-86da-6f70b07d91c3",
+          initials: "RK",
+          altInitials: "RI",
+          title: "Riya Kapoor",
+          type: "direct",
+          typeLabel: "Direct",
+          ago: "20 days ago",
+          preview: "Noted. Milestone 2 staging link stays live through the weekend for your team to test UPI flows.",
+          f13Param: "direct"
+        }
+      ];
+
+      let viewState = "merged";
+      let typeFilter = "all";
+      let searchQuery = "";
+      let selectedThreadId = "01a10a2b-f916-701a-9036-030e679c415c";
+
+      const queueEl = document.getElementById("queue-list");
+      const centreEl = document.getElementById("centre-pane");
+      const searchInput = document.getElementById("queue-search");
+
+      function renderAll() {
+        /* Render Left Queue */
+        if (viewState === "loading") {
+          queueEl.innerHTML = '<div style="padding:20px; color:var(--muted-fg); font-size:var(--fs-xs);">Loading conversation queue…</div>';
+          centreEl.innerHTML = '<div class="empty-selection-box"><h2>Loading messaging workspace…</h2></div>';
+          return;
+        }
+        if (viewState === "error") {
+          queueEl.innerHTML = '<div style="padding:20px; color:var(--status-danger-text); font-size:var(--fs-xs);">Unable to load threads.</div>';
+          centreEl.innerHTML =
+            '<div class="empty-selection-box"><h2 style="font-size:var(--fs-lg); font-weight:700;">Could not load conversations (GET /api/v1/messages/threads)</h2><p style="font-size:var(--fs-sm); color:var(--muted-fg);">Please check your connection and try again.</p><button type="button" class="btn btn-primary" id="retry-btn">Try again</button></div>';
+          const r = document.getElementById("retry-btn");
+          if (r) r.addEventListener("click", () => setView("merged"));
+          return;
+        }
+        if (viewState === "empty-inbox") {
+          queueEl.innerHTML = '<div style="padding:20px; color:var(--muted-fg); font-size:var(--fs-xs);">0 conversations</div>';
+          centreEl.innerHTML =
+            '<div class="empty-selection-box"><h2 style="font-size:var(--fs-lg); font-weight:700;">No conversations yet</h2><p style="font-size:var(--fs-sm); color:var(--muted-fg);">Start a direct conversation with Nestlancer support anytime.</p><button type="button" class="btn btn-primary" id="empty-new-btn">Message support</button></div>';
+          const b = document.getElementById("empty-new-btn");
+          if (b) b.addEventListener("click", () => setView("new-direct"));
+          return;
+        }
+
+        const filtered = THREADS.filter((t) => {
+          if (typeFilter === "unread" || typeFilter === "project") return false;
+          if (typeFilter !== "all" && t.type !== typeFilter) return false;
+          if (searchQuery) {
+            const h = (t.title + " " + t.preview + " " + t.id).toLowerCase();
+            if (!h.includes(searchQuery.toLowerCase())) return false;
+          }
+          return true;
+        });
+
+        if (filtered.length === 0) {
+          queueEl.innerHTML =
+            '<div style="padding:20px; font-size:var(--fs-xs); color:var(--muted-fg);">' +
+            (typeFilter === "project"
+              ? '0 project threads in inbox. <a href="F09-project-details__V3.html" style="color:var(--primary); font-weight:600;">Open F09 Project Messages →</a>'
+              : typeFilter === "unread"
+              ? "All caught up · 0 unread threads."
+              : "No conversations match filter.") +
+            ' <div style="margin-top:8px;"><button type="button" class="btn" id="reset-chip-btn">Reset filter</button></div></div>';
+          const rb = document.getElementById("reset-chip-btn");
+          if (rb) rb.addEventListener("click", () => {
+            typeFilter = "all";
+            searchQuery = "";
+            searchInput.value = "";
+            syncChips();
+            renderAll();
+          });
+        } else {
+          queueEl.innerHTML = filtered.map((t) => {
+            const badgeCls = t.type === "group" ? "type-badge type-badge--group" : "type-badge type-badge--direct";
+            const isSel = viewState === "preview" && t.id === selectedThreadId;
+            return (
+              '<button type="button" class="thread-row ' + (isSel ? "is-selected" : "") + '" data-thread-id="' + t.id + '">' +
+              '<span class="thread-avatar">' + t.initials + "</span>" +
+              '<div style="min-width:0; flex:1;">' +
+              '<div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">' +
+              '<strong style="font-size:var(--fs-xs); color:var(--fg); overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">' + t.title + "</strong>" +
+              '<span class="' + badgeCls + '">' + t.typeLabel + "</span>" +
+              "</div>" +
+              '<div style="font-size:11.5px; color:var(--muted-fg); margin-top:4px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;">' + t.preview + "</div>" +
+              '<div style="font-size:10.5px; color:var(--muted-fg); margin-top:4px; font-family:var(--mono);">' + t.ago + "</div>" +
+              "</div></button>"
+            );
+          }).join("");
+
+          queueEl.querySelectorAll("[data-thread-id]").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              selectedThreadId = btn.getAttribute("data-thread-id");
+              setView("preview");
+            });
+          });
+        }
+
+        /* Render Centre Pane */
+        if (viewState === "new-direct") {
+          centreEl.innerHTML =
+            '<div style="max-width:520px; margin:0 auto; width:100%; display:flex; flex-direction:column; gap:16px;">' +
+            "<div>" +
+            '<div class="page-eyebrow">Direct message (/messages/new/direct)</div>' +
+            '<h2 style="font-size:var(--fs-2xl); font-weight:700; margin-top:4px;">New message</h2>' +
+            '<p style="font-size:var(--fs-sm); color:var(--muted-fg); margin-top:4px;">Start a direct conversation with Nestlancer support. Existing support threads reopen automatically.</p>' +
+            "</div>" +
+            '<div class="honesty-card" style="background:var(--bg);">' +
+            '<div style="font-size:11px; font-weight:700; text-transform:uppercase; color:var(--muted-fg);">To</div>' +
+            '<div style="font-size:var(--fs-md); font-weight:700;">Nestlancer Support</div>' +
+            '<p style="font-size:var(--fs-xs); color:var(--muted-fg);">Platform support admin for your account. Client-to-client messaging is not available.</p>' +
+            "</div>" +
+            '<div style="display:flex; gap:10px;">' +
+            '<a href="F13-messages-thread__V1.html?thread=direct" class="btn btn-primary">Start conversation →</a>' +
+            '<button type="button" class="btn" id="cancel-new-btn">Cancel</button>' +
+            "</div></div>";
+          const cBtn = document.getElementById("cancel-new-btn");
+          if (cBtn) cBtn.addEventListener("click", () => setView("merged"));
+          return;
+        }
+
+        if (viewState === "preview") {
+          const active = THREADS.find((t) => t.id === selectedThreadId) || THREADS[0];
+          centreEl.innerHTML =
+            '<div style="display:flex; flex-direction:column; gap:16px; height:100%; justify-content:space-between;">' +
+            '<div style="border-bottom:1px solid var(--border); padding-bottom:12px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">' +
+            '<div style="display:flex; align-items:center; gap:10px;">' +
+            '<span class="thread-avatar">' + active.initials + "</span>" +
+            "<div>" +
+            '<h2 style="font-size:var(--fs-md); font-weight:700;">' + active.title + "</h2>" +
+            '<div style="font-size:var(--fs-xs); color:var(--muted-fg);">' + active.typeLabel + " · Last activity " + active.ago + "</div>" +
+            "</div></div>" +
+            '<a href="F13-messages-thread__V1.html?thread=' + active.f13Param + '" class="btn btn-primary">Open full thread in F13 V1 →</a>' +
+            "</div>" +
+            '<div style="background:var(--bg); border:1px solid var(--border); border-radius:var(--r-lg); padding:16px; font-size:var(--fs-sm);">' +
+            '<div style="font-size:var(--fs-xs); color:var(--muted-fg); margin-bottom:6px;">Latest message preview:</div>' +
+            "<p>" + active.preview + "</p>" +
+            "</div>" +
+            '<div style="display:flex; justify-content:space-between; align-items:center;">' +
+            '<button type="button" class="btn" id="back-empty-btn">← Clear selection</button>' +
+            '<a href="F13-messages-thread__V1.html?thread=' + active.f13Param + '" class="btn btn-primary">Reply in Thread Workspace →</a>' +
+            "</div></div>";
+          const bBtn = document.getElementById("back-empty-btn");
+          if (bBtn) bBtn.addEventListener("click", () => setView("merged"));
+          return;
+        }
+
+        /* Default: Captured Empty Selection State (19) + Recent Conversations (18) */
+        centreEl.innerHTML =
+          '<div class="empty-selection-box">' +
+          '<h2 style="font-size:var(--fs-xl); font-weight:700;">Select a conversation</h2>' +
+          '<p style="font-size:var(--fs-sm); color:var(--muted-fg);">Choose a thread from the list to read messages and send a reply.</p>' +
+          "</div>" +
+          '<div class="recent-box">' +
+          '<div style="display:flex; justify-content:space-between; align-items:center;">' +
+          "<div>" +
+          '<h3 style="font-size:var(--fs-sm); font-weight:700;">Recent conversations</h3>' +
+          '<div style="font-size:11.5px; color:var(--muted-fg);">Latest activity in your inbox</div>' +
+          "</div>" +
+          '<span style="font-size:11px; color:var(--muted-fg);">1-click jump to F13</span>' +
+          "</div>" +
+          THREADS.map((t) =>
+            '<div class="recent-item">' +
+            '<div style="min-width:0;">' +
+            '<div style="display:flex; align-items:center; gap:8px;">' +
+            '<span style="font-family:var(--mono); font-weight:700; font-size:var(--fs-xs);">' + t.altInitials + " / " + t.initials + "</span>" +
+            '<strong style="font-size:var(--fs-sm);">' + t.title + "</strong>" +
+            '<span class="' + (t.type === "group" ? "type-badge type-badge--group" : "type-badge type-badge--direct") + '">' + t.typeLabel + "</span>" +
+            "</div>" +
+            '<div style="font-size:var(--fs-xs); color:var(--muted-fg); margin-top:3px;">' + t.preview + " · " + t.ago + "</div>" +
+            "</div>" +
+            '<a href="F13-messages-thread__V1.html?thread=' + t.f13Param + '" class="btn btn-primary">Open →</a>' +
+            "</div>"
+          ).join("") +
+          "</div>";
+      }
+
+      function setView(v) {
+        viewState = v;
+        document.querySelectorAll("[data-view-btn]").forEach((b) => {
+          b.classList.toggle("is-active", b.getAttribute("data-view-btn") === v);
+        });
+        renderAll();
+      }
+
+      function syncChips() {
+        document.querySelectorAll("[data-type-chip]").forEach((c) => {
+          c.classList.toggle("is-active", c.getAttribute("data-type-chip") === typeFilter);
+        });
+      }
+
+      searchInput.addEventListener("input", (e) => { searchQuery = e.target.value.trim(); renderAll(); });
+      document.querySelectorAll("[data-type-chip]").forEach((c) => {
+        c.addEventListener("click", () => {
+          typeFilter = c.getAttribute("data-type-chip");
+          syncChips();
+          renderAll();
+        });
+      });
+      document.querySelectorAll("[data-view-btn]").forEach((b) => {
+        b.addEventListener("click", () => setView(b.getAttribute("data-view-btn")));
+      });
+      document.getElementById("open-new-direct-btn").addEventListener("click", () => setView("new-direct"));
+      document.getElementById("rail-start-support-btn").addEventListener("click", () => setView("new-direct"));
+      document.getElementById("cmdk-btn").addEventListener("click", () => setView("new-direct"));
+
+      const rootEl = document.documentElement;
+      if (localStorage.getItem("nl-theme") === "dark") rootEl.classList.add("dark");
+      document.getElementById("theme-toggle").addEventListener("click", () => {
+        rootEl.classList.toggle("dark");
+        localStorage.setItem("nl-theme", rootEl.classList.contains("dark") ? "dark" : "light");
+      });
+      document.getElementById("mobile-menu-btn").addEventListener("click", () => {
+        document.getElementById("app-sidebar").classList.toggle("is-open");
+      });
+      document.getElementById("explore-btn").addEventListener("click", () => {
+        document.getElementById("explore-popover").classList.toggle("is-open");
+      });
+
+      renderAll();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en" data-family="F09">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F09 · V3 Your Moves · Khandesh Spice D2C · Nestlancer Lab</title>
+<meta name="color-scheme" content="light dark">
+<script>try{var p=new URLSearchParams(location.search),t=p.get('theme')||localStorage.getItem('lab-theme');if(t==='dark')document.documentElement.classList.add('dark');if(t==='light')document.documentElement.classList.remove('dark')}catch(e){}</script>
+<style data-inlined="tokens.css">
+/* Nestlancer Client Portal Lab — ONE locked colour scheme (§5.2 of every family prompt).
+   Created once by this run; every later family imports AS-IS. Never edit, never fork. */
+:root{
+  /* Neutrals (shadcn-style, from live app — AA-passing) */
+  --background:#f6f8fb; --card:#ffffff; --muted:#f1f5f9; --border:#dbe3ec;
+  --foreground:#0f1c2e; --muted-foreground:#45556b;
+  /* Brand — single ramp (live --ta-brand-*) */
+  --brand-50:#ecf3ff; --brand-100:#d9e6ff; --brand-500:#465fff;
+  --brand-600:#3641f5; --brand-700:#2a31d8; --brand-950:#161950;
+  --primary:var(--brand-500); --primary-hover:var(--brand-600);
+  --ring:var(--brand-500);
+  /* Status — bg tint + darkened AA text + border (FIX C4) */
+  --status-success-bg:#e5f6ec; --status-success-text:#166534; --status-success-border:#86c9a3;
+  --status-warning-bg:#fdf3e0; --status-warning-text:#8a5a00; --status-warning-border:#e8c477;
+  --status-error-bg:#fdecec;   --status-error-text:#b42318;   --status-error-border:#f0a8a0;
+  --status-info-bg:#e6f4fd;    --status-info-text:#0c5d8a;    --status-info-border:#8fcbe8;
+  --status-purple-bg:#f1e8fd;  --status-purple-text:#5b21b6;  --status-purple-border:#c4a8ef;
+  /* Shape + type */
+  --radius-sm:6px; --radius-md:10px; --radius-lg:14px; --radius-xl:20px;
+  --shadow-xs:0 1px 2px rgba(15,28,46,.06); --shadow-sm:0 4px 14px rgba(15,28,46,.08);
+  --font:"Outfit",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"IBM Plex Mono","SF Mono",Menlo,Consolas,monospace;
+  --sidebar:232px; --header:64px; --content:1400px;
+  /* Motion tokens (§5.2 bullet) */
+  --duration-fast:150ms; --duration-normal:280ms; --duration-slow:500ms;
+  --ease-spring:cubic-bezier(.2,.8,.2,1);
+}
+.dark{
+  --background:#0b1220; --card:#111b2e; --muted:#16233a; --border:#24344f;
+  --foreground:#e8eef4; --muted-foreground:#9fb0c3;
+  --brand-500:#5b7bff; --primary:var(--brand-500);
+  --brand-50:rgba(91,123,255,.14); --brand-100:rgba(91,123,255,.22);
+  --status-success-text:#4ade80; --status-warning-text:#fbbf24;
+  --status-error-text:#f87171; --status-info-text:#38bdf8; --status-purple-text:#c084fc;
+  /* status BGs in dark: 14% tint of the SAME hue over --card (one shared formula) */
+  --status-success-bg:rgba(74,222,128,.14); --status-success-border:rgba(74,222,128,.42);
+  --status-warning-bg:rgba(251,191,36,.14); --status-warning-border:rgba(251,191,36,.42);
+  --status-error-bg:rgba(248,113,113,.14); --status-error-border:rgba(248,113,113,.42);
+  --status-info-bg:rgba(56,189,248,.14); --status-info-border:rgba(56,189,248,.42);
+  --status-purple-bg:rgba(192,132,252,.14); --status-purple-border:rgba(192,132,252,.42);
+  --shadow-xs:0 1px 2px rgba(0,0,0,.4); --shadow-sm:0 8px 28px rgba(0,0,0,.45);
+}
+
+</style>
+<style data-inlined="base.css">
+/* Client Portal Lab — reset + primitives ONLY (no family layouts). */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--background);color:var(--foreground);font:400 15px/1.6 var(--font);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4,p,figure,blockquote,dl,dd{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0}
+img,svg{display:block;max-width:100%}
+table{border-collapse:collapse;width:100%}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+:focus-visible{outline:2px solid var(--primary);outline-offset:2px;border-radius:3px}
+::selection{background:var(--brand-100);color:var(--foreground)}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:fixed;left:12px;top:-100px;z-index:200;background:var(--card);color:var(--foreground);
+  border:1px solid var(--border);border-radius:var(--radius-md);padding:10px 16px;box-shadow:var(--shadow-sm)}
+.skip:focus{top:12px}
+[hidden]{display:none!important}
+fieldset:disabled,button:disabled,[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;
+    transition-duration:.15s!important;scroll-behavior:auto!important}
+}
+@media print{.no-print{display:none!important}}
+
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%20fill%3D%22none%22%3E%0A%20%20%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2230%22%20height%3D%2230%22%20rx%3D%228%22%20fill%3D%22%23465fff%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M9%2023V9l8%209.2V9%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20fill%3D%22none%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M21%2023V9%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%0A%3C%2Fsvg%3E%0A" type="image/svg+xml">
+<style>
+/* F09 V3 Your Moves — hand-written 2-col with sticky awaiting-you + unlock rail. */
+.page{display:grid;grid-template-columns:var(--sidebar) minmax(0,1fr);min-height:100vh}
+.side{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:18px;padding:20px 14px;background:var(--card);border-right:1px solid var(--border);overflow:auto;z-index:70}
+.brand{display:flex;gap:10px;align-items:center;padding:0 8px}.brand img{height:26px}.brand .logo-dark{display:none}.dark .brand .logo-light{display:none}.dark .brand .logo-dark{display:block}
+.brand span{font-weight:700;font-size:17px}.nav-group h2{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-foreground);margin:14px 10px 6px}
+.nav-item{display:flex;gap:10px;align-items:center;width:100%;min-height:40px;padding:8px 10px;border-radius:var(--radius-md);font-size:14px;color:var(--muted-foreground);text-align:left}
+.nav-item:hover{background:var(--muted);color:var(--foreground)}.nav-item[aria-current="page"]{background:var(--brand-50);color:var(--primary);font-weight:600}.nav-item .ico{width:18px;height:18px}
+.explore-list{padding:4px 0 4px 14px;border-left:2px solid var(--border);margin-left:18px}
+.side-foot{margin-top:auto;font-size:11px;color:var(--muted-foreground);padding:10px;border-top:1px solid var(--border)}
+.frame{min-width:0;display:flex;flex-direction:column}
+.topbar{position:sticky;top:0;z-index:30;display:flex;gap:14px;align-items:center;height:var(--header);padding:0 24px;background:var(--card);border-bottom:1px solid var(--border)}
+.crumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted-foreground)}.crumb strong{color:var(--foreground)}
+.top-actions{margin-left:auto;display:flex;gap:8px;align-items:center}
+.icon-btn{display:grid;place-items:center;width:36px;height:36px;border-radius:var(--radius-md);border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);position:relative}.icon-btn .ico{width:18px;height:18px}
+.badge-count{position:absolute;top:-6px;right:-6px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:var(--primary);color:#fff;font-size:11px;line-height:18px;text-align:center;font-weight:700}
+.avatar{display:flex;gap:9px;align-items:center;font-size:13px;font-weight:600}.avatar i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--brand-50);color:var(--primary);font-style:normal;font-size:12px}
+main{width:100%;max-width:var(--content);margin:0 auto;padding:28px 32px;flex:1}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start;margin-top:18px}
+.rail{position:sticky;top:calc(var(--header) + 16px);display:grid;gap:14px}
+.back{font-size:13px;font-weight:600;color:var(--primary)}
+.eyebrow{font:600 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--primary);margin-top:12px}
+h1{font-size:clamp(30px,3.2vw,36px);letter-spacing:-.035em;line-height:1.12;margin-top:8px}
+.desc{font-size:14px;color:var(--muted-foreground);line-height:1.65;margin-top:8px}
+.badge{display:inline-flex;gap:6px;align-items:center;padding:4px 9px;border-radius:999px;font-size:11px;font-weight:700;border:1px solid var(--status-info-border);background:var(--status-info-bg);color:var(--status-info-text)}
+.badge .ico{width:12px;height:12px}.badge.ok{border-color:var(--status-success-border);background:var(--status-success-bg);color:var(--status-success-text)}
+.badge.warn{border-color:var(--status-warning-border);background:var(--status-warning-bg);color:var(--status-warning-text)}
+.verdict{background:var(--brand-50);border:1px solid var(--border);border-radius:var(--radius-lg);padding:15px 17px;font-size:14px;line-height:1.65;margin-top:16px}
+.bar{height:9px;background:var(--muted);border:1px solid var(--border);border-radius:999px;overflow:hidden;margin-top:12px}.bar i{display:block;height:100%;width:57%;background:var(--primary)}
+.btn{display:inline-flex;gap:8px;align-items:center;justify-content:center;min-height:40px;padding:0 14px;border-radius:var(--radius-md);border:1px solid var(--border);background:var(--card);font-size:13px;font-weight:600;width:auto}
+.btn:hover{background:var(--muted)}.btn-primary{background:var(--primary);border-color:var(--primary);color:#fff}.btn-primary:hover{background:var(--primary-hover)}.btn .ico{width:15px;height:15px}
+.btn-block{width:100%}.btn-danger{border-color:var(--status-error-border);color:var(--status-error-text)}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--border);margin:22px 0 18px;overflow-x:auto}
+.tab{position:relative;min-height:44px;padding:0 16px;font-size:13px;font-weight:600;color:var(--muted-foreground);white-space:nowrap}
+.tab[aria-selected="true"]{color:var(--primary)}.tab[aria-selected="true"]::after{content:"";position:absolute;inset:auto 10px -1px;height:3px;background:var(--primary);border-radius:3px 3px 0 0}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:20px;margin-bottom:14px;box-shadow:var(--shadow-xs)}
+.card h2{font-size:18px}.card h3{font-size:15px}
+.rail-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:18px;box-shadow:var(--shadow-xs)}
+.rail-card h2{font-size:14px;letter-spacing:.01em}.rail-card p,.rail-card li{font-size:13px;color:var(--muted-foreground);line-height:1.6}
+.move{border:1px solid var(--border);background:var(--muted);border-radius:var(--radius-md);padding:13px 14px;margin-top:10px}
+.move strong{display:block;font-size:13px;color:var(--foreground);margin-bottom:4px}
+.move.you{border-color:var(--status-success-border);background:var(--status-success-bg)}
+.sub{font-size:13px;color:var(--muted-foreground);line-height:1.65;margin-top:6px}
+.mono{font:500 12px var(--mono);color:var(--muted-foreground)}
+.money{font:700 28px/1 var(--font);font-variant-numeric:tabular-nums}.money small{font-size:14px;color:var(--muted-foreground)}
+.mstone{border:1px solid var(--border);border-radius:var(--radius-lg);padding:18px;margin-top:12px;background:var(--muted)}
+.why{display:flex;gap:10px;padding:12px 14px;background:var(--status-warning-bg);border:1px solid var(--status-warning-border);color:var(--status-warning-text);border-radius:var(--radius-md);font-size:13px;line-height:1.6;margin-top:12px}.why .ico{width:16px;height:16px;flex:none;margin-top:1px}
+.empty-note{border:1px dashed var(--border);background:var(--muted);border-radius:var(--radius-md);padding:18px;text-align:center;font-size:13px;color:var(--muted-foreground);line-height:1.6}.empty-note strong{display:block;color:var(--foreground)}
+table{font-size:13px;margin-top:12px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--border);vertical-align:top}th{font:600 11px var(--mono);text-transform:uppercase;color:var(--muted-foreground)}
+.feed{margin-top:12px;display:grid;gap:10px}.feed li{padding:12px 14px;background:var(--muted);border:1px solid var(--border);border-radius:var(--radius-md);font-size:13px;line-height:1.6}.when{font:500 11px var(--mono);color:var(--muted-foreground)}
+.msg{display:flex;gap:12px;margin-top:14px}.msg.you{flex-direction:row-reverse}.ava{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--brand-50);color:var(--primary);font-size:12px;font-weight:700;flex:none}
+.bubble{max-width:600px;border:1px solid var(--border);border-radius:var(--radius-lg);padding:14px 16px}.msg.you .bubble{background:var(--primary);color:#fff;border-color:var(--primary)}.bubble p{font-size:14px;line-height:1.6}.bubble .who{font-size:12px;font-weight:700}.bubble .act{font-size:11px;display:flex;gap:10px;margin-top:8px;opacity:.85}
+textarea,input[type=search]{width:100%;border:1px solid var(--border);border-radius:var(--radius-md);background:var(--card);padding:11px 13px;font-size:14px;color:var(--foreground)}textarea{min-height:80px}
+.field-lab{display:block;font-weight:600;font-size:13px;margin:14px 0 7px}.help-text{font-size:12px;color:var(--muted-foreground);margin-top:6px;line-height:1.55}.err{font-size:12px;color:var(--status-error-text);font-weight:600;margin-top:6px}
+.file-card{display:flex;gap:12px;align-items:center;flex-wrap:wrap;border:1px solid var(--border);background:var(--muted);border-radius:var(--radius-lg);padding:16px;margin-top:12px}
+dialog{border:1px solid var(--border);border-radius:var(--radius-xl);background:var(--card);color:var(--foreground);padding:0;width:min(720px,calc(100vw - 32px))}dialog::backdrop{background:rgba(15,28,46,.5)}
+.dlg-head{display:flex;gap:10px;align-items:center;padding:16px 20px;border-bottom:1px solid var(--border)}.dlg-head h2{font-size:15px;word-break:break-all}.dlg-body{padding:20px}.dlg-body svg.wire{width:100%;border:1px solid var(--border);border-radius:var(--radius-md);background:var(--muted)}.dlg-foot{display:flex;gap:10px;padding:16px 20px;border-top:1px solid var(--border);flex-wrap:wrap}
+.chip{min-height:32px;padding:0 11px;border-radius:999px;border:1px solid var(--border);background:var(--card);font-size:12px;color:var(--muted-foreground)}
+.ai-a{font-size:13px;line-height:1.65;background:var(--brand-50);border-left:3px solid var(--primary);padding:12px 14px;border-radius:0 var(--radius-md) var(--radius-md) 0;margin-top:10px}
+.demo-tag{font:600 10px var(--mono);color:var(--status-purple-text);background:var(--status-purple-bg);border:1px solid var(--status-purple-border);border-radius:999px;padding:2px 7px}
+details.faq{border-top:1px solid var(--border);padding:11px 0}details.faq summary{cursor:pointer;font-size:13px;font-weight:600}details.faq p{margin-top:7px}
+.banner{display:flex;gap:12px;padding:14px 16px;border:1px solid var(--status-warning-border);background:var(--status-warning-bg);color:var(--status-warning-text);border-radius:var(--radius-lg);margin-bottom:14px;font-size:13px;line-height:1.55}.banner .ico{width:18px;height:18px;flex:none}.banner button{margin-left:auto;font-weight:700;text-decoration:underline;flex:none}
+.state-box{background:var(--card);border:1px solid var(--status-error-border);border-radius:var(--radius-lg);padding:44px 28px;text-align:center}.state-box p{color:var(--muted-foreground);font-size:14px;line-height:1.6;max-width:520px;margin:8px auto 18px}.state-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.sk{height:20px;background:var(--muted);border-radius:var(--radius-sm);margin-bottom:12px;animation:pulse 1.4s infinite}@keyframes pulse{50%{opacity:.45}}
+.lab-states{font-size:12px;position:relative}.lab-states summary{cursor:pointer;list-style:none;color:var(--muted-foreground);border:1px dashed var(--border);padding:9px 12px;border-radius:var(--radius-md)}.lab-states summary::-webkit-details-marker{display:none}
+.lab-states .state-btns{position:absolute;right:0;z-index:25;display:flex;flex-direction:column;gap:4px;margin-top:6px;padding:8px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-md);box-shadow:var(--shadow-sm);min-width:190px}.lab-states .state-btns button{text-align:left;padding:8px 10px;font-size:13px;color:var(--muted-foreground);border-radius:var(--radius-sm)}
+.lab-nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;padding-top:18px;border-top:1px solid var(--border);font-size:12px;color:var(--muted-foreground)}.lab-nav .sp{flex:1}.lab-nav a:hover{color:var(--primary)}
+footer{padding:18px 32px;border-top:1px solid var(--border);font-size:12px;color:var(--muted-foreground)}
+.toast{position:fixed;right:18px;bottom:18px;z-index:130;max-width:min(440px,calc(100vw - 36px));background:var(--card);border:1px solid var(--border);border-left:4px solid var(--primary);border-radius:var(--radius-md);box-shadow:var(--shadow-sm);padding:13px 16px;font-size:13px;line-height:1.5}
+@media(max-width:1100px){.layout{grid-template-columns:1fr}.rail{position:static;order:-1}}
+@media(max-width:900px){.page{grid-template-columns:minmax(0,1fr)}.side{position:fixed;width:min(280px,86vw);transform:translateX(-102%);transition:transform var(--duration-normal)}.side.on{transform:none}main{padding:24px 18px}.avatar span{display:none}table{display:block;overflow-x:auto}}
+@media(prefers-reduced-motion:reduce){.sk{animation:none}}
+</style>
+<style data-inlined="workspace-layout.css">
+/* The shell owns the sidebar/header; the workspace fills the remaining width. */
+main#main,
+main#main-content {
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  margin-inline: 0;
+}
+
+/* Hand-authored remediation of the rank.html findings, 2026-10-29.
+   Each reviewed HTML version opts in with data-family. Layouts and the locked
+   token ramp stay distinct; text ink is not a translucent background colour. */
+:root[data-family] {
+  --primary: var(--brand-600);
+  --primary-ink: var(--brand-700);
+  --primary-foreground: #fff;
+}
+:root.dark[data-family] {
+  --primary: #465fff;
+  --primary-hover: #3641f5;
+  --primary-ink: #c7d2ff;
+  /* F10–F13 use these aliases for text, not translucent surface tints. */
+  --brand-200: #c7d2ff;
+  --brand-300: #a9bcff;
+}
+
+/* Small interactive labels need a real hit area, not just a line of text. */
+:where(html[data-family]) button { min-width: 24px; min-height: 24px; }
+:where(html[data-family]) main :where(a[href]) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+}
+:where(html[data-family]) :where(footer, .foot, .lab-nav, .page-footer) a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+}
+:where(html[data-family]) input:is([type="checkbox"], [type="radio"]) {
+  min-width: 24px;
+  min-height: 24px;
+  flex-shrink: 0;
+}
+:where(html[data-family]) :where(.row-title, .item .title, .text-link, .faq summary) {
+  min-height: 32px;
+}
+:where(html[data-family]) :where(.help, .hint-btn) { min-width: 28px; min-height: 28px; }
+
+/* Brand ink on tinted surfaces: keep the filled-control colour separate. */
+html.dark[data-family] :is(.nav-item, .n, .nav-link)[aria-current="page"],
+html.dark[data-family] .nav a[aria-current="page"],
+html.dark[data-family] :is(.eyebrow, .page-eyebrow, .kicker, .portal-pill),
+html.dark[data-family] .avatar i,
+html.dark[data-family] :is(.verdict, .hero-verdict) strong,
+html.dark[data-family] .tab[aria-selected="true"],
+html.dark[data-family] .tab .cnt,
+html.dark[data-family] :is(.chip, .seg button)[aria-pressed="true"],
+html.dark[data-family] .toc a[aria-current="true"],
+html.dark[data-family] .guide .scale .on,
+html.dark[data-family] .help[aria-expanded="true"],
+html.dark[data-family] .steps :is(.on, .now) b,
+html.dark[data-family] .steps > .on,
+html.dark[data-family] .steps > span > b {
+  color: var(--primary-ink);
+}
+/* These are text labels, not filled buttons (the latter keep white ink). */
+html.dark[data-family] :is(.open-link, .row-action, .back, .text-link),
+html.dark[data-family="F05"] :is(.tag, .chapter .no, .chapnav a[aria-current="true"], th[aria-sort] button),
+html.dark[data-family="F05"] .rail a[aria-current="page"],
+html.dark[data-family="F06"] :is(.num, .bandhead .tag, .idx, .steps [aria-current="step"]),
+html.dark[data-family="F07"] .chip.on,
+html.dark[data-family="F08"] .chapter .no,
+html.dark[data-family="F09"] :is(.chapter-no, .tab .n) { color: var(--primary-ink); }
+/* Some F09 tabs are filled pills rather than underlined text. */
+html.dark[data-family="F09"]:is([data-version="V2"], [data-version="V5"]) .tab[aria-selected="true"] { color: #fff; }
+html[data-family="F04"] :is(.cmd .meta, .recent-item .when),
+html[data-family="F05"] :is(.tab i, .chapnav a small),
+html[data-family="F06"] .steps small { opacity: 1; }
+html[data-family="F05"] .chapter.dim { opacity: 1; }
+/* Inline accent labels in later families also need the opaque text token. */
+html.dark[data-family] [style*="color:var(--primary)"] { color: var(--primary-ink) !important; }
+
+/* The common header must shrink its breadcrumb, never its controls. */
+:where(html[data-family]) :is(.topbar, .hdr, .top-header) { min-width: 0; }
+:where(html[data-family]) :is(.top-actions, .header-actions) { flex-shrink: 0; }
+:where(html[data-family]) :is(.icon-btn, .ib, .burger, .mobile-menu-btn) { flex-shrink: 0; }
+:where(html[data-family]) .brand img { flex-shrink: 1; min-width: 0; max-width: 100%; }
+:where(html[data-family]) .brand { min-width: 0; }
+:where(html[data-family]) .brand span { flex-shrink: 0; }
+
+/* F10–F13 used skip-link, whereas base.css only styles skip. */
+:where(html[data-family]) .skip-link {
+  position: fixed;
+  left: 12px;
+  top: -100px;
+  z-index: 200;
+  padding: 10px 16px;
+  background: var(--card);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+:where(html[data-family]) .skip-link:focus { top: 12px; }
+
+/* F03 COM-02: an inline span ignores width and height. */
+html[data-family="F03"] .bar .fill { display: block; }
+html[data-family="F03"] .restored-section {
+  margin-block: 20px;
+  padding: 20px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+html[data-family="F03"] .restored-section h2 { font-size: 18px; margin-bottom: 10px; }
+html[data-family="F03"] .queue-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+html[data-family="F03"] .queue-grid article { padding: 14px; border: 1px solid var(--border); border-radius: var(--radius-md); }
+html[data-family="F03"] .queue-grid h3 { font-size: 15px; }
+html[data-family="F03"] .queue-grid p { margin-block: 8px; font-size: 13px; color: var(--muted-foreground); }
+html[data-family="F03"] .restored-section .bar { display: grid; grid-template-columns: 78px minmax(0, 1fr) auto; align-items: center; gap: 10px; padding-block: 12px; font-size: 13px; }
+html[data-family="F03"] .restored-section .track { display: block; height: 10px; border-radius: 6px; overflow: hidden; background: var(--muted); }
+html[data-family="F03"] .restored-section .fill { height: 100%; background: var(--primary); }
+html[data-family="F03"] .restored-section .why { grid-column: 2 / -1; color: var(--muted-foreground); font-size: 12px; }
+
+/* F06 V4: dimming whole, still-editable chapters destroys text contrast. */
+html[data-family="F06"] .chapter.dim { opacity: 1; }
+html[data-family="F06"] .toc a small { opacity: 1; }
+
+/* F09 V3: min-content in the rail must not widen the entire grid. */
+html[data-family="F09"] :is(.layout > *, .rail, .rail-card, .move) { min-width: 0; }
+html[data-family="F09"] .rail-card { overflow-wrap: anywhere; }
+html[data-family="F09"] .rail-card .btn { white-space: normal; }
+
+/* Native help summaries and breadcrumb links are interactive targets too. */
+:where(html[data-family]) main summary { min-width: 24px; min-height: 24px; }
+:where(html[data-family]) :is(.crumb, .breadcrumbs) a { display: inline-flex; align-items: center; min-height: 24px; }
+
+/* Lab controls remain available without displacing the client's first task. */
+html:is([data-family="F05"], [data-family="F06"]) .lab-tools { border: 1px dashed var(--border); border-radius: var(--radius-md); margin-block: 8px; max-width: 100%; }
+html:is([data-family="F05"], [data-family="F06"]) .lab-tools > summary { min-height: 40px; padding: 10px 12px; cursor: pointer; font-size: 12px; color: var(--muted-foreground); }
+html:is([data-family="F05"], [data-family="F06"]) .lab-tools > div { padding: 8px 12px; display: flex; flex-wrap: wrap; gap: 6px; }
+html[data-family="F10"] .lab-tools { border-bottom: 1px solid var(--border); background: var(--card); }
+html[data-family="F10"] .lab-tools > summary { min-height: 40px; padding: 8px 24px; font-size: 12px; color: var(--muted-foreground); cursor: pointer; }
+html[data-family="F10"] .request-title-note { font-size: 12px; overflow-wrap: anywhere; min-width: 0; }
+html[data-family="F10"] .request-title-note summary { min-height: 28px; cursor: pointer; color: var(--muted-foreground); }
+html[data-family="F10"] .request-title-note code { white-space: normal; overflow-wrap: anywhere; }
+
+/* F10 V2: distinguish the metric's label from its annotation at all widths. */
+html[data-family="F10"] .kpi-cell-top { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between; }
+/* Self-message action buttons must not wash white text out with a white tint. */
+html[data-family="F13"] .msg-card--self .msg-action-btn {
+  background: var(--brand-700);
+  color: #fff;
+  border-color: rgba(255,255,255,.6);
+}
+
+/* F19/F22 selection controls, F20 skill removal, F21 switches. */
+html[data-family="F20"] :is(.skill button, .skill-chip button, .skills button) { min-width: 28px; min-height: 28px; }
+html[data-family="F21"] [role="switch"] { min-height: 28px; min-width: 44px; }
+html[data-family="F22"] :is(.drive-3 > *, .dcanvas, .dinsp, .dtree, .d-tile, .dcard, .ucard) { min-width: 0; }
+html[data-family="F22"] :is(.d-tile, .dinsp, .dcard, .ucard) { overflow-wrap: anywhere; }
+html[data-family="F22"] :is(.dcard, .dinsp) :is(.btn, .ref, .mono) { white-space: normal; overflow-wrap: anywhere; }
+
+/* Keep wide quote matrices locally scrollable, not page-width constraints. */
+html[data-family="F11"] :is(.workspace-grid > *, .matrix-split > *, .main-stack, .section-card, .audit-panel, .doc-section) { min-width: 0; }
+html[data-family="F11"] :is(.audit-panel, .doc-section) { overflow-x: auto; }
+html[data-family="F11"] .panel-title { flex-wrap: wrap; gap: 8px; }
+html[data-family="F14"] .chip a { text-decoration: underline; text-underline-offset: 3px; }
+html[data-family="F22"] .d-tile > * { min-width: 0; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+html[data-family="F22"] .d-list .d-tile { flex-wrap: wrap; }
+
+@media (max-width: 1040px) {
+  html[data-family="F22"] .drive-3 { grid-template-columns: minmax(0, 1fr) minmax(240px, 300px); }
+}
+@media (max-width: 800px) {
+  html[data-family="F22"] .drive-3 { grid-template-columns: minmax(0, 1fr); }
+  html[data-family="F22"] .dinsp { position: static; }
+}
+@media (max-width: 640px) {
+  html[data-family] :is(.topbar, .hdr, .top-header) { gap: 6px; padding-inline: 10px; }
+  html[data-family] :is(.topbar, .hdr) > .crumb,
+  html[data-family] .top-header .header-left {
+    flex: 1 1 0;
+    min-width: 0;
+    overflow: hidden;
+  }
+  html[data-family] :is(.crumb, .breadcrumbs) { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  html[data-family] .top-header .breadcrumbs { display: none; }
+  html[data-family] :is(.top-actions, .header-actions, .hdr .right) { gap: 6px; margin-left: auto; }
+  html[data-family] :is(.icon-btn, .ib, .burger, .mobile-menu-btn) { width: 44px; min-width: 44px; height: 44px; min-height: 44px; padding: 0; }
+  html[data-family] :is(.search-trigger, .trig, .cmdk-trigger) { min-width: 44px; min-height: 44px; height: 44px; justify-content: center; padding-inline: 8px; gap: 0; }
+  html[data-family] :is(.search-trigger, .trig) :is(.txt, .t, .kbd),
+  html[data-family] .cmdk-trigger kbd { display: none; }
+  html[data-family] .cmdk-trigger { font-size: 0; }
+  html[data-family] .cmdk-trigger::before { content: "⌕"; font: 24px/1 var(--font); }
+  /* Visually compact labels still provide accessible button names. */
+  html[data-family] :is(.search-trigger .txt, .trig .t, .cmdk-trigger span, .avatar-btn > span:not(.avatar-circle)) {
+    display: block; position: absolute; width: 1px; height: 1px;
+    padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0);
+    white-space: nowrap; font-size: 12px;
+  }
+  html[data-family="F05"] .top { min-width: 0; gap: 6px; padding-inline: 10px; }
+  html[data-family="F05"] .top .crumb { flex: 1 1 0; min-width: 0; overflow: hidden; white-space: nowrap; }
+  html[data-family="F05"] .ibtn { flex: none; min-width: 44px; min-height: 44px; }
+  html[data-family="F05"] .pal-trigger { flex: none; width: 44px; min-width: 44px; min-height: 44px; font-size: 0; gap: 0; justify-content: center; padding: 0; }
+  html[data-family="F05"] .pal-trigger .kbd { display: none; }
+  html[data-family] .avatar { padding: 0; gap: 0; }
+  html[data-family] .avatar > span { display: none; }
+  html[data-family] .avatar-btn { padding: 3px; gap: 0; min-width: 38px; }
+  html[data-family] .avatar-btn > span:not(.avatar-circle) {
+    display: block; position: absolute; width: 1px; height: 1px;
+    padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap;
+  }
+  html[data-family="F03"] .queue-grid { grid-template-columns: minmax(0, 1fr); }
+  html[data-family="F03"][data-version="V5"] :is(table, tbody, tr, td) { display: block; width: 100%; min-width: 0; }
+  html[data-family="F03"][data-version="V5"] thead { display: none; }
+  html[data-family="F03"][data-version="V5"] tbody tr { padding: 12px; border-bottom: 1px solid var(--border); }
+  html[data-family="F03"][data-version="V5"] td { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; padding: 6px 0; border: 0; text-align: left; white-space: normal; }
+  html[data-family="F03"][data-version="V5"] td::before { content: attr(data-label); font-size: 11px; font-weight: 700; color: var(--muted-foreground); }
+  html[data-family="F08"] main { padding-bottom: 104px; }
+  html[data-family="F08"] .sticky-cta {
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    max-width: calc(100vw - 24px);
+    width: max-content;
+    min-height: 48px;
+    white-space: normal;
+    text-align: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  /* base.css's non-zero universal duration inadvertently animates all inherited
+     colours at every DOM level. Reduced motion must actually stop transitions. */
+  :where(html[data-family]) *,
+  :where(html[data-family]) *::before,
+  :where(html[data-family]) *::after { transition: none !important; animation-duration: .01ms !important; }
+  :where(html[data-family]) .reveal { opacity: 1; transform: none; }
+}
+
+</style>
+<!-- Unified workspace embedding -->
+<script>if(new URLSearchParams(location.search).has('workspace'))document.documentElement.classList.add('in-workspace');</script>
+<style>
+html.in-workspace nav.lab-nav,html.in-workspace aside.side,html.in-workspace aside.sidebar,html.in-workspace aside.nav{display:none!important}
+</style>
+<script>
+if(new URLSearchParams(location.search).has('workspace'))document.addEventListener('DOMContentLoaded',function(){
+ Array.prototype.forEach.call(document.querySelectorAll('aside.side, aside.sidebar, aside.nav'),function(n){
+  var p=n.parentElement;if(p&&window.getComputedStyle(p).display==='grid'){p.style.gridTemplateColumns='minmax(0,1fr)'}
+ });
+});
+</script>
+</head>
+<body>
+<svg class="sr-only" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="i-dash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+<symbol id="i-req" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h5"/></symbol>
+<symbol id="i-msg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
+<symbol id="i-invoice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></symbol>
+<symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></symbol>
+<symbol id="i-dot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21h-4v-.1A1.7 1.7 0 0 0 7 19.4l-.1.1L4.1 16.7l.1-.1A1.7 1.7 0 0 0 3 13.7H3v-4h.1A1.7 1.7 0 0 0 4.9 7l-.1-.1 2.8-2.8.1.1A1.7 1.7 0 0 0 10.6 3.1V3h4v.1A1.7 1.7 0 0 0 17.5 5l.1-.1 2.8 2.8-.1.1a1.7 1.7 0 0 0 1.2 2.9h.1v4h-.1a1.7 1.7 0 0 0-1.9 1.1z"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="page">
+ <aside class="side" id="side" aria-label="Primary navigation">
+  <a class="brand" href="index.html"><img class="logo-light" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20version%3D%221.0%22%20width%3D%221973.000000pt%22%20height%3D%22544.000000pt%22%20viewBox%3D%220%200%201973.000000%20544.000000%22%20preserveAspectRatio%3D%22xMidYMid%20meet%22%3E%0A%3Cmetadata%3E%0ACreated%20by%20potrace%201.16%2C%20written%20by%20Peter%20Selinger%202001-2019%0A%3C%2Fmetadata%3E%0A%3Cg%20transform%3D%22translate%280.000000%2C544.000000%29%20scale%280.100000%2C-0.100000%29%22%20fill%3D%22%23000000%22%20stroke%3D%22none%22%3E%0A%3Cpath%20d%3D%22M1030%205214%20c0%20-22%209%20-90%2020%20-150%2076%20-423%20317%20-748%20765%20-1031%20162%20-102%20397%20-215%20732%20-353%20529%20-218%20785%20-361%20984%20-548%20223%20-210%20310%20-380%20310%20-607%201%20-95%20-6%20-137%20-33%20-225%20-30%20-95%20-81%20-188%20-146%20-265%20-31%20-37%20-66%20-79%20-76%20-93%20l-19%20-24%2024%207%20c64%2019%20177%2069%20240%20105%20267%20157%20465%20421%20720%20962%20141%20299%20181%20369%20252%20440%2095%2094%20234%20147%20385%20148%2034%200%2062%204%2062%209%200%2018%20-66%20106%20-101%20133%20-49%2040%20-162%2078%20-229%2078%20-55%200%20-56%201%20-68%2034%20-7%2019%20-33%2058%20-59%2086%20-120%20133%20-273%20157%20-498%2075%20-121%20-44%20-196%20-63%20-257%20-67%20-27%20-2%20-48%20-5%20-48%20-8%200%20-2%2035%20-39%2077%20-82%20l77%20-77%20-37%20-53%20c-83%20-120%20-260%20-298%20-297%20-298%20-8%200%20-80%2048%20-160%20106%20-331%20241%20-468%20312%20-1180%20612%20-216%2091%20-347%20155%20-500%20243%20-123%2070%20-322%20200%20-410%20267%20-202%20152%20-386%20358%20-494%20552%20l-36%2065%200%20-41z%22%20fill%3D%22%23272A7A%22%20%2F%3E%0A%3Cpath%20d%3D%22M580%204703%20c0%20-11%207%20-60%2015%20-109%2085%20-498%20494%20-959%201080%20-1216%20167%20-74%20294%20-118%20590%20-208%20827%20-249%201084%20-366%201313%20-597%2050%20-52%2092%20-93%2092%20-91%200%2017%20-45%20159%20-65%20204%20-100%20225%20-349%20457%20-664%20618%20-132%2067%20-310%20137%20-658%20260%20-498%20175%20-743%20287%20-1002%20456%20-299%20195%20-479%20368%20-642%20614%20-37%2056%20-59%2082%20-59%2069z%22%20fill%3D%22%23272A7A%22%20%2F%3E%0A%3Cpath%20d%3D%22M310%203913%20c0%20-18%2046%20-141%2086%20-229%20107%20-235%20306%20-445%20564%20-596%20259%20-152%20575%20-257%201080%20-358%20506%20-102%20853%20-221%201015%20-350%2021%20-17%2040%20-28%2042%20-26%207%207%20-81%20136%20-141%20208%20-95%20114%20-226%20213%20-395%20298%20-168%2084%20-349%20142%20-776%20249%20-326%2082%20-575%20168%20-800%20276%20-241%20116%20-493%20312%20-642%20500%20-18%2022%20-32%2035%20-33%2028z%22%20fill%3D%22%23272A7A%22%20%2F%3E%0A%3Cpath%20d%3D%22M10960%202025%20l0%20-1085%20125%200%20125%200%200%201085%200%201085%20-125%200%20-125%200%200%20-1085z%22%20fill%3D%22%23272A7A%22%20%2F%3E%0A%3Cpath%20d%3D%22M6068%202374%20l-3%20-585%20-124%20173%20c-186%20257%20-327%20454%20-390%20539%20-31%2042%20-114%20158%20-186%20258%20l-130%20181%20-187%200%20-187%200%20-3%20-377%20-3%20-378%20-33%20-69%20c-56%20-118%20-179%20-251%20-392%20-422%20-164%20-132%20-380%20-258%20-605%20-353%20-201%20-85%20-472%20-161%20-577%20-161%20-74%200%20-27%20-17%2080%20-29%20128%20-14%20386%20-14%20523%20-1%20400%2040%20778%20169%201075%20368%20277%20187%20315%20242%20347%20512%20l12%20100%20117%20-167%20c64%20-93%20254%20-359%20421%20-593%20l303%20-425%20182%20-3%20182%20-2%200%201010%200%201010%20-210%200%20-210%200%20-2%20-586z%22%20fill%3D%22%23272A7A%22%20%2F%3E%0A%3Cpath%20d%3D%22M9849%202683%20c-1%20-104%20-1%20-191%200%20-195%200%20-5%20-44%20-8%20-99%20-8%20l-100%200%200%20-185%200%20-185%20100%200%20100%200%200%20-382%20c1%20-414%205%20-462%2054%20-561%2076%20-155%20209%20-233%20416%20-244%2058%20-3%20136%20-1%20174%205%2073%2012%20173%2056%20190%2083%206%2011%20-4%2060%20-37%20169%20-26%2084%20-48%20155%20-50%20157%20-2%202%20-28%20-8%20-58%20-22%20-104%20-48%20-217%20-25%20-255%2052%20-17%2035%20-19%2069%20-22%20391%20l-3%20352%20176%200%20175%200%200%20185%200%20185%20-175%200%20-175%200%200%20195%200%20195%20-205%200%20-205%200%20-1%20-187z%22%20fill%3D%22%23272A7A%22%20%2F%3E%0A%3Cpath%20d%3D%22M1275%202687%20c-86%20-29%20-153%20-85%20-193%20-161%20-21%20-41%20-26%20-65%20-26%20-127%20-1%20-65%203%20-84%2029%20-134%2048%20-95%20164%20-165%20271%20-165%2095%200%20207%2070%20258%20160%2028%2050%2031%2063%2031%20140%200%2073%20-4%2092%20-27%20136%20-31%2059%20-84%20109%20-144%20135%20-56%2025%20-149%2032%20-199%2016z%22%20fill%3D%22%2316B6A5%22%20%2F%3E%0A%3Cpath%20d%3D%22M7365%202519%20c-125%20-18%20-258%20-81%20-358%20-169%20-96%20-85%20-187%20-241%20-228%20-395%20-31%20-115%20-32%20-354%20-1%20-470%2038%20-141%2093%20-237%20191%20-335%20174%20-173%20351%20-238%20615%20-227%20209%209%20329%2053%20447%20165%2039%2036%2075%2074%2080%2084%208%2015%20-7%2038%20-92%20136%20-56%2064%20-106%20121%20-110%20126%20-4%204%20-31%20-11%20-60%20-34%20-107%20-85%20-212%20-118%20-340%20-107%20-81%207%20-174%2045%20-232%2096%20-36%2032%20-89%20128%20-101%20183%20l-6%2028%20512%202%20513%203%203%20100%20c2%2061%20-3%20139%20-13%20200%20-45%20266%20-168%20445%20-380%20551%20-138%2068%20-271%2087%20-440%2063z%20m244%20-363%20c69%20-35%20103%20-67%20135%20-126%2037%20-67%2059%20-149%2043%20-156%20-7%20-2%20-148%20-1%20-313%203%20l-302%208%2019%2061%20c33%20108%20105%20191%20194%20222%2017%206%2063%2011%20103%2011%2058%201%2082%20-4%20121%20-23z%22%20fill%3D%22%23272A7A%22%20%2F%3E%0A%3Cpath%20d%3D%22M8886%202519%20c-166%20-22%20-284%20-70%20-376%20-156%20-105%20-97%20-150%20-200%20-150%20-343%200%20-137%2035%20-227%20116%20-300%2087%20-78%20178%20-114%20391%20-155%20229%20-44%20303%20-84%20303%20-163%200%20-86%20-76%20-128%20-230%20-126%20-139%202%20-283%2045%20-423%20126%20-26%2015%20-51%2028%20-55%2028%20-4%200%20-16%20-24%20-26%20-52%20-10%20-29%20-39%20-102%20-64%20-162%20l-45%20-109%2029%20-25%20c46%20-38%20201%20-108%20294%20-132%20122%20-31%20353%20-39%20475%20-16%20114%2022%20235%2079%20308%20146%20179%20164%20197%20478%2037%20638%20-85%2084%20-154%20113%20-401%20167%20-204%2045%20-283%2079%20-305%20131%20-23%2054%20-3%20101%2056%20134%2059%2032%20201%2040%20303%2016%2064%20-15%20177%20-64%20239%20-103%2015%20-10%2029%20-15%2031%20-13%207%209%20127%20328%20127%20339%200%2017%20-110%2068%20-203%2095%20-140%2041%20-290%2053%20-431%2035z%22%20fill%3D%22%23272A7A%22%20%2F%3E%0A%3Cpath%20d%3D%22M12082%202509%20c-138%20-13%20-263%20-58%20-379%20-137%20-92%20-63%20-91%20-57%20-44%20-164%2060%20-135%2050%20-130%20124%20-62%20107%2097%20224%20144%20364%20144%20266%200%20401%20-139%20403%20-413%20l0%20-38%20-252%202%20c-321%202%20-407%20-12%20-532%20-85%20-63%20-37%20-141%20-127%20-168%20-194%20-19%20-49%20-23%20-75%20-23%20-182%200%20-158%2019%20-211%20107%20-306%20106%20-113%20244%20-160%20443%20-151%20181%209%20286%2054%20385%20165%20l50%2056%200%20-102%200%20-102%20121%200%20120%200%20-3%20543%20c-4%20519%20-5%20545%20-26%20620%20-83%20301%20-322%20441%20-690%20406z%20m314%20-869%20l154%200%200%20-58%20c0%20-140%20-41%20-254%20-120%20-332%20-75%20-76%20-142%20-103%20-264%20-108%20-227%20-10%20-349%2080%20-348%20256%201%20108%2052%20181%20154%20218%2053%2019%20169%2034%20227%2028%2024%20-2%20113%20-4%20197%20-4z%22%20fill%3D%22%23272A7A%22%20%2F%3E%0A%3Cpath%20d%3D%22M17074%202509%20c-297%20-35%20-532%20-257%20-611%20-576%20-25%20-103%20-22%20-333%206%20-438%2099%20-376%20401%20-591%20801%20-572%20196%2010%20319%2062%20443%20189%2042%2043%2077%2083%2077%2088%200%205%20-35%2039%20-77%2075%20l-77%2065%20-40%20-41%20c-86%20-87%20-171%20-129%20-296%20-148%20-82%20-12%20-195%20-3%20-268%2022%20-98%2034%20-196%20111%20-256%20202%20-37%2055%20-86%20186%20-86%20229%20l0%2026%20584%200%20c523%200%20584%202%20590%2016%2010%2027%207%20124%20-9%20224%20-35%20239%20-144%20421%20-323%20540%20-81%2055%20-160%2083%20-277%2099%20-84%2012%20-79%2012%20-181%200z%20m249%20-240%20c162%20-60%20254%20-186%20286%20-391%20l8%20-48%20-464%200%20-463%200%206%2028%20c57%20259%20184%20400%20389%20432%2069%2010%20181%201%20238%20-21z%22%20fill%3D%22%23272A7A%22%20%2F%3E%0A%3Cpath%20d%3D%22M13865%202496%20c-114%20-28%20-240%20-104%20-296%20-180%20l-29%20-40%200%20106%20c0%20124%208%20118%20-137%20118%20l-93%200%200%20-780%200%20-780%20120%200%20c107%200%20120%202%20121%2018%201%209%202%20215%204%20458%204%20476%208%20518%2061%20630%2038%2081%20121%20165%20196%20200%2057%2026%2073%2029%20173%2029%2098%200%20116%20-3%20165%20-26%20104%20-49%20160%20-118%20197%20-245%2015%20-51%2017%20-123%2021%20-561%20l3%20-503%20125%200%20124%200%200%20483%20c0%20523%20-6%20605%20-53%20729%20-67%20176%20-206%20306%20-367%20342%20-82%2019%20-262%2020%20-335%202z%22%20fill%3D%22%23272A7A%22%20%2F%3E%0A%3Cpath%20d%3D%22M15472%202485%20c-107%20-32%20-151%20-55%20-239%20-122%20-197%20-149%20-307%20-414%20-290%20-697%208%20-135%2036%20-236%2099%20-358%2074%20-144%20169%20-238%20311%20-308%20211%20-103%20454%20-108%20645%20-14%2086%2042%20190%20141%20239%20227%20l31%2056%20-88%2060%20c-49%2034%20-92%2061%20-97%2061%20-5%200%20-16%20-13%20-26%20-29%20-37%20-62%20-109%20-131%20-170%20-160%20-176%20-86%20-386%20-50%20-531%2089%20-77%2074%20-119%20149%20-146%20261%20-78%20329%2076%20654%20345%20723%20195%2051%20404%20-24%20502%20-180%2016%20-24%2034%20-42%2040%20-39%2020%207%20163%20129%20163%20138%200%2017%20-62%2097%20-112%20147%20-63%2062%20-142%20111%20-228%20141%20-53%2018%20-92%2023%20-215%2026%20-137%203%20-157%201%20-233%20-22z%22%20fill%3D%22%23272A7A%22%20%2F%3E%0A%3Cpath%20d%3D%22M18750%202494%20c-124%20-33%20-234%20-101%20-301%20-187%20l-39%20-49%200%20121%200%20121%20-115%200%20-115%200%200%20-780%200%20-780%20125%200%20125%200%200%20383%20c0%20530%2013%20624%20102%20758%2078%20117%20186%20177%20336%20186%20l82%206%200%20118%200%20119%20-72%20-1%20c-40%200%20-98%20-7%20-128%20-15z%22%20fill%3D%22%2316B6A5%22%20%2F%3E%0A%3Cpath%20d%3D%22M820%202214%20c0%20-28%2056%20-212%2095%20-312%20186%20-474%20488%20-843%20930%20-1134%20286%20-189%20613%20-318%20975%20-384%20121%20-22%20542%20-26%20665%20-6%20563%2093%201113%20388%201472%20791%20139%20156%20335%20432%20319%20449%20-4%203%20-21%20-8%20-39%20-25%20-60%20-57%20-222%20-177%20-332%20-247%20-198%20-125%20-416%20-219%20-650%20-279%20-243%20-62%20-333%20-72%20-660%20-72%20-314%201%20-397%209%20-675%2066%20-421%2085%20-840%20237%20-1156%20419%20-306%20176%20-560%20367%20-796%20599%20-82%2079%20-148%20140%20-148%20135z%20m1103%20-1120%20c268%20-152%20640%20-284%201022%20-365%20l90%20-19%20-145%204%20c-233%208%20-478%2062%20-674%20151%20-119%2053%20-312%20179%20-443%20289%20-120%2099%20-129%20114%20-31%2050%2046%20-31%20127%20-80%20181%20-110z%22%20fill%3D%22%23272A7A%22%20%2F%3E%0A%3Cpath%20d%3D%22M4633%202142%20c-155%20-124%20-549%20-308%20-844%20-393%20-304%20-87%20-711%20-138%20-1004%20-126%20-446%2020%20-1008%20144%20-1404%20311%20-47%2020%20-86%2034%20-88%2032%20-4%20-4%20182%20-143%20272%20-203%20269%20-180%20605%20-342%20845%20-407%20497%20-135%20982%20-84%201475%20153%20270%20130%20500%20309%20714%20556%20124%20143%20128%20152%2034%2077z%22%20fill%3D%22%23272A7A%22%20%2F%3E%0A%3Cpath%20d%3D%22M18839%201395%20c-147%20-47%20-217%20-219%20-143%20-354%2061%20-113%20181%20-158%20306%20-115%20198%2067%20213%20356%2025%20449%20-66%2032%20-129%2039%20-188%2020z%22%20fill%3D%22%2316B6A5%22%20%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E" alt="" width="100" height="28"><img class="logo-dark" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20version%3D%221.0%22%20width%3D%221973.000000pt%22%20height%3D%22544.000000pt%22%20viewBox%3D%220%200%201973.000000%20544.000000%22%20preserveAspectRatio%3D%22xMidYMid%20meet%22%3E%0A%3Cmetadata%3E%0ACreated%20by%20potrace%201.16%2C%20written%20by%20Peter%20Selinger%202001-2019%0A%3C%2Fmetadata%3E%0A%3Cg%20transform%3D%22translate%280.000000%2C544.000000%29%20scale%280.100000%2C-0.100000%29%22%20fill%3D%22%23000000%22%20stroke%3D%22none%22%3E%0A%3Cpath%20d%3D%22M1030%205214%20c0%20-22%209%20-90%2020%20-150%2076%20-423%20317%20-748%20765%20-1031%20162%20-102%20397%20-215%20732%20-353%20529%20-218%20785%20-361%20984%20-548%20223%20-210%20310%20-380%20310%20-607%201%20-95%20-6%20-137%20-33%20-225%20-30%20-95%20-81%20-188%20-146%20-265%20-31%20-37%20-66%20-79%20-76%20-93%20l-19%20-24%2024%207%20c64%2019%20177%2069%20240%20105%20267%20157%20465%20421%20720%20962%20141%20299%20181%20369%20252%20440%2095%2094%20234%20147%20385%20148%2034%200%2062%204%2062%209%200%2018%20-66%20106%20-101%20133%20-49%2040%20-162%2078%20-229%2078%20-55%200%20-56%201%20-68%2034%20-7%2019%20-33%2058%20-59%2086%20-120%20133%20-273%20157%20-498%2075%20-121%20-44%20-196%20-63%20-257%20-67%20-27%20-2%20-48%20-5%20-48%20-8%200%20-2%2035%20-39%2077%20-82%20l77%20-77%20-37%20-53%20c-83%20-120%20-260%20-298%20-297%20-298%20-8%200%20-80%2048%20-160%20106%20-331%20241%20-468%20312%20-1180%20612%20-216%2091%20-347%20155%20-500%20243%20-123%2070%20-322%20200%20-410%20267%20-202%20152%20-386%20358%20-494%20552%20l-36%2065%200%20-41z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3Cpath%20d%3D%22M580%204703%20c0%20-11%207%20-60%2015%20-109%2085%20-498%20494%20-959%201080%20-1216%20167%20-74%20294%20-118%20590%20-208%20827%20-249%201084%20-366%201313%20-597%2050%20-52%2092%20-93%2092%20-91%200%2017%20-45%20159%20-65%20204%20-100%20225%20-349%20457%20-664%20618%20-132%2067%20-310%20137%20-658%20260%20-498%20175%20-743%20287%20-1002%20456%20-299%20195%20-479%20368%20-642%20614%20-37%2056%20-59%2082%20-59%2069z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3Cpath%20d%3D%22M310%203913%20c0%20-18%2046%20-141%2086%20-229%20107%20-235%20306%20-445%20564%20-596%20259%20-152%20575%20-257%201080%20-358%20506%20-102%20853%20-221%201015%20-350%2021%20-17%2040%20-28%2042%20-26%207%207%20-81%20136%20-141%20208%20-95%20114%20-226%20213%20-395%20298%20-168%2084%20-349%20142%20-776%20249%20-326%2082%20-575%20168%20-800%20276%20-241%20116%20-493%20312%20-642%20500%20-18%2022%20-32%2035%20-33%2028z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3Cpath%20d%3D%22M10960%202025%20l0%20-1085%20125%200%20125%200%200%201085%200%201085%20-125%200%20-125%200%200%20-1085z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3Cpath%20d%3D%22M6068%202374%20l-3%20-585%20-124%20173%20c-186%20257%20-327%20454%20-390%20539%20-31%2042%20-114%20158%20-186%20258%20l-130%20181%20-187%200%20-187%200%20-3%20-377%20-3%20-378%20-33%20-69%20c-56%20-118%20-179%20-251%20-392%20-422%20-164%20-132%20-380%20-258%20-605%20-353%20-201%20-85%20-472%20-161%20-577%20-161%20-74%200%20-27%20-17%2080%20-29%20128%20-14%20386%20-14%20523%20-1%20400%2040%20778%20169%201075%20368%20277%20187%20315%20242%20347%20512%20l12%20100%20117%20-167%20c64%20-93%20254%20-359%20421%20-593%20l303%20-425%20182%20-3%20182%20-2%200%201010%200%201010%20-210%200%20-210%200%20-2%20-586z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3Cpath%20d%3D%22M9849%202683%20c-1%20-104%20-1%20-191%200%20-195%200%20-5%20-44%20-8%20-99%20-8%20l-100%200%200%20-185%200%20-185%20100%200%20100%200%200%20-382%20c1%20-414%205%20-462%2054%20-561%2076%20-155%20209%20-233%20416%20-244%2058%20-3%20136%20-1%20174%205%2073%2012%20173%2056%20190%2083%206%2011%20-4%2060%20-37%20169%20-26%2084%20-48%20155%20-50%20157%20-2%202%20-28%20-8%20-58%20-22%20-104%20-48%20-217%20-25%20-255%2052%20-17%2035%20-19%2069%20-22%20391%20l-3%20352%20176%200%20175%200%200%20185%200%20185%20-175%200%20-175%200%200%20195%200%20195%20-205%200%20-205%200%20-1%20-187z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3Cpath%20d%3D%22M1275%202687%20c-86%20-29%20-153%20-85%20-193%20-161%20-21%20-41%20-26%20-65%20-26%20-127%20-1%20-65%203%20-84%2029%20-134%2048%20-95%20164%20-165%20271%20-165%2095%200%20207%2070%20258%20160%2028%2050%2031%2063%2031%20140%200%2073%20-4%2092%20-27%20136%20-31%2059%20-84%20109%20-144%20135%20-56%2025%20-149%2032%20-199%2016z%22%20fill%3D%22%2316B6A5%22%20%2F%3E%0A%3Cpath%20d%3D%22M7365%202519%20c-125%20-18%20-258%20-81%20-358%20-169%20-96%20-85%20-187%20-241%20-228%20-395%20-31%20-115%20-32%20-354%20-1%20-470%2038%20-141%2093%20-237%20191%20-335%20174%20-173%20351%20-238%20615%20-227%20209%209%20329%2053%20447%20165%2039%2036%2075%2074%2080%2084%208%2015%20-7%2038%20-92%20136%20-56%2064%20-106%20121%20-110%20126%20-4%204%20-31%20-11%20-60%20-34%20-107%20-85%20-212%20-118%20-340%20-107%20-81%207%20-174%2045%20-232%2096%20-36%2032%20-89%20128%20-101%20183%20l-6%2028%20512%202%20513%203%203%20100%20c2%2061%20-3%20139%20-13%20200%20-45%20266%20-168%20445%20-380%20551%20-138%2068%20-271%2087%20-440%2063z%20m244%20-363%20c69%20-35%20103%20-67%20135%20-126%2037%20-67%2059%20-149%2043%20-156%20-7%20-2%20-148%20-1%20-313%203%20l-302%208%2019%2061%20c33%20108%20105%20191%20194%20222%2017%206%2063%2011%20103%2011%2058%201%2082%20-4%20121%20-23z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3Cpath%20d%3D%22M8886%202519%20c-166%20-22%20-284%20-70%20-376%20-156%20-105%20-97%20-150%20-200%20-150%20-343%200%20-137%2035%20-227%20116%20-300%2087%20-78%20178%20-114%20391%20-155%20229%20-44%20303%20-84%20303%20-163%200%20-86%20-76%20-128%20-230%20-126%20-139%202%20-283%2045%20-423%20126%20-26%2015%20-51%2028%20-55%2028%20-4%200%20-16%20-24%20-26%20-52%20-10%20-29%20-39%20-102%20-64%20-162%20l-45%20-109%2029%20-25%20c46%20-38%20201%20-108%20294%20-132%20122%20-31%20353%20-39%20475%20-16%20114%2022%20235%2079%20308%20146%20179%20164%20197%20478%2037%20638%20-85%2084%20-154%20113%20-401%20167%20-204%2045%20-283%2079%20-305%20131%20-23%2054%20-3%20101%2056%20134%2059%2032%20201%2040%20303%2016%2064%20-15%20177%20-64%20239%20-103%2015%20-10%2029%20-15%2031%20-13%207%209%20127%20328%20127%20339%200%2017%20-110%2068%20-203%2095%20-140%2041%20-290%2053%20-431%2035z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3Cpath%20d%3D%22M12082%202509%20c-138%20-13%20-263%20-58%20-379%20-137%20-92%20-63%20-91%20-57%20-44%20-164%2060%20-135%2050%20-130%20124%20-62%20107%2097%20224%20144%20364%20144%20266%200%20401%20-139%20403%20-413%20l0%20-38%20-252%202%20c-321%202%20-407%20-12%20-532%20-85%20-63%20-37%20-141%20-127%20-168%20-194%20-19%20-49%20-23%20-75%20-23%20-182%200%20-158%2019%20-211%20107%20-306%20106%20-113%20244%20-160%20443%20-151%20181%209%20286%2054%20385%20165%20l50%2056%200%20-102%200%20-102%20121%200%20120%200%20-3%20543%20c-4%20519%20-5%20545%20-26%20620%20-83%20301%20-322%20441%20-690%20406z%20m314%20-869%20l154%200%200%20-58%20c0%20-140%20-41%20-254%20-120%20-332%20-75%20-76%20-142%20-103%20-264%20-108%20-227%20-10%20-349%2080%20-348%20256%201%20108%2052%20181%20154%20218%2053%2019%20169%2034%20227%2028%2024%20-2%20113%20-4%20197%20-4z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3Cpath%20d%3D%22M17074%202509%20c-297%20-35%20-532%20-257%20-611%20-576%20-25%20-103%20-22%20-333%206%20-438%2099%20-376%20401%20-591%20801%20-572%20196%2010%20319%2062%20443%20189%2042%2043%2077%2083%2077%2088%200%205%20-35%2039%20-77%2075%20l-77%2065%20-40%20-41%20c-86%20-87%20-171%20-129%20-296%20-148%20-82%20-12%20-195%20-3%20-268%2022%20-98%2034%20-196%20111%20-256%20202%20-37%2055%20-86%20186%20-86%20229%20l0%2026%20584%200%20c523%200%20584%202%20590%2016%2010%2027%207%20124%20-9%20224%20-35%20239%20-144%20421%20-323%20540%20-81%2055%20-160%2083%20-277%2099%20-84%2012%20-79%2012%20-181%200z%20m249%20-240%20c162%20-60%20254%20-186%20286%20-391%20l8%20-48%20-464%200%20-463%200%206%2028%20c57%20259%20184%20400%20389%20432%2069%2010%20181%201%20238%20-21z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3Cpath%20d%3D%22M13865%202496%20c-114%20-28%20-240%20-104%20-296%20-180%20l-29%20-40%200%20106%20c0%20124%208%20118%20-137%20118%20l-93%200%200%20-780%200%20-780%20120%200%20c107%200%20120%202%20121%2018%201%209%202%20215%204%20458%204%20476%208%20518%2061%20630%2038%2081%20121%20165%20196%20200%2057%2026%2073%2029%20173%2029%2098%200%20116%20-3%20165%20-26%20104%20-49%20160%20-118%20197%20-245%2015%20-51%2017%20-123%2021%20-561%20l3%20-503%20125%200%20124%200%200%20483%20c0%20523%20-6%20605%20-53%20729%20-67%20176%20-206%20306%20-367%20342%20-82%2019%20-262%2020%20-335%202z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3Cpath%20d%3D%22M15472%202485%20c-107%20-32%20-151%20-55%20-239%20-122%20-197%20-149%20-307%20-414%20-290%20-697%208%20-135%2036%20-236%2099%20-358%2074%20-144%20169%20-238%20311%20-308%20211%20-103%20454%20-108%20645%20-14%2086%2042%20190%20141%20239%20227%20l31%2056%20-88%2060%20c-49%2034%20-92%2061%20-97%2061%20-5%200%20-16%20-13%20-26%20-29%20-37%20-62%20-109%20-131%20-170%20-160%20-176%20-86%20-386%20-50%20-531%2089%20-77%2074%20-119%20149%20-146%20261%20-78%20329%2076%20654%20345%20723%20195%2051%20404%20-24%20502%20-180%2016%20-24%2034%20-42%2040%20-39%2020%207%20163%20129%20163%20138%200%2017%20-62%2097%20-112%20147%20-63%2062%20-142%20111%20-228%20141%20-53%2018%20-92%2023%20-215%2026%20-137%203%20-157%201%20-233%20-22z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3Cpath%20d%3D%22M18750%202494%20c-124%20-33%20-234%20-101%20-301%20-187%20l-39%20-49%200%20121%200%20121%20-115%200%20-115%200%200%20-780%200%20-780%20125%200%20125%200%200%20383%20c0%20530%2013%20624%20102%20758%2078%20117%20186%20177%20336%20186%20l82%206%200%20118%200%20119%20-72%20-1%20c-40%200%20-98%20-7%20-128%20-15z%22%20fill%3D%22%2316B6A5%22%20%2F%3E%0A%3Cpath%20d%3D%22M820%202214%20c0%20-28%2056%20-212%2095%20-312%20186%20-474%20488%20-843%20930%20-1134%20286%20-189%20613%20-318%20975%20-384%20121%20-22%20542%20-26%20665%20-6%20563%2093%201113%20388%201472%20791%20139%20156%20335%20432%20319%20449%20-4%203%20-21%20-8%20-39%20-25%20-60%20-57%20-222%20-177%20-332%20-247%20-198%20-125%20-416%20-219%20-650%20-279%20-243%20-62%20-333%20-72%20-660%20-72%20-314%201%20-397%209%20-675%2066%20-421%2085%20-840%20237%20-1156%20419%20-306%20176%20-560%20367%20-796%20599%20-82%2079%20-148%20140%20-148%20135z%20m1103%20-1120%20c268%20-152%20640%20-284%201022%20-365%20l90%20-19%20-145%204%20c-233%208%20-478%2062%20-674%20151%20-119%2053%20-312%20179%20-443%20289%20-120%2099%20-129%20114%20-31%2050%2046%20-31%20127%20-80%20181%20-110z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3Cpath%20d%3D%22M4633%202142%20c-155%20-124%20-549%20-308%20-844%20-393%20-304%20-87%20-711%20-138%20-1004%20-126%20-446%2020%20-1008%20144%20-1404%20311%20-47%2020%20-86%2034%20-88%2032%20-4%20-4%20182%20-143%20272%20-203%20269%20-180%20605%20-342%20845%20-407%20497%20-135%20982%20-84%201475%20153%20270%20130%20500%20309%20714%20556%20124%20143%20128%20152%2034%2077z%22%20fill%3D%22%23FFFFFF%22%20%2F%3E%0A%3Cpath%20d%3D%22M18839%201395%20c-147%20-47%20-217%20-219%20-143%20-354%2061%20-113%20181%20-158%20306%20-115%20198%2067%20213%20356%2025%20449%20-66%2032%20-129%2039%20-188%2020z%22%20fill%3D%22%2316B6A5%22%20%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E" alt="" width="100" height="28"><span>Nestlancer</span></a>
+  <nav aria-label="Main"><div class="nav-group"><h2>Main</h2>
+   <button class="nav-item" data-demo="/dashboard"><svg class="ico"><use href="#i-dash"/></svg><span>Dashboard</span></button>
+   <a class="nav-item" href="F05-requests-work-hub__V3.html"><svg class="ico"><use href="#i-req"/></svg><span>Requests</span></a>
+   <a class="nav-item" aria-current="page" href="F08-projects-list__V3.html"><svg class="ico"><use href="#i-folder"/></svg><span>Projects</span></a>
+   <button class="nav-item" data-demo="/quotes"><svg class="ico"><use href="#i-quote"/></svg><span>Quotes</span></button>
+   <button class="nav-item" data-demo="/messages"><svg class="ico"><use href="#i-msg"/></svg><span>Messages</span></button>
+   <button class="nav-item" data-demo="/payments"><svg class="ico"><use href="#i-card"/></svg><span>Billing</span></button>
+   <button class="nav-item" data-demo="/invoices"><svg class="ico"><use href="#i-invoice"/></svg><span>Invoices</span></button>
+   <button class="nav-item" data-demo="/notifications"><svg class="ico"><use href="#i-bell"/></svg><span>Notifications</span></button></div>
+  <div class="nav-group"><h2>Explore</h2><button class="nav-item" id="exploreBtn" aria-expanded="false" aria-controls="exploreList"><svg class="ico"><use href="#i-globe"/></svg><span>Explore</span></button><div class="explore-list" id="exploreList" hidden><button class="nav-item" data-demo="/blog"><span>Blog</span></button><button class="nav-item" data-demo="/portfolio"><span>Portfolio</span></button></div></div>
+  <div class="nav-group"><h2>Account</h2><button class="nav-item" data-demo="/profile"><svg class="ico"><use href="#i-user"/></svg><span>Profile</span></button><button class="nav-item" data-demo="/settings/account"><svg class="ico"><use href="#i-settings"/></svg><span>Settings</span></button></div></nav>
+  <div class="side-foot">F09 · V3 Your Moves<br>“Awaiting you”, reused here</div>
+ </aside>
+ <div class="frame">
+  <header class="topbar"><button class="icon-btn" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false"><svg class="ico"><use href="#i-menu"/></svg></button>
+   <div class="crumb"><span>Dashboard</span><svg class="ico" style="width:14px;height:14px"><use href="#i-chev"/></svg><strong>Projects</strong></div>
+   <div class="top-actions"><button class="icon-btn" id="themeBtn" aria-label="Switch to dark mode" aria-pressed="false"><svg class="ico"><use href="#i-moon"/></svg></button>
+   <button class="icon-btn" data-demo="/notifications" aria-label="6 unread notifications"><svg class="ico"><use href="#i-bell"/></svg><span class="badge-count">6</span></button>
+   <span class="avatar"><i>AM</i><span>Arjun Mehta</span></span></div></header>
+  <main id="main">
+   <div class="banner" id="sysBanner" role="status" hidden><svg class="ico"><use href="#i-alert"/></svg><span><strong>Project data is temporarily unavailable — retrying.</strong> 502 degraded state (A13).</span><button id="bannerRetry">Retry now</button></div>
+   <div style="display:flex;gap:10px;align-items:center"><a class="back" href="F08-projects-list__V3.html">← All projects</a><span style="flex:1"></span><details class="lab-states"><summary>Lab states ▾</summary><div class="state-btns"><button data-state="populated">Populated</button><button data-state="loading">Loading skeleton</button><button data-state="error">502 error (A13)</button></div></details></div>
+   <div id="state-populated">
+   <p class="eyebrow">Project · Whose move is it?</p>
+   <h1>Khandesh Spice D2C E-Commerce Store</h1>
+   <p class="desc">Direct-to-consumer storefront for authentic Khandesh spices with subscription boxes, Razorpay checkout, and Delhivery shipping integration.</p>
+   <p class="verdict"><strong>57% complete — and right now, the ball is with your delivery team.</strong> Milestone 1 (₹30,000.00) is approved, Milestone 2 is being built, and no approval or payment waits on you. The rail on this page always tells you whose move is next.</p>
+   <div class="layout">
+    <div class="col-main">
+     <div class="tabs" role="tablist" aria-label="Project sections" id="tablist">
+      <button class="tab" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" data-tab="overview">Overview</button>
+      <button class="tab" role="tab" id="tab-progress" aria-controls="panel-progress" aria-selected="false" tabindex="-1" data-tab="progress">Progress</button>
+      <button class="tab" role="tab" id="tab-milestones" aria-controls="panel-milestones" aria-selected="false" tabindex="-1" data-tab="milestones">Milestones</button>
+      <button class="tab" role="tab" id="tab-deliverables" aria-controls="panel-deliverables" aria-selected="false" tabindex="-1" data-tab="deliverables">Deliverables</button>
+      <button class="tab" role="tab" id="tab-messages" aria-controls="panel-messages" aria-selected="false" tabindex="-1" data-tab="messages">Messages</button>
+      <button class="tab" role="tab" id="tab-files" aria-controls="panel-files" aria-selected="false" tabindex="-1" data-tab="files">Files</button>
+     </div>
+     <section role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+      <div class="card"><h2>Project status</h2><p class="sub">Overall contract status, milestone delivery, and file reviews are tracked separately.</p>
+       <p style="margin-top:14px"><span class="badge"><svg class="ico"><use href="#i-dot"/></svg>Project · In progress</span> <span class="badge ok"><svg class="ico"><use href="#i-check"/></svg>Milestones · 1/2 approved</span> <span class="badge">Deliverables · 0/0 approved</span></p>
+       <div class="bar" role="progressbar" aria-valuenow="57" aria-valuemin="0" aria-valuemax="100" aria-label="Overall progress 57 percent" style="margin-top:16px"><i></i></div><p class="mono" style="margin-top:8px">Overall progress 57% · In progress 57% complete · Next: Razorpay Checkout &amp; Delhivery Integration</p>
+       <p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn" data-goto-tab="messages">Message</button><button class="btn btn-primary" data-goto-tab="milestones">View milestones</button></p></div>
+      <div class="card"><h2>Daily progress</h2><p class="sub">Team updates — End-of-day work logs and delivery notes from your team.</p><div class="empty-note" style="margin-top:12px"><strong>No progress entries yet</strong>Your team will post daily updates here as work continues.</div><p class="sub">Latest progress: No progress entries yet. · Recent updates: No recent progress entries.</p></div>
+      <div class="card"><h2>Submit feedback</h2><p class="sub">Share notes with your delivery team.</p><form id="feedbackForm" novalidate><label class="field-lab" for="feedbackText">Your feedback</label><textarea id="feedbackText" placeholder="Share your feedback…"></textarea><p class="err" id="feedbackErr" hidden>Please write your feedback first.</p><p style="margin-top:12px"><button class="btn btn-primary" type="submit">Submit feedback</button></p><p class="help-text">POST /projects/{id}/feedback · offline only.</p></form></div>
+     </section>
+     <section role="tabpanel" id="panel-progress" aria-labelledby="tab-progress" tabindex="0" hidden>
+      <div class="card"><h2>Daily progress</h2><p class="sub">End-of-day updates from your delivery team, grouped by date.</p><div class="empty-note" style="margin-top:12px"><strong>No progress entries yet</strong>Your team will post daily updates here as work continues.</div>
+       <h3 style="margin-top:18px">Activity digest <span class="demo-tag">A15</span></h3><ul class="feed"><li><strong>Started</strong> 10/5/2026 · <span class="when">Projects list</span></li><li><strong>Wireframes uploaded</strong> by Riya Kapoor · <span class="when">Monday, Oct 5, 3:46 AM</span></li><li><strong>Milestone 1 approved</strong> · ₹30,000.00 · <span class="when">date not in capture</span></li><li><strong>Milestone 2 in progress</strong> · due Oct 30, 2026 · <span class="when">current</span></li></ul></div>
+      <div class="card"><h2>Request changes</h2><p class="sub">Ask your team to adjust scope or delivery based on recent progress.</p><form id="changesForm" novalidate><label class="field-lab" for="changesText">Request changes</label><textarea id="changesText" placeholder="Describe what should change…"></textarea><p class="err" id="changesErr" hidden>Please describe the change.</p><p style="margin-top:12px"><button class="btn btn-primary" type="submit">Send request</button></p></form></div>
+     </section>
+     <section role="tabpanel" id="panel-milestones" aria-labelledby="tab-milestones" tabindex="0" hidden>
+      <div class="card"><h2>Milestones — dual Delivery/Payment status</h2>
+       <article class="mstone"><h3>1 · Storefront MVP &amp; Catalog</h3><p class="mono">₹30,000.00 · Due Oct 15, 2026</p><p style="margin-top:10px"><span class="badge ok"><svg class="ico"><use href="#i-check"/></svg>Delivery Approved</span> <span class="badge warn"><svg class="ico"><use href="#i-lock"/></svg>Payment Not due yet</span></p></article>
+       <article class="mstone"><h3>2 · Razorpay Checkout &amp; Delhivery Integration</h3><p class="mono">₹30,000.00 · Due Oct 30, 2026</p><p style="margin-top:10px"><span class="badge"><svg class="ico"><use href="#i-clock"/></svg>Delivery Work in progress</span> <span class="badge warn"><svg class="ico"><use href="#i-lock"/></svg>Payment Not due yet</span></p></article>
+       <div class="why"><svg class="ico"><use href="#i-lock"/></svg><span><strong>Why is this locked? (C19)</strong> Complete the current milestone (payment or delivery review) before moving to later milestones. Your approval of Milestone 2 delivery is what unlocks its payment.</span></div>
+       <h3 style="margin-top:18px">Expectation log <span class="demo-tag">A14</span></h3><table aria-label="Expectation log"><thead><tr><th>Promised</th><th>Delivered</th></tr></thead><tbody><tr><td>Storefront MVP · Oct 15 · ₹30,000.00</td><td>Approved</td></tr><tr><td>Checkout &amp; Delhivery · Oct 30 · ₹30,000.00</td><td>Work in progress</td></tr></tbody></table></div>
+     </section>
+     <section role="tabpanel" id="panel-deliverables" aria-labelledby="tab-deliverables" tabindex="0" hidden>
+      <div class="card"><h2>Deliverables · 0/0 approved</h2><div class="empty-note" style="margin-top:12px"><strong>No deliverables yet</strong>Files and assets from your team will appear here when uploaded.</div>
+       <h3 style="margin-top:18px">Review with a real “no” path <span class="demo-tag">A4</span></h3><p class="sub">Pattern exercised on the captured wireframes file (account is 0/0).</p>
+       <div class="file-card"><span class="badge warn" id="reviewStatus"><svg class="ico"><use href="#i-clock"/></svg>Ready for review (demo)</span><strong style="word-break:break-all">…milestone-1-wireframes.pdf</strong><button class="btn" id="previewBtn2" type="button">Preview</button></div>
+       <form id="reviewForm" novalidate><label class="field-lab" for="reviewReason">Reason to request revision</label><textarea id="reviewReason" placeholder="Required for request-revision…"></textarea><p class="err" id="reviewErr" hidden>A reason is required.</p><p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="btn btn-primary" type="button" id="approveBtn">Approve</button><button class="btn btn-danger" type="submit">Request revision</button></p><p class="help-text">POST /deliverables/{id}/approve · /reject.</p></form></div>
+     </section>
+     <section role="tabpanel" id="panel-messages" aria-labelledby="tab-messages" tabindex="0" hidden>
+      <div class="card"><h2>Project messages</h2><p class="sub">Chat with Riya Kapoor about this project. · Monday, Oct 5</p>
+       <p style="margin-top:10px"><button class="btn" id="markReadBtn" type="button">Mark read</button></p><label class="field-lab" for="msgSearch">Search in conversation</label><input type="search" id="msgSearch" placeholder="Search…"><p class="help-text" id="msgCount">3 messages</p>
+       <div id="thread">
+        <div class="msg"><span class="ava">RK</span><div class="bubble"><div class="who">Riya Kapoor</div><p>Arjun ji — Milestone 1 wireframes uploaded. Checkout shows UPI, cards, and COD under ₹2,000.</p><div class="act"><span>Oct 5 3:46 AM</span><span>Reply</span><span>Pin</span><span>Flag</span></div></div></div>
+        <div class="msg you"><span class="ava">Y</span><div class="bubble"><p>Looks good. For milestone 2, please prioritise Razorpay UPI and COD before wishlist — Navratri orders start mid-September.</p><div class="act"><span>Oct 5 3:46 AM ✓</span><span>Reply</span><span>Pin</span><span>Edit</span><span>Delete</span></div></div></div>
+        <div class="msg"><span class="ava">RK</span><div class="bubble"><div class="who">Riya Kapoor</div><p>Noted — checkout and Shiprocket integration are first in the sprint backlog. Hindi product descriptions will follow in parallel.</p><div class="act"><span>Oct 5 3:46 AM</span><span>Reply</span><span>Pin</span><span>Flag</span></div></div></div>
+       </div>
+       <form id="composerForm" style="display:flex;gap:10px;margin-top:16px"><label class="sr-only" for="composerText">Message</label><textarea id="composerText" placeholder="Write a message…" style="min-height:48px"></textarea><button class="btn btn-primary" type="submit">Send</button></form></div>
+     </section>
+     <section role="tabpanel" id="panel-files" aria-labelledby="tab-files" tabindex="0" hidden>
+      <div class="card"><h2>Files</h2><div class="file-card"><svg class="ico" style="width:26px;height:26px;color:var(--primary)"><use href="#i-file"/></svg><div style="flex:1;min-width:200px"><strong style="word-break:break-all">arjun-mehta-e-commerce-platform-milestone-1-wireframes.pdf</strong><p class="sub">Media library · 20.3 KB</p></div><button class="btn btn-primary" id="previewBtn" type="button">Preview</button><button class="btn" data-demo-file type="button">Download</button></div><p class="help-text">C13: preview renders real content (lab rendering labelled; original PDF not in repo).</p></div>
+     </section>
+    </div>
+    <aside class="rail" aria-label="Your moves and unlock explainer">
+     <div class="rail-card"><h2>Awaiting you — your moves</h2>
+      <div class="move you"><strong>✓ Nothing waits on you today</strong><p>No payment is due and no deliverable awaits review (0/0). When Milestone 2 delivery lands, your approval will appear here first.</p></div>
+      <div class="move"><strong>Team’s move: finish Milestone 2</strong><p>Razorpay Checkout &amp; Delhivery Integration · ₹30,000.00 · due Oct 30, 2026 · work in progress.</p></div>
+      <div class="move"><strong><svg class="ico" style="width:13px;height:13px;vertical-align:-2px"><use href="#i-lock"/></svg> What unlocks payment?</strong><p>Your approval of Milestone 2 delivery releases its instalment. Milestone 1’s payment becomes due when the team schedules the instalment.</p><p style="margin-top:10px"><button class="btn btn-primary btn-block" data-goto-tab="milestones">Unlock me — go to milestones</button></p></div>
+     </div>
+     <div class="rail-card"><h2>Ask about this project <span class="demo-tag">Demo</span></h2><p>Sample answers based on this project summary. No external service is contacted.</p>
+      <p style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px"><button class="chip" data-ai="next">What’s next?</button><button class="chip" data-ai="pay">Payment due?</button><button class="chip" data-ai="approved">Approved?</button></p>
+      <div class="ai-a" id="aiAnswer" aria-live="polite">Pick a question.</div></div>
+     <div class="rail-card"><h2>Help &amp; FAQ — this project</h2>
+      <details class="faq"><summary>Why “Not due yet”?</summary><p>Payment is gated behind delivery approval — see the unlock card above.</p></details>
+      <details class="faq"><summary>Request changes?</summary><p>Progress tab → Request changes. Maps to the project revision endpoint.</p></details>
+      <details class="faq"><summary>Where’s the wireframes file?</summary><p>Files tab · 20.3 KB PDF · Preview works (C13).</p></details>
+      <p style="margin-top:10px"><span class="money">₹30,000<small>.00</small></span><br><span class="mono">per milestone · none due yet</span></p></div>
+    </aside>
+   </div>
+   </div>
+   <div id="state-loading" hidden><div class="card" aria-hidden="true"><div class="sk" style="width:55%"></div><div class="sk"></div><div class="sk" style="height:110px"></div></div><p class="sr-only" role="status">Loading project…</p></div>
+   <div id="state-error" hidden><div class="state-box"><h2>Something went wrong</h2><p>Network Error — project failed to load (502). Try again or contact support.</p><div class="state-actions"><button class="btn btn-primary" id="retryBtn"><svg class="ico"><use href="#i-refresh"/></svg>Try again</button><button class="btn" data-demo="/messages">Contact support</button></div></div></div>
+   <nav class="lab-nav"><a href="index.html">← Gallery</a><span>F09 · V3 Your Moves</span><span class="sp"></span><a href="F09-project-details__V3.html">← Prev: V2</a><a href="F09-project-details__V3.html">Next: V4 One Story →</a></nav>
+  </main>
+  <footer>© 2026 Nestlancer · F09 V3 · Honest queue: nothing due — and it says so</footer>
+ </div>
+</div>
+<dialog id="previewDialog" aria-labelledby="previewTitle">
+ <div class="dlg-head"><h2 id="previewTitle">arjun-mehta-e-commerce-platform-milestone-1-wireframes.pdf</h2><span style="flex:1"></span><button class="btn" data-demo-file type="button">Open</button><button class="btn" id="previewClose" type="button">Close</button></div>
+ <div class="dlg-body"><p class="sub" style="margin-bottom:12px">Page 1 lab rendering (original PDF not in repo) — never blank.</p>
+ <svg class="wire" viewBox="0 0 720 380" role="img" aria-label="Wireframe preview sketch"><rect x="24" y="24" width="672" height="332" rx="12" fill="none" stroke="currentColor" stroke-width="2"/><rect x="48" y="48" width="624" height="42" rx="8" fill="none" stroke="currentColor" stroke-width="2"/><text x="66" y="75" font-size="15" fill="currentColor">Storefront · Catalog · Checkout (UPI / Cards / COD)</text><rect x="48" y="108" width="300" height="110" rx="8" fill="none" stroke="currentColor" stroke-width="2"/><text x="66" y="140" font-size="13" fill="currentColor">Product grid — Khandesh spices</text><rect x="372" y="108" width="300" height="110" rx="8" fill="none" stroke="currentColor" stroke-width="2"/><text x="390" y="140" font-size="13" fill="currentColor">Subscription boxes</text><text x="48" y="256" font-size="13" fill="currentColor">Milestone 1 wireframes · 20.3 KB · Media library</text></svg></div>
+ <div class="dlg-foot"><button class="btn btn-primary" data-demo-file type="button">Open in new tab</button><button class="btn" data-demo-file type="button">Download</button></div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var toastEl=$('#toast'),tt=null;function toast(m){toastEl.textContent=m;toastEl.hidden=false;clearTimeout(tt);tt=setTimeout(function(){toastEl.hidden=true},4500)}
+$$('[data-demo]').forEach(function(b){b.addEventListener('click',function(){toast('\u201C'+b.dataset.demo+'\u201D is another family\u2019s route \u2014 demo affordance (DECISIONS.md).')})});
+$$('[data-demo-file]').forEach(function(b){b.addEventListener('click',function(){toast('File bytes need the live media service \u2014 demo-labelled offline.')})});
+var themeBtn=$('#themeBtn');function syncTheme(){var d=document.documentElement.classList.contains('dark');themeBtn.setAttribute('aria-pressed',String(d));themeBtn.innerHTML='<svg class="ico"><use href="#i-'+(d?'sun':'moon')+'"/></svg>'}syncTheme();
+themeBtn.addEventListener('click',function(){var d=document.documentElement.classList.toggle('dark');try{localStorage.setItem('lab-theme',d?'dark':'light')}catch(e){}syncTheme()});
+$('#menuBtn').addEventListener('click',function(){var on=$('#side').classList.toggle('on');this.setAttribute('aria-expanded',String(on))});
+$('#exploreBtn').addEventListener('click',function(){var l=$('#exploreList'),o=l.hidden;l.hidden=!o;this.setAttribute('aria-expanded',String(o))});
+var tabs=$$('#tablist .tab');
+function setTab(name,focus){tabs.forEach(function(t){var on=t.dataset.tab===name;t.setAttribute('aria-selected',String(on));t.tabIndex=on?0:-1;$('#panel-'+t.dataset.tab).hidden=!on});try{var u=new URL(location.href);u.searchParams.set('tab',name);history.replaceState(null,'',u)}catch(e){}if(focus)$('#panel-'+name).focus()}
+tabs.forEach(function(t,i){t.addEventListener('click',function(){setTab(t.dataset.tab,false)});t.addEventListener('keydown',function(e){var n=null;if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];else if(e.key==='ArrowLeft')n=tabs[(i+tabs.length-1)%tabs.length];else if(e.key==='Home')n=tabs[0];else if(e.key==='End')n=tabs[tabs.length-1];if(n){e.preventDefault();setTab(n.dataset.tab,false);n.focus()}})});
+$$('[data-goto-tab]').forEach(function(b){b.addEventListener('click',function(){setTab(b.dataset.gotoTab,true)})});
+var states={populated:$('#state-populated'),loading:$('#state-loading'),error:$('#state-error')};
+function setState(n){Object.keys(states).forEach(function(k){states[k].hidden=k!==n});$('#sysBanner').hidden=n!=='error'}
+$$('.lab-states [data-state]').forEach(function(b){b.addEventListener('click',function(){setState(b.dataset.state);b.closest('details').removeAttribute('open')})});
+function retry(){setState('loading');setTimeout(function(){setState('populated');toast('Project loaded \u2014 still nothing due from you.')},700)}
+$('#retryBtn').addEventListener('click',retry);$('#bannerRetry').addEventListener('click',retry);
+$('#feedbackForm').addEventListener('submit',function(e){e.preventDefault();var v=$('#feedbackText').value.trim();$('#feedbackErr').hidden=!!v;if(!v)return;this.reset();toast('Feedback validated \u2014 offline, not sent.')});
+$('#changesForm').addEventListener('submit',function(e){e.preventDefault();var v=$('#changesText').value.trim();$('#changesErr').hidden=!!v;if(!v)return;this.reset();toast('Change request validated \u2014 offline, not sent.')});
+$('#approveBtn').addEventListener('click',function(){$('#reviewStatus').className='badge ok';$('#reviewStatus').textContent='Approved (pattern demo)';toast('Approved locally (POST /approve in production).')});
+$('#reviewForm').addEventListener('submit',function(e){e.preventDefault();var v=$('#reviewReason').value.trim();$('#reviewErr').hidden=!!v;if(!v){$('#reviewReason').focus();return}$('#reviewStatus').textContent='Revision requested (pattern demo)';toast('Revision requested with reason.')});
+$('#msgSearch').addEventListener('input',function(){var q=this.value.trim().toLowerCase(),n=0;$$('#thread .msg').forEach(function(m){var ok=!q||m.textContent.toLowerCase().indexOf(q)>-1;m.hidden=!ok;if(ok)n++});$('#msgCount').textContent=n+' messages'});
+$('#markReadBtn').addEventListener('click',function(){toast('Marked read locally.')});
+$('#composerForm').addEventListener('submit',function(e){e.preventDefault();var v=$('#composerText').value.trim();if(!v)return;var d=document.createElement('div');d.className='msg you';d.innerHTML='<span class="ava">Y</span><div class="bubble"><p></p><div class="act"><span>Just now \u00B7 offline</span></div></div>';d.querySelector('p').textContent=v;$('#thread').appendChild(d);this.reset()});
+var dlg=$('#previewDialog'),lastFocus=null;
+function openDlg(){lastFocus=document.activeElement;if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');$('#previewClose').focus()}
+function closeDlg(){if(dlg.close)dlg.close();else dlg.removeAttribute('open');if(lastFocus)lastFocus.focus()}
+$('#previewBtn').addEventListener('click',openDlg);$('#previewBtn2').addEventListener('click',openDlg);$('#previewClose').addEventListener('click',closeDlg);
+dlg.addEventListener('keydown',function(e){if(e.key==='Escape'){e.preventDefault();closeDlg()}});
+var AI={next:'Next: <strong>Razorpay Checkout &amp; Delhivery Integration</strong> (due Oct 30, 2026). Team\u2019s move now; yours at review.',pay:'<strong>Nothing is due.</strong> Both \u20B930,000.00 milestones are \u201CNot due yet\u201D \u2014 see the unlock card.',approved:'<strong>1/2 milestones approved</strong>; deliverables <strong>0/0</strong>.'};
+$$('[data-ai]').forEach(function(b){b.addEventListener('click',function(){$('#aiAnswer').innerHTML=AI[b.dataset.ai]})});
+try{var qs=new URLSearchParams(location.search);if(qs.get('tab')&&$('#panel-'+qs.get('tab')))setTab(qs.get('tab'),false);if(qs.get('state')&&states[qs.get('state')])setState(qs.get('state'))}catch(e){}
+})();
+</script>
+</body>
+</html>
