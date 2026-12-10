@@ -238,9 +238,9 @@ tfoot td{padding:12px;border-top:2px solid var(--border);font-weight:700;backgro
 /* F19 · V3 — Split Triage Reader & Queue (Action / Queue-led archetype)
    380px queue rail + 1fr sticky Inspector & Deep-Link Action Pane (Linear-inspired). */
 .wrap.triage{max-width:1280px;padding:22px 20px 64px}
-h1{font-size:clamp(30px,3vw,37px);line-height:1.15}
+h1{font-size:clamp(30px,3.2vw,38px);line-height:1.1}
 .tabs.ntabs{padding:0 12px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg) var(--radius-lg) 0 0;border-bottom:0}
-.tabs.ntabs [role="tab"]{min-height:42px;padding:0 11px;font-size:12.5px;display:inline-flex;align-items:center;gap:6px}
+.tabs.ntabs [role="tab"]{min-height:44px;padding:0 12px;font-size:13px;display:inline-flex;align-items:center;gap:6px;flex:0 0 auto}
 .q-chip{font:700 11px var(--mono);padding:1px 6px;border-radius:999px;background:var(--muted);border:1px solid var(--border)}
 .workbench{display:grid;grid-template-columns:390px minmax(0,1fr);border:1px solid var(--border);border-radius:0 0 var(--radius-lg) var(--radius-lg);background:var(--card);box-shadow:var(--shadow-xs);overflow:hidden;min-height:540px}
 .q-rail{border-right:1px solid var(--border);display:flex;flex-direction:column;background:var(--background)}
@@ -294,6 +294,7 @@ main#main-content {
    token ramp stay distinct; text ink is not a translucent background colour. */
 :root[data-family] {
   --primary: var(--brand-600);
+  --primary-hover: var(--brand-700);
   --primary-ink: var(--brand-700);
   --primary-foreground: #fff;
 }
@@ -466,6 +467,7 @@ html[data-family="F22"] .d-list .d-tile { flex-wrap: wrap; }
     overflow: hidden;
   }
   html[data-family] :is(.crumb, .breadcrumbs) { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+html[data-family] .crumb b, html[data-family] .crumb strong { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   html[data-family] .top-header .breadcrumbs { display: none; }
   html[data-family] :is(.top-actions, .header-actions, .hdr .right) { gap: 6px; margin-left: auto; }
   html[data-family] :is(.icon-btn, .ib, .burger, .mobile-menu-btn) { width: 44px; min-width: 44px; height: 44px; min-height: 44px; padding: 0; }
@@ -521,7 +523,7 @@ html[data-family="F22"] .d-list .d-tile { flex-wrap: wrap; }
 <!-- Unified workspace embedding -->
 <script>if(new URLSearchParams(location.search).has('workspace'))document.documentElement.classList.add('in-workspace');</script>
 <style>
-html.in-workspace nav.lab-nav,html.in-workspace aside.side,html.in-workspace aside.sidebar,html.in-workspace aside.nav,html.in-workspace #side,html.in-workspace #app-sidebar,html.in-workspace header.topbar,html.in-workspace header.hdr,html.in-workspace header.top-header,html.in-workspace header.top,html.in-workspace .topbar,html.in-workspace .hdr,html.in-workspace .top-header,html.in-workspace .lab-bar,html.in-workspace .lab-tools,html.in-workspace .bar[role=group][aria-label*=Variant i],html.in-workspace footer,html.in-workspace .foot{display:none!important}
+html.in-workspace nav.lab-nav,html.in-workspace aside.side,html.in-workspace aside.sidebar,html.in-workspace aside.nav,html.in-workspace #side,html.in-workspace #app-sidebar,html.in-workspace header.topbar,html.in-workspace header.hdr,html.in-workspace header.top-header,html.in-workspace header.top,html.in-workspace .topbar,html.in-workspace .hdr,html.in-workspace .top-header,html.in-workspace .lab-bar,html.in-workspace .lab-tools,html.in-workspace nav.bar[aria-label*=Variant i],html.in-workspace footer,html.in-workspace .foot{display:none!important}
 </style>
 <script>
 if(new URLSearchParams(location.search).has('workspace'))document.addEventListener('DOMContentLoaded',function(){
@@ -557,24 +559,24 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
     <nav>
       <div class="navgrp">Main</div>
       <div class="nav">
-        <a href="index.html" data-unbuilt="Dashboard Overview (F03)"><svg class="i"><use href="#i-sv-i-grid"/></svg>Overview</a>
-        <a href="F05-requests-work-hub__V3.html"><svg class="i"><use href="#i-sv-i-list"/></svg>Requests<span class="n">12</span></a>
-        <a href="F08-projects-list__V3.html"><svg class="i"><use href="#i-sv-i-folder"/></svg>Projects</a>
-        <a href="F10-quotes-list__V1.html"><svg class="i"><use href="#i-sv-i-doc"/></svg>Quotes</a>
-        <a href="F12-messages-home__V1.html"><svg class="i"><use href="#i-sv-i-chat"/></svg>Messages<span class="n">2</span></a>
-        <a href="F14-billing-center__V1.html"><svg class="i"><use href="#i-sv-i-card"/></svg>Payments</a>
-        <a href="F18-invoices-archive__V4.html"><svg class="i"><use href="#i-sv-i-doc"/></svg>Invoices</a>
+        <a href="index.html" data-unbuilt="Dashboard Overview (F03)"><svg class="i"><use href="#i-sv-grid"/></svg>Overview</a>
+        <a href="F05-requests-work-hub__V3.html"><svg class="i"><use href="#i-sv-list"/></svg>Requests<span class="n">12</span></a>
+        <a href="F08-projects-list__V3.html"><svg class="i"><use href="#i-sv-folder"/></svg>Projects</a>
+        <a href="F10-quotes-list__V1.html"><svg class="i"><use href="#i-sv-doc"/></svg>Quotes</a>
+        <a href="F12-messages-home__V1.html"><svg class="i"><use href="#i-sv-chat"/></svg>Messages<span class="n">2</span></a>
+        <a href="F14-billing-center__V1.html"><svg class="i"><use href="#i-sv-card"/></svg>Payments</a>
+        <a href="F18-invoices-archive__V4.html"><svg class="i"><use href="#i-sv-doc"/></svg>Invoices</a>
       </div>
       <div class="navgrp">Account</div>
       <div class="nav">
-        <a href="F19-notifications-center__V3.html" aria-current="page"><svg class="i"><use href="#i-sv-i-bell"/></svg>Notifications<span class="n" id="sideUnread">6</span></a>
-        <a href="F20-profile-view-edit__V2.html"><svg class="i"><use href="#i-sv-i-user"/></svg>Profile</a>
-        <a href="F21-settings__V2.html"><svg class="i"><use href="#i-sv-i-gear"/></svg>Settings</a>
-        <a href="F22-settings-files__V3.html"><svg class="i"><use href="#i-sv-i-folder"/></svg>Files</a>
+        <a href="F19-notifications-center__V3.html" aria-current="page"><svg class="i"><use href="#i-sv-bell"/></svg>Notifications<span class="n" id="sideUnread">6</span></a>
+        <a href="F20-profile-view-edit__V2.html"><svg class="i"><use href="#i-sv-user"/></svg>Profile</a>
+        <a href="F21-settings__V2.html"><svg class="i"><use href="#i-sv-gear"/></svg>Settings</a>
+        <a href="F22-settings-files__V3.html"><svg class="i"><use href="#i-sv-folder"/></svg>Files</a>
       </div>
     </nav>
     <div class="side-foot">
-      <button class="navlink" id="explore" aria-expanded="false" aria-controls="pop"><svg class="i"><use href="#i-sv-i-compass"/></svg>Explore<svg class="i sm" style="margin-left:auto"><use href="#i-sv-i-down"/></svg></button>
+      <button class="navlink" id="explore" aria-expanded="false" aria-controls="pop"><svg class="i"><use href="#i-sv-compass"/></svg>Explore<svg class="i sm" style="margin-left:auto"><use href="#i-sv-down"/></svg></button>
       <div class="pop" id="pop">
         <a href="index.html" data-unbuilt="Portfolio (Public Site)">Portfolio</a>
         <a href="index.html" data-unbuilt="Services (Public Site)">Services</a>
@@ -585,18 +587,18 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
 
   <div class="main">
     <header class="hdr">
-      <button class="burger" id="burger" aria-label="Open navigation" aria-expanded="false"><svg class="i"><use href="#i-sv-i-menu"/></svg></button>
+      <button class="burger" id="burger" aria-label="Open navigation" aria-expanded="false"><svg class="i"><use href="#i-sv-menu"/></svg></button>
       <div class="crumb"><a href="index.html">Portal</a><span>›</span><b>Notifications Triage</b></div>
       <div class="right">
-        <button class="kbtn" id="cmdk"><svg class="i sm"><use href="#i-sv-i-search"/></svg>Search <kbd>⌘K</kbd></button>
-        <button class="icb" id="theme" aria-label="Toggle dark mode"><svg class="i"><use href="#i-sv-i-moon"/></svg></button>
-        <a class="icb" href="F12-messages-home__V1.html" aria-label="Messages, 2 unread"><svg class="i"><use href="#i-sv-i-chat"/></svg></a>
-        <a class="icb dot" href="F19-notifications-center__V3.html" aria-label="Notifications, 6 unread"><svg class="i"><use href="#i-sv-i-bell"/></svg></a>
+        <button class="kbtn" id="cmdk"><svg class="i sm"><use href="#i-sv-search"/></svg>Search <kbd>⌘K</kbd></button>
+        <button class="icb" id="theme" aria-label="Toggle dark mode"><svg class="i"><use href="#i-sv-moon"/></svg></button>
+        <a class="icb" href="F12-messages-home__V1.html" aria-label="Messages, 2 unread"><svg class="i"><use href="#i-sv-chat"/></svg></a>
+        <a class="icb dot" href="F19-notifications-center__V3.html" aria-label="Notifications, 6 unread"><svg class="i"><use href="#i-sv-bell"/></svg></a>
         <a class="av" href="F20-profile-view-edit__V2.html"><span>AM</span> Arjun Mehta</a>
       </div>
     </header>
 
-    <div class="bar" role="group" aria-label="Variant and state navigation">
+    <nav class="bar" aria-label="Variant and state navigation">
       <span class="lbl">F19 variants</span>
       <a class="pill" href="F19-notifications-center__V3.html">V1 · Calm Inbox</a>
       <a class="pill" href="F19-notifications-center__V3.html">V2 · Dense Ledger</a>
@@ -609,7 +611,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
       <button class="pill" data-state="empty">Empty</button>
       <button class="pill" data-state="loading">Loading</button>
       <button class="pill" data-state="error">Error</button>
-    </div>
+    </nav>
 
     <main class="wrap triage" id="main">
       <div class="hrow">
@@ -656,7 +658,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
 
       <div data-panel="empty" class="states panel" hidden>
         <div class="emptybox">
-          <div class="ic"><svg class="i xl"><use href="#i-sv-i-check"/></svg></div>
+          <div class="ic"><svg class="i xl"><use href="#i-sv-check"/></svg></div>
           <b>Inbox zero achieved</b>
           <p class="sub">No notifications remain in the triage queue.</p>
           <button class="btn sm pri" id="restoreAllBtn" type="button">Reload 8 captured alerts</button>
@@ -689,7 +691,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
 
 <div class="scrim" id="scrim">
   <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgt">
-    <button class="btn sm x" id="dlgx" aria-label="Close dialog"><svg class="i sm"><use href="#i-sv-i-x"/></svg></button>
+    <button class="btn sm x" id="dlgx" aria-label="Close dialog"><svg class="i sm"><use href="#i-sv-x"/></svg></button>
     <h2 id="dlgt">Dialog</h2>
     <p class="sub" id="dlgdesc"></p>
     <div class="dlgbody" id="dlgbody"></div>
@@ -829,7 +831,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
     if (!vis.length) {
       $('#qList').innerHTML = '<div class="pad sub" style="text-align:center">0 items in <b>' + tab + '</b>.<br><button type="button" class="btn sm" id="qResetTab" style="margin-top:8px">Back to All</button></div>';
       var qr = $('#qResetTab'); if (qr) qr.onclick = function(){ tab = 'all'; if (!data.length) data = seed(); render(); };
-      $('#inspectorPane').innerHTML = '<div class="emptybox" style="margin:auto"><div class="ic"><svg class="i xl"><use href="#i-sv-i-bell"/></svg></div><b>Nothing queued in "' + tab + '"</b><p class="sub" style="max-width:42ch">When new ' + tab + ' updates arrive, select them on the left to inspect related entities and trigger one-click triage.</p><a class="btn sm" href="F21-settings__V2.html?tab=notifications">Manage category channels</a></div>';
+      $('#inspectorPane').innerHTML = '<div class="emptybox" style="margin:auto"><div class="ic"><svg class="i xl"><use href="#i-sv-bell"/></svg></div><b>Nothing queued in "' + tab + '"</b><p class="sub" style="max-width:42ch">When new ' + tab + ' updates arrive, select them on the left to inspect related entities and trigger one-click triage.</p><a class="btn sm" href="F21-settings__V2.html?tab=notifications">Manage category channels</a></div>';
       return;
     }
 
@@ -887,7 +889,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
     $('#inspectorPane').innerHTML =
       '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px">' +
         '<div><span class="eyebrow">' + cur.bucket + ' · Entity Inspector (A7)</span><h2 style="margin-top:4px">' + cur.entityLabel + '</h2></div>' +
-        (cur.unread ? '<span class="badge b-info"><svg class="i sm"><use href="#i-sv-i-bell"/></svg>Unread alert</span>' : '<span class="badge b-neutral"><svg class="i sm"><use href="#i-sv-i-check"/></svg>Reviewed</span>') +
+        (cur.unread ? '<span class="badge b-info"><svg class="i sm"><use href="#i-sv-bell"/></svg>Unread alert</span>' : '<span class="badge b-neutral"><svg class="i sm"><use href="#i-sv-check"/></svg>Reviewed</span>') +
       '</div>' +
       '<div class="ins-hero">' +
         '<div style="font-size:16px;font-weight:700">' + cur.title + '</div>' +

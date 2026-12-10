@@ -164,6 +164,7 @@ main#main-content {
    token ramp stay distinct; text ink is not a translucent background colour. */
 :root[data-family] {
   --primary: var(--brand-600);
+  --primary-hover: var(--brand-700);
   --primary-ink: var(--brand-700);
   --primary-foreground: #fff;
 }
@@ -476,11 +477,11 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
    <section id="panel-loading" hidden><div class="grid" aria-hidden="true"><div class="sk"></div><div class="sk"></div></div><p class="sr-only" role="status">Loading projects…</p></section>
    <section id="panel-error" hidden><div class="state-box error-box"><h2>Could not load projects</h2><p>Network Error — the projects service returned 502 in production and was CORS-blocked. Try again or contact support.</p><div class="state-actions"><button class="btn btn-primary" id="retryBtn"><svg class="ico"><use href="#i-refresh"/></svg>Try again</button><button class="btn" data-demo="/messages">Contact support</button></div></div></section>
    <nav class="lab-nav"><a href="index.html">← Gallery</a><span>F08 · V3 Next-Step Hero</span><span class="sp"></span><a href="F08-projects-list__V3.html">← Prev: V2</a><a href="F08-projects-list__V3.html">Next: V4 Delivery Story →</a></nav>
+  <a class="btn btn-primary sticky-cta" href="F09-project-details__V3.html">Open Khandesh project →</a>
   </main>
   <footer>© 2026 Nestlancer · Projects · Demo workspace</footer>
  </div>
 </div>
-<a class="btn btn-primary sticky-cta" href="F09-project-details__V3.html">Open Khandesh project →</a>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 <script>
 (function(){

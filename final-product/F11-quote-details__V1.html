@@ -645,6 +645,7 @@ main#main-content {
    token ramp stay distinct; text ink is not a translucent background colour. */
 :root[data-family] {
   --primary: var(--brand-600);
+  --primary-hover: var(--brand-700);
   --primary-ink: var(--brand-700);
   --primary-foreground: #fff;
 }
@@ -896,7 +897,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
 
       <div class="nav-section-label">Workspace</div>
       <nav class="nav-list" aria-label="Workspace pages">
-        <a href="#overview" class="nav-link" data-demo-nav="Dashboard (/dashboard)"><span>Overview</span></a>
+        <a href="#" class="nav-link" data-demo-nav="Dashboard (/dashboard)" aria-disabled="true"><span>Overview</span></a>
         <a href="F05-requests-work-hub__V3.html" class="nav-link"><span>Requests</span><span class="nav-count">12</span></a>
         <a href="F08-projects-list__V3.html" class="nav-link"><span>Projects</span><span class="nav-count">5</span></a>
         <a href="F10-quotes-list__V1.html" class="nav-link" aria-current="page"><span>Quotes</span><span class="nav-count nav-count--brand">12</span></a>
@@ -904,16 +905,16 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
 
       <div class="nav-section-label">Finance &amp; Comms</div>
       <nav class="nav-list" aria-label="Finance and communication">
-        <a href="#payments" class="nav-link" data-demo-nav="Payments (/payments)"><span>Payments</span></a>
-        <a href="#invoices" class="nav-link" data-demo-nav="Invoices (/invoices)"><span>Invoices</span></a>
+        <a href="#" class="nav-link" data-demo-nav="Payments (/payments)" aria-disabled="true"><span>Payments</span></a>
+        <a href="#" class="nav-link" data-demo-nav="Invoices (/invoices)" aria-disabled="true"><span>Invoices</span></a>
         <a href="F12-messages-home__V1.html" class="nav-link"><span>Messages</span><span class="nav-count">2</span></a>
-        <a href="#notifications" class="nav-link" data-demo-nav="Notifications (/notifications)"><span>Notifications</span><span class="nav-count">6</span></a>
+        <a href="#" class="nav-link" data-demo-nav="Notifications (/notifications)" aria-disabled="true"><span>Notifications</span><span class="nav-count">6</span></a>
       </nav>
 
       <div class="sidebar-footer">
         <div class="explore-popover" id="explore-popover">
-          <a href="#blog" class="nav-link" data-demo-nav="Blog (/blog)"><span>Blog</span></a>
-          <a href="#portfolio" class="nav-link" data-demo-nav="Portfolio (/portfolio)"><span>Portfolio</span></a>
+          <a href="#" class="nav-link" data-demo-nav="Blog (/blog)" aria-disabled="true"><span>Blog</span></a>
+          <a href="#" class="nav-link" data-demo-nav="Portfolio (/portfolio)" aria-disabled="true"><span>Portfolio</span></a>
         </div>
         <button type="button" class="nav-link" id="explore-btn"><span>Explore</span><span>▾</span></button>
         <a href="index.html" class="nav-link"><span>← Lab Index</span></a>

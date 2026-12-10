@@ -126,7 +126,7 @@ h1{font-size:clamp(26px,2.6vw,32px);font-weight:700;letter-spacing:-.03em}
 .detail-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;margin-top:16px}
 .btn{display:inline-flex;align-items:center;gap:7px;border-radius:var(--radius-md);padding:9px 14px;font-size:13px;font-weight:600;border:1px solid transparent;cursor:pointer}
 .btn .ico{width:16px;height:16px}
-.btn-primary{background:var(--primary);color:var(--primary-foreground)}.btn-primary:hover{background:var(--brand-600)}
+.btn-primary{background:var(--primary);color:var(--primary-foreground)}.btn-primary:hover{background:var(--primary-hover)}
 .btn-outline{border-color:var(--border);color:var(--foreground);background:var(--card)}.btn-outline:hover{background:var(--muted)}
 .btn-ghost{color:var(--muted-foreground);background:transparent}.btn-ghost:hover{background:var(--muted);color:var(--foreground)}
 .detail-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;padding-top:18px;border-top:1px solid var(--border)}
@@ -155,6 +155,7 @@ main#main-content {
    token ramp stay distinct; text ink is not a translucent background colour. */
 :root[data-family] {
   --primary: var(--brand-600);
+  --primary-hover: var(--brand-700);
   --primary-ink: var(--brand-700);
   --primary-foreground: #fff;
 }

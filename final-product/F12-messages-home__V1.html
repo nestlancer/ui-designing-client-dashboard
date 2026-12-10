@@ -410,6 +410,7 @@ main#main-content {
    token ramp stay distinct; text ink is not a translucent background colour. */
 :root[data-family] {
   --primary: var(--brand-600);
+  --primary-hover: var(--brand-700);
   --primary-ink: var(--brand-700);
   --primary-foreground: #fff;
 }
@@ -661,7 +662,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
 
       <div class="nav-section-label">Workspace</div>
       <nav class="nav-list" aria-label="Workspace pages">
-        <a href="#overview" class="nav-link" data-demo-nav="Overview"><span>Overview</span></a>
+        <a href="#" class="nav-link" data-demo-nav="Overview" aria-disabled="true"><span>Overview</span></a>
         <a href="F05-requests-work-hub__V3.html" class="nav-link"><span>Requests</span><span class="nav-count">12</span></a>
         <a href="F08-projects-list__V3.html" class="nav-link"><span>Projects</span><span class="nav-count">5</span></a>
         <a href="F10-quotes-list__V1.html" class="nav-link"><span>Quotes</span><span class="nav-count">12</span></a>
@@ -669,16 +670,16 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
 
       <div class="nav-section-label">Finance &amp; Comms</div>
       <nav class="nav-list" aria-label="Finance and communication">
-        <a href="#payments" class="nav-link" data-demo-nav="Payments"><span>Payments</span></a>
-        <a href="#invoices" class="nav-link" data-demo-nav="Invoices"><span>Invoices</span></a>
+        <a href="#" class="nav-link" data-demo-nav="Payments" aria-disabled="true"><span>Payments</span></a>
+        <a href="#" class="nav-link" data-demo-nav="Invoices" aria-disabled="true"><span>Invoices</span></a>
         <a href="F12-messages-home__V1.html" class="nav-link" aria-current="page"><span>Messages</span><span class="nav-count nav-count--brand">2</span></a>
-        <a href="#notifications" class="nav-link" data-demo-nav="Notifications"><span>Notifications</span><span class="nav-count">6</span></a>
+        <a href="#" class="nav-link" data-demo-nav="Notifications" aria-disabled="true"><span>Notifications</span><span class="nav-count">6</span></a>
       </nav>
 
       <div class="sidebar-footer">
         <div class="explore-popover" id="explore-popover">
-          <a href="#blog" class="nav-link" data-demo-nav="Blog"><span>Blog</span></a>
-          <a href="#portfolio" class="nav-link" data-demo-nav="Portfolio"><span>Portfolio</span></a>
+          <a href="#" class="nav-link" data-demo-nav="Blog" aria-disabled="true"><span>Blog</span></a>
+          <a href="#" class="nav-link" data-demo-nav="Portfolio" aria-disabled="true"><span>Portfolio</span></a>
         </div>
         <button type="button" class="nav-link" id="explore-btn"><span>Explore</span><span>▾</span></button>
         <a href="index.html" class="nav-link"><span>← Lab Index</span></a>
@@ -1074,6 +1075,24 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
       });
 
       renderAll();
+      /* Nav links point at sibling routes that are outside this screen's scope. */
+      document.querySelectorAll("[data-demo-nav]").forEach((a) => {
+        a.addEventListener("click", (e) => {
+          e.preventDefault();
+          let t = document.getElementById("demo-note");
+          if (!t) {
+            t = document.createElement("div");
+            t.id = "demo-note";
+            t.setAttribute("role", "status");
+            t.setAttribute("aria-live", "polite");
+            t.style.cssText = "position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:99;background:#101a2b;color:#fff;padding:10px 16px;border-radius:8px;font-size:13px;box-shadow:0 6px 20px rgba(0,0,0,.25)";
+            document.body.appendChild(t);
+          }
+          t.textContent = a.getAttribute("data-demo-nav") + " is outside this screen's scope.";
+          clearTimeout(t._h);
+          t._h = setTimeout(() => t.remove(), 2200);
+        });
+      });
     })();
   </script>
 </body>

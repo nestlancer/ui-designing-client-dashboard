@@ -238,7 +238,7 @@ tfoot td{padding:12px;border-top:2px solid var(--border);font-weight:700;backgro
 /* F22 · V3 — Split Drive Browser & Live Preview Workbench (Split Workspace archetype)
    3-pane desktop drive: 205px Source/Type Tree + 1fr Grid/List Canvas + 330px live C13 Preview Pane. */
 .wrap.drive{max-width:1260px;padding:20px 20px 76px}
-h1{font-size:clamp(28px,2.9vw,35px);line-height:1.15}
+h1{font-size:clamp(30px,3.2vw,38px);line-height:1.1}
 .drive-3{display:grid;grid-template-columns:205px minmax(0,1fr) 330px;gap:14px;align-items:start}
 .dtree,.dcanvas,.dinsp{border:1px solid var(--border);border-radius:var(--radius-xl);background:var(--card);box-shadow:var(--shadow-xs)}
 .dtree{padding:12px;display:flex;flex-direction:column;gap:4px}
@@ -280,6 +280,7 @@ main#main-content {
    token ramp stay distinct; text ink is not a translucent background colour. */
 :root[data-family] {
   --primary: var(--brand-600);
+  --primary-hover: var(--brand-700);
   --primary-ink: var(--brand-700);
   --primary-foreground: #fff;
 }
@@ -452,6 +453,7 @@ html[data-family="F22"] .d-list .d-tile { flex-wrap: wrap; }
     overflow: hidden;
   }
   html[data-family] :is(.crumb, .breadcrumbs) { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+html[data-family] .crumb b, html[data-family] .crumb strong { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   html[data-family] .top-header .breadcrumbs { display: none; }
   html[data-family] :is(.top-actions, .header-actions, .hdr .right) { gap: 6px; margin-left: auto; }
   html[data-family] :is(.icon-btn, .ib, .burger, .mobile-menu-btn) { width: 44px; min-width: 44px; height: 44px; min-height: 44px; padding: 0; }
@@ -507,7 +509,7 @@ html[data-family="F22"] .d-list .d-tile { flex-wrap: wrap; }
 <!-- Unified workspace embedding -->
 <script>if(new URLSearchParams(location.search).has('workspace'))document.documentElement.classList.add('in-workspace');</script>
 <style>
-html.in-workspace nav.lab-nav,html.in-workspace aside.side,html.in-workspace aside.sidebar,html.in-workspace aside.nav,html.in-workspace #side,html.in-workspace #app-sidebar,html.in-workspace header.topbar,html.in-workspace header.hdr,html.in-workspace header.top-header,html.in-workspace header.top,html.in-workspace .topbar,html.in-workspace .hdr,html.in-workspace .top-header,html.in-workspace .lab-bar,html.in-workspace .lab-tools,html.in-workspace .bar[role=group][aria-label*=Variant i],html.in-workspace footer,html.in-workspace .foot{display:none!important}
+html.in-workspace nav.lab-nav,html.in-workspace aside.side,html.in-workspace aside.sidebar,html.in-workspace aside.nav,html.in-workspace #side,html.in-workspace #app-sidebar,html.in-workspace header.topbar,html.in-workspace header.hdr,html.in-workspace header.top-header,html.in-workspace header.top,html.in-workspace .topbar,html.in-workspace .hdr,html.in-workspace .top-header,html.in-workspace .lab-bar,html.in-workspace .lab-tools,html.in-workspace nav.bar[aria-label*=Variant i],html.in-workspace footer,html.in-workspace .foot{display:none!important}
 </style>
 <script>
 if(new URLSearchParams(location.search).has('workspace'))document.addEventListener('DOMContentLoaded',function(){
@@ -542,24 +544,24 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
     <nav>
       <div class="navgrp">Main</div>
       <div class="nav">
-        <a href="index.html" data-unbuilt="Dashboard Overview (F03)"><svg class="i"><use href="#i-sv-i-grid"/></svg>Overview</a>
-        <a href="F05-requests-work-hub__V3.html"><svg class="i"><use href="#i-sv-i-list"/></svg>Requests<span class="n">12</span></a>
-        <a href="F08-projects-list__V3.html"><svg class="i"><use href="#i-sv-i-folder"/></svg>Projects</a>
-        <a href="F10-quotes-list__V1.html"><svg class="i"><use href="#i-sv-i-doc"/></svg>Quotes</a>
-        <a href="F12-messages-home__V1.html"><svg class="i"><use href="#i-sv-i-chat"/></svg>Messages<span class="n">2</span></a>
-        <a href="F14-billing-center__V1.html"><svg class="i"><use href="#i-sv-i-card"/></svg>Payments</a>
-        <a href="F18-invoices-archive__V4.html"><svg class="i"><use href="#i-sv-i-doc"/></svg>Invoices</a>
+        <a href="index.html" data-unbuilt="Dashboard Overview (F03)"><svg class="i"><use href="#i-sv-grid"/></svg>Overview</a>
+        <a href="F05-requests-work-hub__V3.html"><svg class="i"><use href="#i-sv-list"/></svg>Requests<span class="n">12</span></a>
+        <a href="F08-projects-list__V3.html"><svg class="i"><use href="#i-sv-folder"/></svg>Projects</a>
+        <a href="F10-quotes-list__V1.html"><svg class="i"><use href="#i-sv-doc"/></svg>Quotes</a>
+        <a href="F12-messages-home__V1.html"><svg class="i"><use href="#i-sv-chat"/></svg>Messages<span class="n">2</span></a>
+        <a href="F14-billing-center__V1.html"><svg class="i"><use href="#i-sv-card"/></svg>Payments</a>
+        <a href="F18-invoices-archive__V4.html"><svg class="i"><use href="#i-sv-doc"/></svg>Invoices</a>
       </div>
       <div class="navgrp">Account</div>
       <div class="nav">
-        <a href="F19-notifications-center__V3.html"><svg class="i"><use href="#i-sv-i-bell"/></svg>Notifications<span class="n">6</span></a>
-        <a href="F20-profile-view-edit__V2.html"><svg class="i"><use href="#i-sv-i-user"/></svg>Profile</a>
-        <a href="F21-settings__V2.html"><svg class="i"><use href="#i-sv-i-gear"/></svg>Settings</a>
-        <a href="F22-settings-files__V3.html" aria-current="page"><svg class="i"><use href="#i-sv-i-folder"/></svg>Files</a>
+        <a href="F19-notifications-center__V3.html"><svg class="i"><use href="#i-sv-bell"/></svg>Notifications<span class="n">6</span></a>
+        <a href="F20-profile-view-edit__V2.html"><svg class="i"><use href="#i-sv-user"/></svg>Profile</a>
+        <a href="F21-settings__V2.html"><svg class="i"><use href="#i-sv-gear"/></svg>Settings</a>
+        <a href="F22-settings-files__V3.html" aria-current="page"><svg class="i"><use href="#i-sv-folder"/></svg>Files</a>
       </div>
     </nav>
     <div class="side-foot">
-      <button class="navlink" id="explore" aria-expanded="false" aria-controls="pop"><svg class="i"><use href="#i-sv-i-compass"/></svg>Explore<svg class="i sm" style="margin-left:auto"><use href="#i-sv-i-down"/></svg></button>
+      <button class="navlink" id="explore" aria-expanded="false" aria-controls="pop"><svg class="i"><use href="#i-sv-compass"/></svg>Explore<svg class="i sm" style="margin-left:auto"><use href="#i-sv-down"/></svg></button>
       <div class="pop" id="pop">
         <a href="index.html" data-unbuilt="Portfolio (Public Site)">Portfolio</a>
         <a href="index.html" data-unbuilt="Services (Public Site)">Services</a>
@@ -570,18 +572,18 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
 
   <div class="main">
     <header class="hdr">
-      <button class="burger" id="burger" aria-label="Open navigation" aria-expanded="false"><svg class="i"><use href="#i-sv-i-menu"/></svg></button>
+      <button class="burger" id="burger" aria-label="Open navigation" aria-expanded="false"><svg class="i"><use href="#i-sv-menu"/></svg></button>
       <div class="crumb"><a href="F21-settings__V2.html">Settings</a><span>›</span><b>Split drive &amp; preview</b></div>
       <div class="right">
-        <button class="kbtn" id="cmdk"><svg class="i sm"><use href="#i-sv-i-search"/></svg>Search <kbd>⌘K</kbd></button>
-        <button class="icb" id="theme" aria-label="Toggle dark mode"><svg class="i"><use href="#i-sv-i-moon"/></svg></button>
-        <a class="icb" href="F12-messages-home__V1.html" aria-label="Messages, 2 unread"><svg class="i"><use href="#i-sv-i-chat"/></svg></a>
-        <a class="icb dot" href="F19-notifications-center__V3.html" aria-label="Notifications, 6 unread"><svg class="i"><use href="#i-sv-i-bell"/></svg></a>
+        <button class="kbtn" id="cmdk"><svg class="i sm"><use href="#i-sv-search"/></svg>Search <kbd>⌘K</kbd></button>
+        <button class="icb" id="theme" aria-label="Toggle dark mode"><svg class="i"><use href="#i-sv-moon"/></svg></button>
+        <a class="icb" href="F12-messages-home__V1.html" aria-label="Messages, 2 unread"><svg class="i"><use href="#i-sv-chat"/></svg></a>
+        <a class="icb dot" href="F19-notifications-center__V3.html" aria-label="Notifications, 6 unread"><svg class="i"><use href="#i-sv-bell"/></svg></a>
         <a class="av" href="F20-profile-view-edit__V2.html"><span>AM</span> Arjun Mehta</a>
       </div>
     </header>
 
-    <div class="bar" role="group" aria-label="Variant and state navigation">
+    <nav class="bar" aria-label="Variant and state navigation">
       <span class="lbl">F22 variants</span>
       <a class="pill" href="F22-settings-files__V3.html">V1 · Calm Library</a>
       <a class="pill" href="F22-settings-files__V3.html">V2 · Asset Ledger</a>
@@ -594,7 +596,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
       <button class="pill" data-state="empty">Empty</button>
       <button class="pill" data-state="loading">Loading</button>
       <button class="pill" data-state="error">Error</button>
-    </div>
+    </nav>
 
     <main class="wrap drive" id="main">
       <div class="hrow" style="margin-bottom:14px">
@@ -652,7 +654,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
 
       <div data-panel="empty" class="states panel" hidden>
         <div class="emptybox">
-          <div class="ic"><svg class="i xl"><use href="#i-sv-i-folder"/></svg></div>
+          <div class="ic"><svg class="i xl"><use href="#i-sv-folder"/></svg></div>
           <b>Drive folder is empty</b>
           <p class="sub">Upload wholesale specs or switch folders in the left tree.</p>
           <button type="button" class="btn sm pri" id="dResetBtn">Restore drive</button>
@@ -684,7 +686,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
 
 <div class="scrim" id="scrim">
   <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgt">
-    <button class="btn sm x" id="dlgx" aria-label="Close dialog"><svg class="i sm"><use href="#i-sv-i-x"/></svg></button>
+    <button class="btn sm x" id="dlgx" aria-label="Close dialog"><svg class="i sm"><use href="#i-sv-x"/></svg></button>
     <h2 id="dlgt">Preview</h2>
     <p class="sub" id="dlgdesc"></p>
     <div class="dlgbody" id="dlgbody"></div>
@@ -814,7 +816,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
         '<button type="button" class="btn sm" id="insDl">Download</button>' +
         '<button type="button" class="btn sm ghost" id="insCopy">Copy link</button>' +
         (!f.locked ? '<button type="button" class="btn sm ghost" id="insVis">Toggle ' + (f.vis==='Private'?'Public':'Private') + '</button>' +
-          '<button type="button" class="btn sm danger" id="insDel">Delete</button>' : '') +
+          '<button type="button" class="btn sm danger" id="insDel" style="margin-left:auto" title="Deletes this file permanently. This cannot be undone.">Delete</button>' : '') +
       '</div>';
 
     $('#insNewTab').onclick = function(){ Lab.toast('Opened signed URL in new tab'); };

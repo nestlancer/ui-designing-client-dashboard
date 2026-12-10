@@ -249,6 +249,7 @@ main#main-content {
    token ramp stay distinct; text ink is not a translucent background colour. */
 :root[data-family] {
   --primary: var(--brand-600);
+  --primary-hover: var(--brand-700);
   --primary-ink: var(--brand-700);
   --primary-foreground: #fff;
 }
@@ -476,7 +477,7 @@ html[data-family="F22"] .d-list .d-tile { flex-wrap: wrap; }
 <!-- Unified workspace embedding -->
 <script>if(new URLSearchParams(location.search).has('workspace'))document.documentElement.classList.add('in-workspace');</script>
 <style>
-html.in-workspace nav.lab-nav,html.in-workspace aside.side,html.in-workspace aside.sidebar,html.in-workspace aside.nav,html.in-workspace #side,html.in-workspace #app-sidebar,html.in-workspace header.topbar,html.in-workspace header.hdr,html.in-workspace header.top-header,html.in-workspace header.top,html.in-workspace .topbar,html.in-workspace .hdr,html.in-workspace .top-header,html.in-workspace .lab-bar,html.in-workspace .lab-tools,html.in-workspace .bar[role=group][aria-label*=Variant i],html.in-workspace footer,html.in-workspace .foot{display:none!important}
+html.in-workspace nav.lab-nav,html.in-workspace aside.side,html.in-workspace aside.sidebar,html.in-workspace aside.nav,html.in-workspace #side,html.in-workspace #app-sidebar,html.in-workspace header.topbar,html.in-workspace header.hdr,html.in-workspace header.top-header,html.in-workspace header.top,html.in-workspace .topbar,html.in-workspace .hdr,html.in-workspace .top-header,html.in-workspace .lab-bar,html.in-workspace .lab-tools,html.in-workspace nav.bar[aria-label*=Variant i],html.in-workspace footer,html.in-workspace .foot{display:none!important}
 </style>
 <script>
 if(new URLSearchParams(location.search).has('workspace'))document.addEventListener('DOMContentLoaded',function(){
@@ -531,20 +532,20 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
    <button class="burger" id="burger" aria-label="Open navigation" aria-expanded="false"><svg class="i"><use href="#i-menu"/></svg></button>
    <div class="crumb"><a href="index.html">Dashboard</a><span>›</span><b>Billing</b></div>
    <div class="right">
-    <button class="kbtn" id="cmdk" aria-label="Open command palette"><svg class="i sm"><use href="#i-search"/></svg>Search <kbd>⌘K</kbd></button>
+    <button class="kbtn" id="cmdk" aria-label="Search ⌘K open command palette"><svg class="i sm"><use href="#i-search"/></svg>Search <kbd>⌘K</kbd></button>
     <button class="icb" id="theme" aria-label="Toggle dark mode" aria-pressed="false"><svg class="i"><use href="#i-moon"/></svg></button>
     <button class="icb dot" aria-label="Messages, 6 unread"><svg class="i"><use href="#i-chat"/></svg></button>
     <button class="icb dot" aria-label="Notifications, 6 unread"><svg class="i"><use href="#i-bell"/></svg></button>
     <span class="av"><span>AM</span> Arjun Mehta</span>
    </div>
   </header>
-  <div class="bar" role="group" aria-label="Variant navigation">
+  <nav class="bar" aria-label="Variant navigation">
    <span class="lbl">F14 variants</span>
    <a class="pill on" href="F14-billing-center__V1.html" aria-current="page">V1 · Ledger</a><a class="pill" href="F14-billing-center__V1.html">V2 · Ops table</a><a class="pill" href="F14-billing-center__V1.html">V3 · Work centre</a><a class="pill" href="F14-billing-center__V1.html">V4 · Money wall</a><a class="pill" href="F14-billing-center__V1.html">V5 · Bento</a>
    <span class="sp"></span>
    <span class="statebar" role="group" aria-label="Preview states"><span class="lbl">State</span>
     <button class="pill on" data-state="data" aria-pressed="true">Data</button><button class="pill" data-state="empty" aria-pressed="false">Empty</button><button class="pill" data-state="loading" aria-pressed="false">Loading</button><button class="pill" data-state="error" aria-pressed="false">Error</button></span>
-  </div>
+  </nav>
   <main class="wrap" id="main">
   <noscript><div style="display:block;margin:0 0 14px;padding:12px 14px;border:1px solid var(--border,var(--line,#d8dee9));border-radius:10px;background:var(--muted,var(--wash,#f4f6fa));font-size:13px;line-height:1.55;color:var(--muted-foreground,var(--sub,#475569))">JavaScript is off. The 11 captured payments are rendered statically below — ₹1,37,750.00 gross. Search, sorting, saved views, Ask AI and the state previews need JavaScript; no data is fetched either way.</div></noscript>
    <div class="hrow">

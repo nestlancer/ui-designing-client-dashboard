@@ -191,6 +191,7 @@ main#main-content {
    token ramp stay distinct; text ink is not a translucent background colour. */
 :root[data-family] {
   --primary: var(--brand-600);
+  --primary-hover: var(--brand-700);
   --primary-ink: var(--brand-700);
   --primary-foreground: #fff;
 }
@@ -363,6 +364,7 @@ html[data-family="F22"] .d-list .d-tile { flex-wrap: wrap; }
     overflow: hidden;
   }
   html[data-family] :is(.crumb, .breadcrumbs) { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+html[data-family] .crumb b, html[data-family] .crumb strong { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   html[data-family] .top-header .breadcrumbs { display: none; }
   html[data-family] :is(.top-actions, .header-actions, .hdr .right) { gap: 6px; margin-left: auto; }
   html[data-family] :is(.icon-btn, .ib, .burger, .mobile-menu-btn) { width: 44px; min-width: 44px; height: 44px; min-height: 44px; padding: 0; }
