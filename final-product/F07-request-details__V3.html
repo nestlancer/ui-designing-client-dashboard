@@ -99,7 +99,7 @@ fieldset:disabled,button:disabled,[aria-disabled="true"]{opacity:.55;cursor:not-
 .topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:14px;height:var(--header);padding:0 24px;background:var(--card);border-bottom:1px solid var(--border)}
 .crumb{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted-foreground);white-space:nowrap}.crumb strong{color:var(--foreground)}
 .top-actions{margin-left:auto;display:flex;align-items:center;gap:8px}
-.icon-btn{display:grid;place-items:center;width:36px;height:36px;border-radius:var(--radius-md);border:1px solid var(--border);background:var(--card);color:var(--muted-foreground)}
+.icon-btn{display:grid;place-items:center;width:36px;height:36px;border-radius:var(--radius-md);border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);position:relative}.badge-count{position:absolute;top:-4px;right:-4px;z-index:1;box-sizing:border-box;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:#c0392b;color:#fff;font-size:11px;font-weight:800;line-height:1;display:inline-flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums;pointer-events:none;border:2px solid var(--card)}
 .icon-btn:hover{background:var(--muted);color:var(--foreground)}.icon-btn .ico{width:18px;height:18px}
 .avatar{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600;padding:4px 8px}
 .avatar i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--brand-50);color:var(--primary);font-style:normal;font-size:12px}
@@ -402,6 +402,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
 <symbol id="i-msg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/></symbol>
 <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
 <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></symbol>
 <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
 <symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></symbol>
 <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
@@ -440,7 +441,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
    <div class="crumb"><strong>Requests</strong> <svg class="ico" style="width:12px;height:12px"><use href="#i-chev"/></svg> CR-104 · Logo & brand kit</div>
    <div class="top-actions">
     <button class="icon-btn" id="themeBtn" aria-label="Switch to dark mode" aria-pressed="false"><svg class="ico"><use href="#i-moon"/></svg></button>
-    <button class="icon-btn" data-demo="/notifications" aria-label="Notifications"><svg class="ico"><use href="#i-moon"/></svg></button>
+    <button class="icon-btn" data-demo="/notifications" aria-label="6 unread notifications"><svg class="ico"><use href="#i-bell"/></svg><span class="badge-count" aria-hidden="true">6</span></button>
     <span class="avatar"><i>AM</i><span>Arjun Mehta</span></span>
    </div>
   </header>

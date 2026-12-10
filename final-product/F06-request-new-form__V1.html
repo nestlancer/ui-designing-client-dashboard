@@ -95,7 +95,7 @@ fieldset:disabled,button:disabled,[aria-disabled="true"]{opacity:.55;cursor:not-
 .right{min-width:0;display:flex;flex-direction:column}
 .hdr{position:sticky;top:0;z-index:30;height:var(--header);display:flex;gap:12px;align-items:center;padding:0 22px;background:var(--card);border-bottom:1px solid var(--border)}
 .crumb{font-size:13px;color:var(--muted-foreground)}.crumb b{color:var(--foreground)}.sp{margin-left:auto}
-.ib{display:grid;place-items:center;width:35px;height:35px;border:1px solid var(--border);border-radius:var(--radius-md);color:var(--muted-foreground)}.ib:hover{background:var(--muted);color:var(--foreground)}.ib svg{width:17px;height:17px}
+.ib{display:grid;place-items:center;width:35px;height:35px;border:1px solid var(--border);border-radius:var(--radius-md);color:var(--muted-foreground)}.ib:hover{background:var(--muted);color:var(--foreground)}.ib svg{width:17px;height:17px}.ib{position:relative}.badge-count{position:absolute;top:-4px;right:-4px;z-index:1;box-sizing:border-box;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:#c0392b;color:#fff;font-size:11px;font-weight:800;line-height:1;display:inline-flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums;pointer-events:none;border:2px solid var(--card)}
 .kbd{font:600 11px var(--mono);border:1px solid var(--border);border-radius:4px;padding:3px 6px}
 .trig{display:flex;gap:8px;align-items:center;height:35px;padding:0 11px;border:1px solid var(--border);border-radius:var(--radius-md);background:var(--muted);font-size:12px;color:var(--muted-foreground)}
 main{width:100%;max-width:1100px;margin:0 auto;padding:28px 28px 130px;flex:1}
@@ -500,7 +500,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
   <header class="hdr"><button class="ib" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false"><svg><use href="#i-menu"/></svg></button><div class="crumb">Dashboard <span>›</span> Requests <span>›</span> <b>New request</b></div><div class="sp"></div>
    <button class="trig" id="palBtn"><svg style="width:15px;height:15px"><use href="#i-search"/></svg><span class="t">Quick actions</span><span class="kbd">⌘K</span></button>
    <button class="ib" id="themeBtn" aria-label="Switch to dark mode" aria-pressed="false"><svg><use href="#i-moon"/></svg></button>
-   <button class="ib" data-demo="/notifications" aria-label="6 unread notifications"><svg><use href="#i-bell"/></svg></button><span class="kbd" title="Arjun Mehta">AM</span></header>
+   <button class="ib" data-demo="/notifications" aria-label="6 unread notifications"><svg><use href="#i-bell"/></svg><span class="badge-count" aria-hidden="true">6</span></button><span class="kbd" title="Arjun Mehta">AM</span></header>
   <main id="main">
    <div class="topline"><div><p class="eyebrow">New service request · intake</p><h1>New request</h1><p class="intro">Describe your project and save a draft. You can edit attachments and submit for quotes from the request page when you’re ready.</p></div>
     <a class="btn" style="margin-left:auto" href="F05-requests-work-hub__V3.html"><svg><use href="#i-back"/></svg>Back to requests</a></div>

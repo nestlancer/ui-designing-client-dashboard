@@ -88,7 +88,7 @@ fieldset:disabled,button:disabled,[aria-disabled="true"]{opacity:.55;cursor:not-
 :root{--ink:var(--foreground);--sub:var(--muted-foreground);--line:var(--border);--surf:var(--card);--wash:var(--muted);--p:var(--primary);--pf:#fff;--mono2:var(--mono)}
 /* craft: no visible text below 11px */
 .demo,.mchips span,small,[style*="font-size:10.5px"]{font-size:11px!important}
-.dot::after{font-size:11px}
+.icb[data-unread]::after{font-size:11px}
 /* AA: white on the dark ramp's bright blue measured 3.67:1; one step darker passes 4.84:1. */
 .dark{--p:#465fff}
 .dark .eyebrow,.dark [style*="color:var(--p)"],.dark .chip[aria-pressed=true],.dark .nav a[aria-current=page],.dark .pill:hover,.dark .qrow .ic{color:#a9bcff!important}
@@ -121,7 +121,7 @@ body{font-size:14px;line-height:1.55}
 kbd{font:600 11px var(--mono2);border:1px solid var(--line);border-radius:4px;padding:1px 5px;background:var(--wash)}
 .av{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:3px 10px 3px 3px;font-size:12px;font-weight:600}
 .av span{width:28px;height:28px;border-radius:50%;background:var(--brand-600);color:#fff;display:grid;place-items:center;font:700 11px var(--mono2)}
-.dot{position:relative}.dot::after{content:"6";position:absolute;top:-5px;right:-5px;min-width:17px;height:17px;border-radius:99px;background:var(--p);color:#fff;font:700 10px var(--mono2);display:grid;place-items:center}
+.icb[data-unread]{position:relative}.icb[data-unread]::after{content:attr(data-unread);position:absolute;top:-4px;right:-4px;z-index:1;box-sizing:border-box;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:#c0392b;color:#fff;font-size:11px;font-weight:800;line-height:1;display:inline-flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums;pointer-events:none;border:2px solid var(--surf);font-family:var(--mono2)}
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:9px 20px;background:var(--wash);border-bottom:1px solid var(--line);font-size:12px}
 .bar .lbl{font-weight:700;color:var(--sub);margin-right:2px}
 .pill{border:1px solid var(--line);background:var(--surf);border-radius:999px;padding:5px 11px;font-size:12px;font-weight:600;color:var(--sub);min-height:32px;display:inline-flex;align-items:center}
@@ -534,8 +534,8 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
    <div class="right">
     <button class="kbtn" id="cmdk" aria-label="Search ⌘K open command palette"><svg class="i sm"><use href="#i-search"/></svg>Search <kbd>⌘K</kbd></button>
     <button class="icb" id="theme" aria-label="Toggle dark mode" aria-pressed="false"><svg class="i"><use href="#i-moon"/></svg></button>
-    <button class="icb dot" aria-label="Messages, 6 unread"><svg class="i"><use href="#i-chat"/></svg></button>
-    <button class="icb dot" aria-label="Notifications, 6 unread"><svg class="i"><use href="#i-bell"/></svg></button>
+    <button class="icb" data-unread="2" aria-label="Messages, 2 unread"><svg class="i"><use href="#i-chat"/></svg></button>
+    <button class="icb" data-unread="6" aria-label="Notifications, 6 unread"><svg class="i"><use href="#i-bell"/></svg></button>
     <span class="av"><span>AM</span> Arjun Mehta</span>
    </div>
   </header>

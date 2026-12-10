@@ -102,7 +102,7 @@ fieldset:disabled,button:disabled,[aria-disabled="true"]{opacity:.55;cursor:not-
 .top-actions{margin-left:auto;display:flex;align-items:center;gap:8px}
 .icon-btn{display:grid;place-items:center;width:36px;height:36px;border-radius:var(--radius-md);border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);position:relative}
 .icon-btn:hover{background:var(--muted);color:var(--foreground)}.icon-btn .ico{width:18px;height:18px}
-.badge-count{position:absolute;top:-6px;right:-6px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:var(--primary);color:#fff;font-size:11px;line-height:18px;text-align:center;font-weight:700}
+.badge-count{position:absolute;top:-4px;right:-4px;z-index:1;box-sizing:border-box;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:#c0392b;color:#fff;font-size:11px;font-weight:800;line-height:1;display:inline-flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums;pointer-events:none;border:2px solid var(--card)}
 .kbd{font:600 11px var(--mono);border:1px solid var(--border);border-radius:5px;padding:2px 5px;background:var(--muted)}
 .search-trigger{display:flex;align-items:center;gap:10px;min-width:190px;height:36px;padding:0 10px;border:1px solid var(--border);border-radius:var(--radius-md);background:var(--muted);color:var(--muted-foreground);font-size:13px}
 .avatar{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:600;padding:4px 8px}
@@ -448,7 +448,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
    <div class="top-actions">
     <button class="search-trigger" id="paletteBtn"><svg class="ico" style="width:16px;height:16px"><use href="#i-search"/></svg><span class="txt">Search</span><span class="kbd">⌘K</span></button>
     <button class="icon-btn" id="themeBtn" aria-label="Switch to dark mode" aria-pressed="false"><svg class="ico"><use href="#i-moon"/></svg></button>
-    <button class="icon-btn" data-demo="/notifications" aria-label="6 unread notifications"><svg class="ico"><use href="#i-bell"/></svg><span class="badge-count">6</span></button>
+    <button class="icon-btn" data-demo="/notifications" aria-label="6 unread notifications"><svg class="ico"><use href="#i-bell"/></svg><span class="badge-count" aria-hidden="true">6</span></button>
     <span class="avatar"><i>AM</i><span>Arjun Mehta</span></span>
    </div>
   </header>

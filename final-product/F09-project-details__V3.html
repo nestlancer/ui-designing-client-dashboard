@@ -98,7 +98,7 @@ fieldset:disabled,button:disabled,[aria-disabled="true"]{opacity:.55;cursor:not-
 .crumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted-foreground)}.crumb strong{color:var(--foreground)}
 .top-actions{margin-left:auto;display:flex;gap:8px;align-items:center}
 .icon-btn{display:grid;place-items:center;width:36px;height:36px;border-radius:var(--radius-md);border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);position:relative}.icon-btn .ico{width:18px;height:18px}
-.badge-count{position:absolute;top:-6px;right:-6px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:var(--primary);color:#fff;font-size:11px;line-height:18px;text-align:center;font-weight:700}
+.badge-count{position:absolute;top:-4px;right:-4px;z-index:1;box-sizing:border-box;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:#c0392b;color:#fff;font-size:11px;font-weight:800;line-height:1;display:inline-flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums;pointer-events:none;border:2px solid var(--card)}
 .avatar{display:flex;gap:9px;align-items:center;font-size:13px;font-weight:600}.avatar i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--brand-50);color:var(--primary);font-style:normal;font-size:12px}
 main{width:100%;max-width:var(--content);margin:0 auto;padding:28px 32px;flex:1}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start;margin-top:18px}
@@ -455,7 +455,7 @@ if(new URLSearchParams(location.search).has('workspace'))document.addEventListen
   <header class="topbar"><button class="icon-btn" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false"><svg class="ico"><use href="#i-menu"/></svg></button>
    <div class="crumb"><span>Dashboard</span><svg class="ico" style="width:14px;height:14px"><use href="#i-chev"/></svg><strong>Projects</strong></div>
    <div class="top-actions"><button class="icon-btn" id="themeBtn" aria-label="Switch to dark mode" aria-pressed="false"><svg class="ico"><use href="#i-moon"/></svg></button>
-   <button class="icon-btn" data-demo="/notifications" aria-label="6 unread notifications"><svg class="ico"><use href="#i-bell"/></svg><span class="badge-count">6</span></button>
+   <button class="icon-btn" data-demo="/notifications" aria-label="6 unread notifications"><svg class="ico"><use href="#i-bell"/></svg><span class="badge-count" aria-hidden="true">6</span></button>
    <span class="avatar"><i>AM</i><span>Arjun Mehta</span></span></div></header>
   <main id="main">
    <div class="banner" id="sysBanner" role="status" hidden><svg class="ico"><use href="#i-alert"/></svg><span><strong>Project data is temporarily unavailable — retrying.</strong> 502 degraded state (A13).</span><button id="bannerRetry">Retry now</button></div>
